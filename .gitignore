@@ -11,3 +11,4 @@ dist/
 /docs/papers/**/extracted.txt
 /docs/papers/**/page-*.txt
 /docs/papers/**/page-*.png
+.ipynb_checkpoints/

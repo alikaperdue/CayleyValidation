@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 21 items
+
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_2d_characteristic_adjugate_and_complementary_charts[1-0] PASSED [  4%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_2d_characteristic_adjugate_and_complementary_charts[-1-0] PASSED [  9%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_2d_characteristic_adjugate_and_complementary_charts[-0.6-0.8] PASSED [ 14%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_2d_characteristic_adjugate_and_complementary_charts[-0.6--0.8] PASSED [ 19%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing0] PASSED [ 23%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing1] PASSED [ 28%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing2] PASSED [ 33%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing3] PASSED [ 38%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing4] PASSED [ 42%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing5] PASSED [ 47%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing6] PASSED [ 52%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing7] PASSED [ 57%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing8] PASSED [ 61%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing9] PASSED [ 66%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing10] PASSED [ 71%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing11] PASSED [ 76%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing12] PASSED [ 80%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing13] PASSED [ 85%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_projective_chart_max_diagonal_has_uniform_lower_bound[missing14] PASSED [ 90%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_noisy_profile_shift_is_not_rank_one_and_fit_remains_proper PASSED [ 95%]
+tests/papers/visualizing_more_quaternions_ch12/test_sections.py::test_largest_chart_transition_changes_only_the_lift_sign PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 21 passed, 1 warning in 0.03s =========================

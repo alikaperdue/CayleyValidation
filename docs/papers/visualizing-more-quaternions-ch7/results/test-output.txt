@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 6 items
+
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_planar_covariance_adjugate_and_loss[1-0-0] PASSED [ 16%]
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_planar_covariance_adjugate_and_loss[-1-0-0] PASSED [ 33%]
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_planar_covariance_adjugate_and_loss[0-1-0] PASSED [ 50%]
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_planar_covariance_adjugate_and_loss[-0.6--0.8-0.3] PASSED [ 66%]
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_flat_profile_degeneracy PASSED [ 83%]
+tests/papers/visualizing_more_quaternions_ch7/test_sections.py::test_line_alignment_has_unobserved_twist PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 6 passed, 1 warning in 0.02s =========================

@@ -1,0 +1,230 @@
+{
+  "source": "Andrew J. Hanson, Visualizing More Quaternions, chapter 13 (Morgan Kaufmann, 2024)",
+  "chapter_sha256": "aab51f90e475a5de2c3b37bfbcf9b067b03723646b0286d9fe76d0b936653cfa",
+  "python": "3.12.3",
+  "numpy": "2.4.6",
+  "kernel_cpu_backend": "rust",
+  "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+  "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+  "source_sha256": {
+    "CayleyKernel/__init__.py": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+    "CayleyKernel/_algebra.py": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+    "CayleyKernel/_cpu.py": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+    "tests/papers/visualizing_more_quaternions_ch13/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+    "tests/papers/visualizing_more_quaternions_ch13/run.py": "9c70134a553d125270616f2450d0930040d3bb9cdf96b9a1f61b5fdfd4b888d7",
+    "tests/papers/visualizing_more_quaternions_ch13/test_cuda.py": "a96c2aea17b41194c69fced98907fdf2dd1cd912b3f84f4b8d68421cc3a095ce",
+    "tests/papers/visualizing_more_quaternions_ch13/test_sections.py": "071c21680406a05a4e60007d554ffb503e24d0a2c4b0ee14a2abc073fe8f0256",
+    "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+  },
+  "seed": 13,
+  "test_count": 14,
+  "successful": true,
+  "norm_certificates": [
+    {
+      "dimension": 1,
+      "failed_squares": [],
+      "failed_pairs": [],
+      "first_mixed_entry": null
+    },
+    {
+      "dimension": 2,
+      "failed_squares": [],
+      "failed_pairs": [],
+      "first_mixed_entry": null
+    },
+    {
+      "dimension": 4,
+      "failed_squares": [],
+      "failed_pairs": [],
+      "first_mixed_entry": null
+    },
+    {
+      "dimension": 8,
+      "failed_squares": [],
+      "failed_pairs": [],
+      "first_mixed_entry": null
+    },
+    {
+      "dimension": 16,
+      "failed_squares": [],
+      "failed_pairs": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ]
+      ],
+      "first_mixed_entry": [
+        1,
+        10,
+        4,
+        15,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 8 items
+
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_pair_of_complex_numbers_and_pauli_representations PASSED [ 12%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_double_reflection_matches_hamilton_rotor[0] PASSED [ 25%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_double_reflection_matches_hamilton_rotor[0.8] PASSED [ 37%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_double_reflection_matches_hamilton_rotor[3.141592653589793] PASSED [ 50%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_double_reflection_matches_hamilton_rotor[2.7] PASSED [ 62%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_mobius_fixed_axis_in_homogeneous_coordinates[axis0] PASSED [ 75%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_mobius_fixed_axis_in_homogeneous_coordinates[axis1] PASSED [ 87%]
+tests/papers/visualizing_more_quaternions_ch3/test_sections.py::test_quaternion_copy_embeds_in_octonions_but_associativity_is_lost PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 8 passed, 1 warning in 0.02s =========================

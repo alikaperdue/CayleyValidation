@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 6 items
+
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_bar_itzhack_adjugate_and_frobenius_optimum[exact] PASSED [ 16%]
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_bar_itzhack_adjugate_and_frobenius_optimum[noisy] PASSED [ 33%]
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_bar_itzhack_adjugate_and_frobenius_optimum[improper] PASSED [ 50%]
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_two_row_profile_matches_rectangular_procrustes[0] PASSED [ 66%]
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_two_row_profile_matches_rectangular_procrustes[0.3] PASSED [ 83%]
+tests/papers/visualizing_more_quaternions_ch9/test_sections.py::test_rank_one_two_row_fit_has_a_two_dimensional_top_eigenspace PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 6 passed, 1 warning in 0.02s =========================

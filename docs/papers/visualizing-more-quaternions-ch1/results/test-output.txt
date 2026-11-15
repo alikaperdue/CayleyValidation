@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 31 items
+
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_norm_composition_as_polynomial[1] PASSED [  3%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_norm_composition_as_polynomial[2] PASSED [  6%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_norm_composition_as_polynomial[4] PASSED [  9%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_norm_composition_as_polynomial[8] PASSED [ 12%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_octonion_clifford_operators_and_nonassociativity PASSED [ 16%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_conjugation_flexibility_and_powers[4] PASSED [ 19%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_conjugation_flexibility_and_powers[8] PASSED [ 22%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_conjugation_flexibility_and_powers[16] PASSED [ 25%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_conjugation_flexibility_and_powers[32] PASSED [ 29%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_conjugation_flexibility_and_powers[64] PASSED [ 32%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_zero_divisors_alternativity_failure_and_norm_distortion[16] PASSED [ 35%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_zero_divisors_alternativity_failure_and_norm_distortion[32] PASSED [ 38%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_zero_divisors_alternativity_failure_and_norm_distortion[64] PASSED [ 41%]
+docs/tests/visualizing-more-quaternions-ch1/test_extensions.py::test_sparse_high_bit_zero_divisor_certificate PASSED [ 45%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_hamilton_table_and_associativity PASSED [ 48%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_three_complex_subalgebras[1] PASSED [ 51%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_three_complex_subalgebras[2] PASSED [ 54%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_three_complex_subalgebras[3] PASSED [ 58%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[0] PASSED [ 61%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[1e-09] PASSED [ 64%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[1.5707963267948966] PASSED [ 67%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[3.141592653589793] PASSED [ 70%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[6.283185307179586] PASSED [ 74%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_conjugation_matches_rodrigues[-0.8] PASSED [ 77%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_half_turn_fixes_axis_and_negates_perpendicular_plane PASSED [ 80%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_unit_quaternion_group_and_rotation_homomorphism PASSED [ 83%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_pauli_matrix_representation PASSED [ 87%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_dual_quaternion_rigid_motion PASSED [ 90%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_complexified_quaternion_boost[-0.7] PASSED [ 93%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_complexified_quaternion_boost[0.0] PASSED [ 96%]
+docs/tests/visualizing-more-quaternions-ch1/test_sections.py::test_complexified_quaternion_boost[1.2] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 31 passed, 1 warning in 1.34s =========================

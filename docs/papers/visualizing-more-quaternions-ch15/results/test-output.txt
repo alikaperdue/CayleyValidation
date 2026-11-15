@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 22 items
+
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_adjugate_decoder_and_sign_consistency PASSED [  4%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_profile_entries_from_trace_identity PASSED [  9%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates0] PASSED [ 13%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates1] PASSED [ 18%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates2] PASSED [ 22%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates3] PASSED [ 27%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates4] PASSED [ 31%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates5] PASSED [ 36%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates6] PASSED [ 40%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates7] PASSED [ 45%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates8] PASSED [ 50%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates9] PASSED [ 54%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates10] PASSED [ 59%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates11] PASSED [ 63%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates12] PASSED [ 68%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_fourteen_zero_column_patterns[zero_coordinates13] PASSED [ 72%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_repeated_top_eigenvalue_annuls_adjugate PASSED [ 77%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_determinant_ratios_and_orthographic_completion PASSED [ 81%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_noisy_bar_itzhack_is_frobenius_optimal PASSED [ 86%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_perspective_trace_constrained_fit[0] PASSED [ 90%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_perspective_trace_constrained_fit[0.02] PASSED [ 95%]
+docs/tests/visualizing-more-quaternions-ch15/test_chapter15.py::test_octonion_sandwich_excludes_single_plane_pose PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 22 passed, 1 warning in 1.17s =========================

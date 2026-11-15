@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 7 items
+
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_pair_composition_and_spectrum PASSED [ 14%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_two_sided_svd_alignment_and_pair_extraction[exact] PASSED [ 28%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_two_sided_svd_alignment_and_pair_extraction[noisy] PASSED [ 42%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_two_sided_svd_alignment_and_pair_extraction[reflection] PASSED [ 57%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_frame_alignment_profile_sums_relative_frames PASSED [ 71%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_octonion_left_actions_fail_pair_composition_law PASSED [ 85%]
+docs/tests/visualizing-more-quaternions-ch20/test_chapter20.py::test_pure_imaginary_factor_has_nonzero_spectrum PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 7 passed, 1 warning in 1.13s =========================

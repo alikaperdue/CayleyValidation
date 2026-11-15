@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 10 items
+
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_generator_powers_first_reach_negative_identity[A] PASSED [ 10%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_generator_powers_first_reach_negative_identity[D] PASSED [ 20%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_generator_powers_first_reach_negative_identity[E6] PASSED [ 30%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_generator_powers_first_reach_negative_identity[E7] PASSED [ 40%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_generator_powers_first_reach_negative_identity[E8] PASSED [ 50%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_vef_cycle_and_redundancy[D] PASSED [ 60%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_vef_cycle_and_redundancy[E6] PASSED [ 70%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_vef_cycle_and_redundancy[E7] PASSED [ 80%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_vef_cycle_and_redundancy[E8] PASSED [ 90%]
+docs/tests/visualizing-more-quaternions-ch27/test_chapter27.py::test_tetrahedral_edge_square_and_vertex_angle_discrepancies PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 10 passed, 1 warning in 1.13s =========================

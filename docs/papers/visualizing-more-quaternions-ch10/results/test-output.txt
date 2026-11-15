@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- /home/alika/patent-env/bin/python
+cachedir: .pytest_cache
+rootdir: /home/alika/project/CayleyValidation/CayleyValidation
+configfile: pyproject.toml
+plugins: anyio-4.14.1, xdist-3.8.0, cov-7.1.0
+collecting ... collected 7 items
+
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_triple_rotation_trace_and_frame_signs PASSED [ 14%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_global_chord_optimum_can_differ_from_quadratic_frame_fit PASSED [ 28%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_exact_frame_alignment_survives_independent_input_lifts PASSED [ 42%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_relative_dot_identity_survives_but_unit_frame_transport_can_fail[8] PASSED [ 57%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_relative_dot_identity_survives_but_unit_frame_transport_can_fail[16] PASSED [ 71%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_relative_dot_identity_survives_but_unit_frame_transport_can_fail[32] PASSED [ 85%]
+tests/papers/visualizing_more_quaternions_ch10/test_sections.py::test_relative_dot_identity_survives_but_unit_frame_transport_can_fail[64] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63
+  /home/alika/patent-env/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+    import pynvml  # type: ignore[import]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 7 passed, 1 warning in 0.02s =========================

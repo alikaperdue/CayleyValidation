@@ -1,0 +1,19 @@
+test_chapter_adjugate_decoder_and_loss (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_chapter_adjugate_decoder_and_loss) ... ok
+test_exact_norm_composition_coefficients (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_exact_norm_composition_coefficients) ... ok
+test_full_so4_round_trip_and_noisy_optimum (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_full_so4_round_trip_and_noisy_optimum) ... ok
+test_half_angle_loops_and_hemisphere_seam (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_half_angle_loops_and_hemisphere_seam) ... ok
+test_noise_can_cross_positive_chart_boundary (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_noise_can_cross_positive_chart_boundary) ... ok
+test_noisy_alignment_and_covariance_invariance (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_noisy_alignment_and_covariance_invariance) ... ok
+test_octonion_alignment_has_a_representation_gap (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_octonion_alignment_has_a_representation_gap) ... ok
+test_octonion_projector_round_trip_including_half_turn (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_octonion_projector_round_trip_including_half_turn) ... ok
+test_octonion_sandwich_is_not_a_homomorphism (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_octonion_sandwich_is_not_a_homomorphism) ... ok
+test_quaternion_labels_and_local_inverse (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_quaternion_labels_and_local_inverse) ... ok
+test_r6_cross_product_requires_orthonormal_rows (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_r6_cross_product_requires_orthonormal_rows) ... ok
+test_rank_one_reflection_and_near_ties (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_rank_one_reflection_and_near_ties) ... ok
+test_sedenion_annihilator_and_embedding (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_sedenion_annihilator_and_embedding) ... ok
+test_top_eigenvector_sensitivity_at_a_tie (tests.papers.visualizing_more_quaternions_ch13.test_sections.Chapter13.test_top_eigenvector_sensitivity_at_a_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.124s
+
+OK

@@ -1,0 +1,1775 @@
+{
+  "cloud": {
+    "settings": {
+      "dimension": 3,
+      "task": "cloud",
+      "target": "init",
+      "heads": [
+        "quaternion",
+        "matrix",
+        "adjugate",
+        "projector"
+      ],
+      "domains": [
+        "full",
+        "positive"
+      ],
+      "steps": 10000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.0,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.24277037382125854,
+          "full": {
+            "rotation_frobenius_sq": 0.14587964809009535,
+            "raw_frobenius_sq": 0.14587964885894703,
+            "raw_orthogonality_error": 2.5124687595661775e-07,
+            "raw_det_error": 1.7689308151602745e-07,
+            "angle_deg_mean": 10.272168438549691,
+            "angle_deg_p95": 23.900471377914588,
+            "angle_deg_max": 176.06784983424666,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 10.32412220450096,
+            "generating_rotation_frobenius_sq": 0.14587964809009535,
+            "excess_alignment_sse": 1.5419991178544916
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.08430319440074198,
+            "raw_frobenius_sq": 0.08430319592486106,
+            "raw_orthogonality_error": 2.614391035899378e-07,
+            "raw_det_error": 1.8603168427944183e-07,
+            "angle_deg_mean": 8.333944636164203,
+            "angle_deg_p95": 16.03696394158374,
+            "angle_deg_max": 170.33461147461713,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 6.97132736879989,
+            "generating_rotation_frobenius_sq": 0.08430319440074198,
+            "excess_alignment_sse": 0.7819954383153223
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "positive",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.0018892186926677823,
+          "full": {
+            "rotation_frobenius_sq": 0.7702836597627957,
+            "raw_frobenius_sq": 0.7702836603160211,
+            "raw_orthogonality_error": 2.617862045574796e-07,
+            "raw_det_error": 1.8812716007232666e-07,
+            "angle_deg_mean": 24.72418607681132,
+            "angle_deg_p95": 111.53277207161929,
+            "angle_deg_max": 178.42333696347094,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 20.64283175632162,
+            "generating_rotation_frobenius_sq": 0.7702836597627957,
+            "excess_alignment_sse": 6.952838221830776
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0022976029466292352,
+            "raw_frobenius_sq": 0.0022976028961707922,
+            "raw_orthogonality_error": 2.5659645818773037e-07,
+            "raw_det_error": 1.8114224076271057e-07,
+            "angle_deg_mean": 1.6657905199361207,
+            "angle_deg_p95": 3.3893388813046585,
+            "angle_deg_max": 12.632097211613123,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.8075285612386447,
+            "generating_rotation_frobenius_sq": 0.0022976029466292352,
+            "excess_alignment_sse": 0.021484497930247797
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "full",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.020404541864991188,
+          "full": {
+            "rotation_frobenius_sq": 0.007828074974827834,
+            "raw_frobenius_sq": 0.022430962699896726,
+            "raw_orthogonality_error": 0.2092014283819757,
+            "raw_det_error": 0.1060112714767456,
+            "angle_deg_mean": 3.2445569255099955,
+            "angle_deg_p95": 6.035788843639515,
+            "angle_deg_max": 12.094523509520846,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.4438785338146607,
+            "generating_rotation_frobenius_sq": 0.007828074974827834,
+            "excess_alignment_sse": 0.08818281143965745
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.007858781927929787,
+            "raw_frobenius_sq": 0.023195664860766844,
+            "raw_orthogonality_error": 0.21200281579905889,
+            "raw_det_error": 0.11476890742778778,
+            "angle_deg_mean": 3.2202105556789284,
+            "angle_deg_p95": 6.018228675289356,
+            "angle_deg_max": 11.000228262431735,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.133388158459966,
+            "generating_rotation_frobenius_sq": 0.007858781927929787,
+            "excess_alignment_sse": 0.08922901916783495
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "positive",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.008966861292719841,
+          "full": {
+            "rotation_frobenius_sq": 0.4091408787975942,
+            "raw_frobenius_sq": 0.5720904823910675,
+            "raw_orthogonality_error": 0.710882145637745,
+            "raw_det_error": 0.3720560073852539,
+            "angle_deg_mean": 21.302408340793978,
+            "angle_deg_p95": 47.903586362877704,
+            "angle_deg_max": 130.94169773855398,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 19.581950246782736,
+            "generating_rotation_frobenius_sq": 0.4091408787975942,
+            "excess_alignment_sse": 3.489517100472537
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.004906887043812116,
+            "raw_frobenius_sq": 0.01011728718423275,
+            "raw_orthogonality_error": 0.1293128496772552,
+            "raw_det_error": 0.06283813714981079,
+            "angle_deg_mean": 2.5030230455487565,
+            "angle_deg_p95": 5.022013222459186,
+            "angle_deg_max": 13.374130010478234,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.000918995067026,
+            "generating_rotation_frobenius_sq": 0.004906887043812116,
+            "excess_alignment_sse": 0.04911396273657959
+          }
+        }
+      },
+      {
+        "head": "adjugate",
+        "domain": "full",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.024647053331136703,
+          "full": {
+            "rotation_frobenius_sq": 0.010056139923569664,
+            "raw_frobenius_sq": 0.02873548823851982,
+            "raw_orthogonality_error": 0.23858600267936977,
+            "raw_det_error": 0.11738567054271698,
+            "angle_deg_mean": 3.6675462906340357,
+            "angle_deg_p95": 7.110119065515462,
+            "angle_deg_max": 12.621261692668758,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.4581130189065545,
+            "generating_rotation_frobenius_sq": 0.010056139923569664,
+            "excess_alignment_sse": 0.11106587238430937
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0104890785763708,
+            "raw_frobenius_sq": 0.029672701608988872,
+            "raw_orthogonality_error": 0.24198336421988337,
+            "raw_det_error": 0.1222844198346138,
+            "angle_deg_mean": 3.7660226126139067,
+            "angle_deg_p95": 6.93939209556859,
+            "angle_deg_max": 10.990456176683018,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.575361395976353,
+            "generating_rotation_frobenius_sq": 0.0104890785763708,
+            "excess_alignment_sse": 0.11599695310989871
+          }
+        }
+      },
+      {
+        "head": "adjugate",
+        "domain": "positive",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.011493535712361336,
+          "full": {
+            "rotation_frobenius_sq": 0.4924959509477824,
+            "raw_frobenius_sq": 0.6740157733264698,
+            "raw_orthogonality_error": 0.78489801938763,
+            "raw_det_error": 0.39193618297576904,
+            "angle_deg_mean": 23.23746920646418,
+            "angle_deg_p95": 57.27840932683322,
+            "angle_deg_max": 158.6609480386686,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 20.480010764082166,
+            "generating_rotation_frobenius_sq": 0.4924959509477824,
+            "excess_alignment_sse": 4.21913996219738
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.006632297993885136,
+            "raw_frobenius_sq": 0.012928404988161942,
+            "raw_orthogonality_error": 0.14517030149647234,
+            "raw_det_error": 0.06086084619164467,
+            "angle_deg_mean": 2.866446418504894,
+            "angle_deg_p95": 5.889815742276964,
+            "angle_deg_max": 13.396821116903965,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.6524576185956295,
+            "generating_rotation_frobenius_sq": 0.006632297993885136,
+            "excess_alignment_sse": 0.068968728060008
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "full",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.006737774237990379,
+          "full": {
+            "rotation_frobenius_sq": 0.010420099561330203,
+            "raw_frobenius_sq": 0.029222469321284306,
+            "raw_orthogonality_error": 0.24235031210309435,
+            "raw_det_error": 0.11244919896125793,
+            "angle_deg_mean": 3.7232740705347913,
+            "angle_deg_p95": 6.9863798707116604,
+            "angle_deg_max": 14.317725338971494,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.5639586045847738,
+            "generating_rotation_frobenius_sq": 0.010420099561330203,
+            "excess_alignment_sse": 0.11515686560891863
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.010568995612647349,
+            "raw_frobenius_sq": 0.03027079816320678,
+            "raw_orthogonality_error": 0.2453295523784433,
+            "raw_det_error": 0.11596420407295227,
+            "angle_deg_mean": 3.7629158555101108,
+            "angle_deg_p95": 6.85031682280042,
+            "angle_deg_max": 17.386775622620256,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.6064841294958034,
+            "generating_rotation_frobenius_sq": 0.010568995612647349,
+            "excess_alignment_sse": 0.11315512726424573
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "positive",
+        "final": {
+          "step": 10000,
+          "training_objective": 0.003046222496777773,
+          "full": {
+            "rotation_frobenius_sq": 0.451268548498532,
+            "raw_frobenius_sq": 0.6207729900887018,
+            "raw_orthogonality_error": 0.7657680496467937,
+            "raw_det_error": 0.3853163719177246,
+            "angle_deg_mean": 21.996413006501523,
+            "angle_deg_p95": 54.6251640953715,
+            "angle_deg_max": 107.81537645840733,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 19.076641421970745,
+            "generating_rotation_frobenius_sq": 0.451268548498532,
+            "excess_alignment_sse": 3.77311614741037
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.006279548278219638,
+            "raw_frobenius_sq": 0.012458501417017065,
+            "raw_orthogonality_error": 0.1402379967210867,
+            "raw_det_error": 0.06083204224705696,
+            "angle_deg_mean": 2.818415982679775,
+            "angle_deg_p95": 5.851638103523871,
+            "angle_deg_max": 10.254264130783215,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.480056456613786,
+            "generating_rotation_frobenius_sq": 0.006279548278219638,
+            "excess_alignment_sse": 0.0659287071618907
+          }
+        }
+      }
+    ]
+  },
+  "double": {
+    "settings": {
+      "dimension": 3,
+      "task": "rotation",
+      "target": "init",
+      "heads": [
+        "quaternion",
+        "projector"
+      ],
+      "domains": [
+        "full"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.0,
+      "dtype": "float64"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.16246345804840273,
+          "full": {
+            "rotation_frobenius_sq": 0.06666241273801204,
+            "raw_frobenius_sq": 0.06666241273801204,
+            "raw_orthogonality_error": 4.785624962973082e-16,
+            "raw_det_error": 3.4054790237769694e-16,
+            "angle_deg_mean": 5.48453389636505,
+            "angle_deg_p95": 13.58892897619404,
+            "angle_deg_max": 156.5353416107287,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 5.648043482750612
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.006827604204420372,
+            "raw_frobenius_sq": 0.006827604204420372,
+            "raw_orthogonality_error": 4.684935245808695e-16,
+            "raw_det_error": 3.2677853478713104e-16,
+            "angle_deg_mean": 2.796263891774082,
+            "angle_deg_p95": 4.990434913609597,
+            "angle_deg_max": 29.61716012402816,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 2.747499644451201
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.00025754941497030094,
+          "full": {
+            "rotation_frobenius_sq": 0.00040944065452725413,
+            "raw_frobenius_sq": 0.0010307219719328862,
+            "raw_orthogonality_error": 0.04780505851282937,
+            "raw_det_error": 0.01306951865409799,
+            "angle_deg_mean": 0.7472845442167302,
+            "angle_deg_p95": 1.3626679346880604,
+            "angle_deg_max": 2.1943644538571947,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.7604666767673437
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00037706172191316427,
+            "raw_frobenius_sq": 0.000934960542579895,
+            "raw_orthogonality_error": 0.04520794294376072,
+            "raw_det_error": 0.013827743523751148,
+            "angle_deg_mean": 0.7238224495762307,
+            "angle_deg_p95": 1.2632244285499217,
+            "angle_deg_max": 1.919817573970956,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.665953451434584
+          }
+        }
+      }
+    ]
+  },
+  "noise-init": {
+    "settings": {
+      "dimension": 3,
+      "task": "cloud",
+      "target": "init",
+      "heads": [
+        "quaternion"
+      ],
+      "domains": [
+        "full"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.2,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.114725761115551,
+          "full": {
+            "rotation_frobenius_sq": 0.19865174371788571,
+            "raw_frobenius_sq": 0.19865174263443908,
+            "raw_orthogonality_error": 2.5497773620931636e-07,
+            "raw_det_error": 1.8009450286626816e-07,
+            "angle_deg_mean": 12.561828114829858,
+            "angle_deg_p95": 30.84412894477487,
+            "angle_deg_max": 179.82869817457893,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 12.514791685331938,
+            "generating_rotation_frobenius_sq": 0.19865174371788571,
+            "excess_alignment_sse": 1.7775164552718747
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.15718765131068935,
+            "raw_frobenius_sq": 0.15718765084015063,
+            "raw_orthogonality_error": 2.5059580058666777e-07,
+            "raw_det_error": 1.759035512804985e-07,
+            "angle_deg_mean": 11.552197979127213,
+            "angle_deg_p95": 23.73993555027565,
+            "angle_deg_max": 178.87623832166238,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 13.70541993903827,
+            "generating_rotation_frobenius_sq": 0.15718765131068935,
+            "excess_alignment_sse": 1.430291409776447
+          }
+        }
+      }
+    ]
+  },
+  "noise-observed": {
+    "settings": {
+      "dimension": 3,
+      "task": "cloud",
+      "target": "observed",
+      "heads": [
+        "quaternion"
+      ],
+      "domains": [
+        "full"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.2,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": -65.42391204833984,
+          "full": {
+            "rotation_frobenius_sq": 0.3035235455158464,
+            "raw_frobenius_sq": 0.30352355208181253,
+            "raw_orthogonality_error": 2.6066849415461925e-07,
+            "raw_det_error": 1.8149148672819138e-07,
+            "angle_deg_mean": 14.310655582161164,
+            "angle_deg_p95": 47.47064979891888,
+            "angle_deg_max": 175.86853070347408,
+            "seam_count": 105,
+            "seam_angle_deg_mean": 12.155274357518634,
+            "generating_rotation_frobenius_sq": 0.31439296938580497,
+            "excess_alignment_sse": 2.696601966777588
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.1598336343494973,
+            "raw_frobenius_sq": 0.15983363263182324,
+            "raw_orthogonality_error": 2.5848348514654746e-07,
+            "raw_det_error": 1.8294667825102806e-07,
+            "angle_deg_mean": 11.262843505295935,
+            "angle_deg_p95": 23.252826996184385,
+            "angle_deg_max": 179.65230075406504,
+            "seam_count": 102,
+            "seam_angle_deg_mean": 8.981924130709219,
+            "generating_rotation_frobenius_sq": 0.17030998858628985,
+            "excess_alignment_sse": 1.3026380057916722
+          }
+        }
+      }
+    ]
+  },
+  "noise-optimal": {
+    "settings": {
+      "dimension": 3,
+      "task": "cloud",
+      "target": "optimal",
+      "heads": [
+        "quaternion"
+      ],
+      "domains": [
+        "full"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.2,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.2115396112203598,
+          "full": {
+            "rotation_frobenius_sq": 0.2835058208585409,
+            "raw_frobenius_sq": 0.28350582214594716,
+            "raw_orthogonality_error": 2.5780666479634536e-07,
+            "raw_det_error": 1.8480932340025902e-07,
+            "angle_deg_mean": 14.351184124902955,
+            "angle_deg_p95": 41.94359517798075,
+            "angle_deg_max": 179.83506221486877,
+            "seam_count": 105,
+            "seam_angle_deg_mean": 12.88475168611518,
+            "generating_rotation_frobenius_sq": 0.29254016930560306,
+            "excess_alignment_sse": 2.7791701208708233
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.12916269132354768,
+            "raw_frobenius_sq": 0.12916269237469039,
+            "raw_orthogonality_error": 2.5445170844610696e-07,
+            "raw_det_error": 1.791049726307392e-07,
+            "angle_deg_mean": 11.202141616861393,
+            "angle_deg_p95": 22.208966369792492,
+            "angle_deg_max": 171.2778490094112,
+            "seam_count": 102,
+            "seam_angle_deg_mean": 12.241564050777498,
+            "generating_rotation_frobenius_sq": 0.1382931000708823,
+            "excess_alignment_sse": 1.1098426313976901
+          }
+        }
+      }
+    ]
+  },
+  "oct": {
+    "settings": {
+      "dimension": 7,
+      "task": "rotation",
+      "target": "init",
+      "heads": [
+        "quaternion",
+        "projector"
+      ],
+      "domains": [
+        "full",
+        "positive"
+      ],
+      "steps": 3000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.0,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 3000,
+          "training_objective": 0.7584283351898193,
+          "full": {
+            "rotation_frobenius_sq": 0.580677667682978,
+            "raw_frobenius_sq": 0.5806776598073082,
+            "raw_orthogonality_error": 4.2487837456843916e-07,
+            "raw_det_error": 4.405737854540348e-07
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.7954603576357949,
+            "raw_frobenius_sq": 0.7954603470336917,
+            "raw_orthogonality_error": 4.292641823875978e-07,
+            "raw_det_error": 4.4872285798192024e-07
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "positive",
+        "final": {
+          "step": 3000,
+          "training_objective": 0.004688170272856951,
+          "full": {
+            "rotation_frobenius_sq": 3.3444819904956815,
+            "raw_frobenius_sq": 3.344481980016946,
+            "raw_orthogonality_error": 4.202850657571258e-07,
+            "raw_det_error": 4.3463660404086113e-07
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.004388575627542839,
+            "raw_frobenius_sq": 0.004388575536336941,
+            "raw_orthogonality_error": 4.1578324459504827e-07,
+            "raw_det_error": 4.279427230358124e-07
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "full",
+        "final": {
+          "step": 3000,
+          "training_objective": 0.0029513095505535603,
+          "full": {
+            "rotation_frobenius_sq": 0.010331889511604905,
+            "raw_frobenius_sq": 0.022600375994841236,
+            "raw_orthogonality_error": 0.17569291615811664,
+            "raw_det_error": 0.08284147083759308
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.008851089091019252,
+            "raw_frobenius_sq": 0.019695402086658303,
+            "raw_orthogonality_error": 0.16019264437222333,
+            "raw_det_error": 0.06808248162269592
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "positive",
+        "final": {
+          "step": 3000,
+          "training_objective": 0.0027984767220914364,
+          "full": {
+            "rotation_frobenius_sq": 0.7048628007847075,
+            "raw_frobenius_sq": 1.2947990872107664,
+            "raw_orthogonality_error": 1.2970631428037391,
+            "raw_det_error": 0.8264782428741455
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0065709205652766944,
+            "raw_frobenius_sq": 0.014325450998119913,
+            "raw_orthogonality_error": 0.16744758058231726,
+            "raw_det_error": 0.053925350308418274
+          }
+        }
+      }
+    ]
+  },
+  "scaled": {
+    "settings": {
+      "dimension": 3,
+      "task": "rotation",
+      "target": "init",
+      "heads": [
+        "projector"
+      ],
+      "domains": [
+        "full"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 4.0,
+      "noise": 0.0,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "projector",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0010326839983463287,
+          "full": {
+            "rotation_frobenius_sq": 0.0004091864663061976,
+            "raw_frobenius_sq": 0.0010299608880350842,
+            "raw_orthogonality_error": 0.047791727206799854,
+            "raw_det_error": 0.013072540983557701,
+            "angle_deg_mean": 0.7469152708638965,
+            "angle_deg_p95": 1.3692205096211014,
+            "angle_deg_max": 2.1853043265640153,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.76034515831068
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00037637832600865315,
+            "raw_frobenius_sq": 0.0009350525303608137,
+            "raw_orthogonality_error": 0.04524208065175424,
+            "raw_det_error": 0.01386178471148014,
+            "angle_deg_mean": 0.7230502288120879,
+            "angle_deg_p95": 1.2632374265668296,
+            "angle_deg_max": 1.9195286318052411,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6661690262154683
+          }
+        }
+      }
+    ]
+  },
+  "so2": {
+    "settings": {
+      "dimension": 2,
+      "task": "rotation",
+      "target": "init",
+      "heads": [
+        "quaternion",
+        "matrix"
+      ],
+      "domains": [
+        "full",
+        "hemisphere",
+        "positive"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.0,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.10791368782520294,
+          "full": {
+            "rotation_frobenius_sq": 0.09030293023936325,
+            "raw_frobenius_sq": 0.09030293106471476,
+            "raw_orthogonality_error": 1.6989354803649177e-07,
+            "raw_det_error": 1.1653173714876175e-07,
+            "angle_deg_mean": 5.027025064253783,
+            "angle_deg_p95": 20.27010289374995,
+            "angle_deg_max": 162.57237415740016,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 3.180556412567435
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.17468641251414949,
+            "raw_frobenius_sq": 0.17468641240110133,
+            "raw_orthogonality_error": 1.679451200547327e-07,
+            "raw_det_error": 1.148437149822712e-07,
+            "angle_deg_mean": 8.696657056910398,
+            "angle_deg_p95": 32.398144522102434,
+            "angle_deg_max": 178.250270575147,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 3.4494289966621676
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.10791368782520294,
+          "full": {
+            "rotation_frobenius_sq": 0.09030293023936325,
+            "raw_frobenius_sq": 0.09030293106471476,
+            "raw_orthogonality_error": 1.6989354803649177e-07,
+            "raw_det_error": 1.1653173714876175e-07,
+            "angle_deg_mean": 5.027025064253783,
+            "angle_deg_p95": 20.27010289374995,
+            "angle_deg_max": 162.57237415740016,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 3.180556412567435
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.17468641251414949,
+            "raw_frobenius_sq": 0.17468641240110133,
+            "raw_orthogonality_error": 1.679451200547327e-07,
+            "raw_det_error": 1.148437149822712e-07,
+            "angle_deg_mean": 8.696657056910398,
+            "angle_deg_p95": 32.398144522102434,
+            "angle_deg_max": 178.250270575147,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 3.4494289966621676
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 4.101397735212231e-06,
+          "full": {
+            "rotation_frobenius_sq": 1.1594622924288793,
+            "raw_frobenius_sq": 1.1594622830446961,
+            "raw_orthogonality_error": 1.6305090810501208e-07,
+            "raw_det_error": 1.1158408597111702e-07,
+            "angle_deg_mean": 28.361110288714706,
+            "angle_deg_p95": 148.4095454312816,
+            "angle_deg_max": 178.0126424098399,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 3.3133079265637964
+          },
+          "positive": {
+            "rotation_frobenius_sq": 2.255493557384586e-06,
+            "raw_frobenius_sq": 2.255494001565211e-06,
+            "raw_orthogonality_error": 1.6303394189296315e-07,
+            "raw_det_error": 1.1094380170106888e-07,
+            "angle_deg_mean": 0.044928151657990176,
+            "angle_deg_p95": 0.1189652600546212,
+            "angle_deg_max": 0.34369266357890166,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.07496288044460188
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 4.300881926155853e-07,
+          "full": {
+            "rotation_frobenius_sq": 2.103094095143915e-07,
+            "raw_frobenius_sq": 4.6423246997450874e-07,
+            "raw_orthogonality_error": 0.0009241875534376052,
+            "raw_det_error": 0.00035996059887111187,
+            "angle_deg_mean": 0.015472136948064624,
+            "angle_deg_p95": 0.03885679544017121,
+            "angle_deg_max": 0.06886945233165075,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.01586582338415401
+          },
+          "positive": {
+            "rotation_frobenius_sq": 1.938151768032991e-07,
+            "raw_frobenius_sq": 3.920019072693412e-07,
+            "raw_orthogonality_error": 0.0008217050507603333,
+            "raw_det_error": 0.00032366695813834667,
+            "angle_deg_mean": 0.015061112868021843,
+            "angle_deg_p95": 0.03673229050927227,
+            "angle_deg_max": 0.06265386987246281,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.012791159980174778
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 4.300881926155853e-07,
+          "full": {
+            "rotation_frobenius_sq": 2.103094095143915e-07,
+            "raw_frobenius_sq": 4.6423246997450874e-07,
+            "raw_orthogonality_error": 0.0009241875534376052,
+            "raw_det_error": 0.00035996059887111187,
+            "angle_deg_mean": 0.015472136948064624,
+            "angle_deg_p95": 0.03885679544017121,
+            "angle_deg_max": 0.06886945233165075,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.01586582338415401
+          },
+          "positive": {
+            "rotation_frobenius_sq": 1.938151768032991e-07,
+            "raw_frobenius_sq": 3.920019072693412e-07,
+            "raw_orthogonality_error": 0.0008217050507603333,
+            "raw_det_error": 0.00032366695813834667,
+            "angle_deg_mean": 0.015061112868021843,
+            "angle_deg_p95": 0.03673229050927227,
+            "angle_deg_max": 0.06265386987246281,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.012791159980174778
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 5.575944328484184e-07,
+          "full": {
+            "rotation_frobenius_sq": 0.03410084912115595,
+            "raw_frobenius_sq": 0.13184512494997178,
+            "raw_orthogonality_error": 0.3168472022620175,
+            "raw_det_error": 0.22560587525367737,
+            "angle_deg_mean": 4.856789178976545,
+            "angle_deg_p95": 16.22341779294715,
+            "angle_deg_max": 16.754864252695747,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 1.5294448547468906
+          },
+          "positive": {
+            "rotation_frobenius_sq": 2.5369185083243574e-07,
+            "raw_frobenius_sq": 5.429627497465564e-07,
+            "raw_orthogonality_error": 0.0009617974214106802,
+            "raw_det_error": 0.00034154648892581463,
+            "angle_deg_mean": 0.016954060470459876,
+            "angle_deg_p95": 0.04161320318193415,
+            "angle_deg_max": 0.11465778061452517,
+            "seam_count": 60,
+            "seam_angle_deg_mean": 0.028026506920280737
+          }
+        }
+      }
+    ],
+    "identical_full_and_hemisphere_histories": [
+      "quaternion",
+      "matrix"
+    ]
+  },
+  "so3": {
+    "settings": {
+      "dimension": 3,
+      "task": "rotation",
+      "target": "init",
+      "heads": [
+        "quaternion",
+        "matrix",
+        "r6",
+        "euler",
+        "adjugate",
+        "projector",
+        "signed",
+        "canonical"
+      ],
+      "domains": [
+        "full",
+        "hemisphere",
+        "positive"
+      ],
+      "steps": 5000,
+      "every": 500,
+      "batch": 64,
+      "validation": 1024,
+      "seed": 13,
+      "lr": 0.0001,
+      "projector_scale": 1.0,
+      "noise": 0.0,
+      "dtype": "float32"
+    },
+    "numpy": "1.26.2",
+    "torch": "2.9.0+cu128",
+    "kernel_cpu_backend": "python",
+    "git_head": "e0c6e1de0d95f425583c2ff695cb8cb3fcbd43e6",
+    "kernel_git_head": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_sha256": {
+      "tests/papers/visualizing_more_quaternions_ch13/algebra.py": "81f0574a779e9dac940428ee397d471940670454fedc066d6bb10dcea6489cdf",
+      "tests/papers/visualizing_more_quaternions_ch13/train.py": "091877db49fc55e6be41806d5b00fbf287158a4626f65a81952d819ccc9aa28f"
+    },
+    "experiments": [
+      {
+        "head": "quaternion",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.12239453196525574,
+          "full": {
+            "rotation_frobenius_sq": 0.07336604274784145,
+            "raw_frobenius_sq": 0.07336604039589571,
+            "raw_orthogonality_error": 2.570410269371565e-07,
+            "raw_det_error": 1.802109181880951e-07,
+            "angle_deg_mean": 5.688840181239612,
+            "angle_deg_p95": 12.924098318926204,
+            "angle_deg_max": 157.18324635828364,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 5.978922941055561
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.013672164026105844,
+            "raw_frobenius_sq": 0.013672163834664425,
+            "raw_orthogonality_error": 2.5982376947459507e-07,
+            "raw_det_error": 1.823646016418934e-07,
+            "angle_deg_mean": 2.9298661133463852,
+            "angle_deg_p95": 5.5911471432200575,
+            "angle_deg_max": 125.85501055712456,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.2221109078033425
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.12239453196525574,
+          "full": {
+            "rotation_frobenius_sq": 0.07336604274784145,
+            "raw_frobenius_sq": 0.07336604039589571,
+            "raw_orthogonality_error": 2.570410269371565e-07,
+            "raw_det_error": 1.802109181880951e-07,
+            "angle_deg_mean": 5.688840181239612,
+            "angle_deg_p95": 12.924098318926204,
+            "angle_deg_max": 157.18324635828364,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 5.978922941055561
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.013672164026105844,
+            "raw_frobenius_sq": 0.013672163834664425,
+            "raw_orthogonality_error": 2.5982376947459507e-07,
+            "raw_det_error": 1.823646016418934e-07,
+            "angle_deg_mean": 2.9298661133463852,
+            "angle_deg_p95": 5.5911471432200575,
+            "angle_deg_max": 125.85501055712456,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 3.2221109078033425
+          }
+        }
+      },
+      {
+        "head": "quaternion",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0002475197543390095,
+          "full": {
+            "rotation_frobenius_sq": 1.6828009510445525,
+            "raw_frobenius_sq": 1.6828009531933734,
+            "raw_orthogonality_error": 2.456717190225138e-07,
+            "raw_det_error": 1.7264392226934433e-07,
+            "angle_deg_mean": 43.69253628297233,
+            "angle_deg_p95": 149.27510661926516,
+            "angle_deg_max": 178.78272801334623,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 37.19337413315083
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00020619688328874912,
+            "raw_frobenius_sq": 0.0002061968628962602,
+            "raw_orthogonality_error": 2.5172284266861755e-07,
+            "raw_det_error": 1.7700949683785439e-07,
+            "angle_deg_mean": 0.5284948013989201,
+            "angle_deg_p95": 0.9753786823254728,
+            "angle_deg_max": 1.6320994961151056,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.597034104046419
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0009404617012478411,
+          "full": {
+            "rotation_frobenius_sq": 0.0003265339061957579,
+            "raw_frobenius_sq": 0.0008183190467370353,
+            "raw_orthogonality_error": 0.042320960499517606,
+            "raw_det_error": 0.010950268246233463,
+            "angle_deg_mean": 0.6728382393065693,
+            "angle_deg_p95": 1.2143048529876193,
+            "angle_deg_max": 1.8225429465584682,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6755279413155566
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0002739593256296738,
+            "raw_frobenius_sq": 0.0007818730290457562,
+            "raw_orthogonality_error": 0.04318568866072308,
+            "raw_det_error": 0.011542797088623047,
+            "angle_deg_mean": 0.6130223331116322,
+            "angle_deg_p95": 1.1034400270606746,
+            "angle_deg_max": 1.7414706454225402,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6106263166334471
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0009404617012478411,
+          "full": {
+            "rotation_frobenius_sq": 0.0003265339061957579,
+            "raw_frobenius_sq": 0.0008183190467370353,
+            "raw_orthogonality_error": 0.042320960499517606,
+            "raw_det_error": 0.010950268246233463,
+            "angle_deg_mean": 0.6728382393065693,
+            "angle_deg_p95": 1.2143048529876193,
+            "angle_deg_max": 1.8225429465584682,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6755279413155566
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0002739593256296738,
+            "raw_frobenius_sq": 0.0007818730290457562,
+            "raw_orthogonality_error": 0.04318568866072308,
+            "raw_det_error": 0.011542797088623047,
+            "angle_deg_mean": 0.6130223331116322,
+            "angle_deg_p95": 1.1034400270606746,
+            "angle_deg_max": 1.7414706454225402,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6106263166334471
+          }
+        }
+      },
+      {
+        "head": "matrix",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.00034606229746714234,
+          "full": {
+            "rotation_frobenius_sq": 0.16865251548312982,
+            "raw_frobenius_sq": 0.3891502660231262,
+            "raw_orthogonality_error": 0.6738182074731132,
+            "raw_det_error": 0.4831183850765228,
+            "angle_deg_mean": 13.883330911194495,
+            "angle_deg_p95": 28.975326987709007,
+            "angle_deg_max": 36.674803670928085,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 12.421835201228115
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00013976093556418182,
+            "raw_frobenius_sq": 0.00033461300074576157,
+            "raw_orthogonality_error": 0.02636294533726418,
+            "raw_det_error": 0.006411358248442411,
+            "angle_deg_mean": 0.4348847518597783,
+            "angle_deg_p95": 0.7883956940641211,
+            "angle_deg_max": 1.4507117434762884,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.513537569240383
+          }
+        }
+      },
+      {
+        "head": "r6",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0008482410339638591,
+          "full": {
+            "rotation_frobenius_sq": 0.0009496453929243522,
+            "raw_frobenius_sq": 0.0009496452800717282,
+            "raw_orthogonality_error": 1.430220250780799e-07,
+            "raw_det_error": 7.508788257837296e-08,
+            "angle_deg_mean": 1.1451471376334281,
+            "angle_deg_p95": 2.067838321975651,
+            "angle_deg_max": 2.8468626212406893,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.1262918393146093
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0008860416741873039,
+            "raw_frobenius_sq": 0.0008860417743032643,
+            "raw_orthogonality_error": 1.4120676817361823e-07,
+            "raw_det_error": 7.409835234284401e-08,
+            "angle_deg_mean": 1.1022072320604703,
+            "angle_deg_p95": 1.9682307703239694,
+            "angle_deg_max": 3.0669380770498176,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.1450373648483658
+          }
+        }
+      },
+      {
+        "head": "r6",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0008482410339638591,
+          "full": {
+            "rotation_frobenius_sq": 0.0009496453929243522,
+            "raw_frobenius_sq": 0.0009496452800717282,
+            "raw_orthogonality_error": 1.430220250780799e-07,
+            "raw_det_error": 7.508788257837296e-08,
+            "angle_deg_mean": 1.1451471376334281,
+            "angle_deg_p95": 2.067838321975651,
+            "angle_deg_max": 2.8468626212406893,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.1262918393146093
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0008860416741873039,
+            "raw_frobenius_sq": 0.0008860417743032643,
+            "raw_orthogonality_error": 1.4120676817361823e-07,
+            "raw_det_error": 7.409835234284401e-08,
+            "angle_deg_mean": 1.1022072320604703,
+            "angle_deg_p95": 1.9682307703239694,
+            "angle_deg_max": 3.0669380770498176,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.1450373648483658
+          }
+        }
+      },
+      {
+        "head": "r6",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0002448773884680122,
+          "full": {
+            "rotation_frobenius_sq": 0.8311501665208064,
+            "raw_frobenius_sq": 0.8311501676843651,
+            "raw_orthogonality_error": 1.7249824793946633e-07,
+            "raw_det_error": 7.584458217024803e-08,
+            "angle_deg_mean": 27.65212913032392,
+            "angle_deg_p95": 107.98921643959133,
+            "angle_deg_max": 178.76582119161728,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 19.819560601067224
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00024596855469834113,
+            "raw_frobenius_sq": 0.00024596854795773144,
+            "raw_orthogonality_error": 1.5393995421385693e-07,
+            "raw_det_error": 7.648486644029617e-08,
+            "angle_deg_mean": 0.5797543396495468,
+            "angle_deg_p95": 1.0402143526330814,
+            "angle_deg_max": 1.6775570304425915,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6390480745997943
+          }
+        }
+      },
+      {
+        "head": "euler",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.501351535320282,
+          "full": {
+            "rotation_frobenius_sq": 0.2640648798810484,
+            "raw_frobenius_sq": 0.264064880672893,
+            "raw_orthogonality_error": 1.2537352027627433e-07,
+            "raw_det_error": 5.320180207490921e-08,
+            "angle_deg_mean": 11.574712032480637,
+            "angle_deg_p95": 51.22548977547627,
+            "angle_deg_max": 161.9426829348482,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 24.57208607442576
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.01941418770487768,
+            "raw_frobenius_sq": 0.019414187994269076,
+            "raw_orthogonality_error": 1.2337030642883838e-07,
+            "raw_det_error": 5.157198756933212e-08,
+            "angle_deg_mean": 4.961614486325127,
+            "angle_deg_p95": 10.103321093009646,
+            "angle_deg_max": 21.248441885819304,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 8.89705284311928
+          }
+        }
+      },
+      {
+        "head": "euler",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.501351535320282,
+          "full": {
+            "rotation_frobenius_sq": 0.2640648798810484,
+            "raw_frobenius_sq": 0.264064880672893,
+            "raw_orthogonality_error": 1.2537352027627433e-07,
+            "raw_det_error": 5.320180207490921e-08,
+            "angle_deg_mean": 11.574712032480637,
+            "angle_deg_p95": 51.22548977547627,
+            "angle_deg_max": 161.9426829348482,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 24.57208607442576
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.01941418770487768,
+            "raw_frobenius_sq": 0.019414187994269076,
+            "raw_orthogonality_error": 1.2337030642883838e-07,
+            "raw_det_error": 5.157198756933212e-08,
+            "angle_deg_mean": 4.961614486325127,
+            "angle_deg_p95": 10.103321093009646,
+            "angle_deg_max": 21.248441885819304,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 8.89705284311928
+          }
+        }
+      },
+      {
+        "head": "euler",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0010146977147087455,
+          "full": {
+            "rotation_frobenius_sq": 2.3162074435296116,
+            "raw_frobenius_sq": 2.316207450646442,
+            "raw_orthogonality_error": 1.2147086482428646e-07,
+            "raw_det_error": 4.778848960995674e-08,
+            "angle_deg_mean": 56.27851641931879,
+            "angle_deg_p95": 160.97532799473387,
+            "angle_deg_max": 179.70485721344494,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 51.86782101870128
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0006724741737912611,
+            "raw_frobenius_sq": 0.0006724741776812659,
+            "raw_orthogonality_error": 1.2184457694805511e-07,
+            "raw_det_error": 4.854518920183182e-08,
+            "angle_deg_mean": 0.8588608012326058,
+            "angle_deg_p95": 1.9876218501573208,
+            "angle_deg_max": 5.135255576398165,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 1.362983562488472
+          }
+        }
+      },
+      {
+        "head": "adjugate",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0008666240028105676,
+          "full": {
+            "rotation_frobenius_sq": 0.00035980980785490206,
+            "raw_frobenius_sq": 0.0009105494452737728,
+            "raw_orthogonality_error": 0.04502556776664278,
+            "raw_det_error": 0.013023149222135544,
+            "angle_deg_mean": 0.7037526013488735,
+            "angle_deg_p95": 1.2548611625613837,
+            "angle_deg_max": 2.0172580072797324,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.722773041144273
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00030306941462615946,
+            "raw_frobenius_sq": 0.0008568689247483615,
+            "raw_orthogonality_error": 0.044974465719697626,
+            "raw_det_error": 0.012894817627966404,
+            "angle_deg_mean": 0.6506257102717735,
+            "angle_deg_p95": 1.1280207289357256,
+            "angle_deg_max": 1.6611740432001967,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6365485086455672
+          }
+        }
+      },
+      {
+        "head": "adjugate",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0008666240028105676,
+          "full": {
+            "rotation_frobenius_sq": 0.00035980980785490206,
+            "raw_frobenius_sq": 0.0009105494452737728,
+            "raw_orthogonality_error": 0.04502556776664278,
+            "raw_det_error": 0.013023149222135544,
+            "angle_deg_mean": 0.7037526013488735,
+            "angle_deg_p95": 1.2548611625613837,
+            "angle_deg_max": 2.0172580072797324,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.722773041144273
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00030306941462615946,
+            "raw_frobenius_sq": 0.0008568689247483615,
+            "raw_orthogonality_error": 0.044974465719697626,
+            "raw_det_error": 0.012894817627966404,
+            "angle_deg_mean": 0.6506257102717735,
+            "angle_deg_p95": 1.1280207289357256,
+            "angle_deg_max": 1.6611740432001967,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6365485086455672
+          }
+        }
+      },
+      {
+        "head": "adjugate",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0002581667504273355,
+          "full": {
+            "rotation_frobenius_sq": 0.17041766838799316,
+            "raw_frobenius_sq": 0.3816463705493143,
+            "raw_orthogonality_error": 0.6552637045054542,
+            "raw_det_error": 0.46970194578170776,
+            "angle_deg_mean": 13.782771529378993,
+            "angle_deg_p95": 31.254776068895794,
+            "angle_deg_max": 39.99456775780782,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 12.623931910344982
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.000105231395305634,
+            "raw_frobenius_sq": 0.0002576055123665067,
+            "raw_orthogonality_error": 0.023541054369425184,
+            "raw_det_error": 0.006083708256483078,
+            "angle_deg_mean": 0.37916701654260243,
+            "angle_deg_p95": 0.6723644402187305,
+            "angle_deg_max": 1.2086334922350315,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.3854310638706511
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0002578078710939735,
+          "full": {
+            "rotation_frobenius_sq": 0.00040956661322175087,
+            "raw_frobenius_sq": 0.0010308344057337207,
+            "raw_orthogonality_error": 0.04780800350872913,
+            "raw_det_error": 0.013061663135886192,
+            "angle_deg_mean": 0.7474049534213444,
+            "angle_deg_p95": 1.363031662472946,
+            "angle_deg_max": 2.1979817036320908,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.7602842538961361
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0003766255096491433,
+            "raw_frobenius_sq": 0.0009345076672431475,
+            "raw_orthogonality_error": 0.04520683749359174,
+            "raw_det_error": 0.013846524059772491,
+            "angle_deg_mean": 0.7233377297206617,
+            "angle_deg_p95": 1.2618204260735728,
+            "angle_deg_max": 1.9233821336683323,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6655164867331743
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0002578078710939735,
+          "full": {
+            "rotation_frobenius_sq": 0.00040956661322175087,
+            "raw_frobenius_sq": 0.0010308344057337207,
+            "raw_orthogonality_error": 0.04780800350872913,
+            "raw_det_error": 0.013061663135886192,
+            "angle_deg_mean": 0.7474049534213444,
+            "angle_deg_p95": 1.363031662472946,
+            "angle_deg_max": 2.1979817036320908,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.7602842538961361
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.0003766255096491433,
+            "raw_frobenius_sq": 0.0009345076672431475,
+            "raw_orthogonality_error": 0.04520683749359174,
+            "raw_det_error": 0.013846524059772491,
+            "angle_deg_mean": 0.7233377297206617,
+            "angle_deg_p95": 1.2618204260735728,
+            "angle_deg_max": 1.9233821336683323,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.6655164867331743
+          }
+        }
+      },
+      {
+        "head": "projector",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 8.713690476724878e-05,
+          "full": {
+            "rotation_frobenius_sq": 0.13544250268389602,
+            "raw_frobenius_sq": 0.32186726357988044,
+            "raw_orthogonality_error": 0.612572584518358,
+            "raw_det_error": 0.44098910689353943,
+            "angle_deg_mean": 12.385117031400483,
+            "angle_deg_p95": 26.36274464916747,
+            "angle_deg_max": 36.28868811263628,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 11.579015848434068
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00012175306174545516,
+            "raw_frobenius_sq": 0.0002901972159609631,
+            "raw_orthogonality_error": 0.024708082338271285,
+            "raw_det_error": 0.006517353467643261,
+            "angle_deg_mean": 0.4083084790850157,
+            "angle_deg_p95": 0.733418904040357,
+            "angle_deg_max": 1.4211795751753227,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.47453393382510944
+          }
+        }
+      },
+      {
+        "head": "signed",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.25190025568008423,
+          "full": {
+            "rotation_frobenius_sq": 5.286931786172007,
+            "raw_frobenius_sq": 5.286931787216096,
+            "raw_orthogonality_error": 2.464022321284315e-07,
+            "raw_det_error": 1.7212005332112312e-07,
+            "angle_deg_mean": 113.83634980880444,
+            "angle_deg_p95": 173.42980747119753,
+            "angle_deg_max": 179.98288149175576,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 126.06094467933012
+          },
+          "positive": {
+            "rotation_frobenius_sq": 6.917151751483649,
+            "raw_frobenius_sq": 6.917151755709915,
+            "raw_orthogonality_error": 2.469834367456122e-07,
+            "raw_det_error": 1.7439015209674835e-07,
+            "angle_deg_mean": 143.65109172907262,
+            "angle_deg_p95": 177.64929357549826,
+            "angle_deg_max": 179.9550359169075,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 142.42371167220315
+          }
+        }
+      },
+      {
+        "head": "signed",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0028996539767831564,
+          "full": {
+            "rotation_frobenius_sq": 0.011512367753146707,
+            "raw_frobenius_sq": 0.01151236769959614,
+            "raw_orthogonality_error": 2.5436768453083236e-07,
+            "raw_det_error": 1.7747515812516212e-07,
+            "angle_deg_mean": 3.132533732452811,
+            "angle_deg_p95": 6.43840210905538,
+            "angle_deg_max": 31.50678685418427,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 8.642793023625966
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.018577582015358664,
+            "raw_frobenius_sq": 0.01857758183726813,
+            "raw_orthogonality_error": 2.6472220855869295e-07,
+            "raw_det_error": 1.8830178305506706e-07,
+            "angle_deg_mean": 3.3136989413351627,
+            "angle_deg_p95": 6.148557488687499,
+            "angle_deg_max": 94.32199687557646,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 10.345788051207979
+          }
+        }
+      },
+      {
+        "head": "signed",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 8.09886296337936e-06,
+          "full": {
+            "rotation_frobenius_sq": 1.8430598127546318,
+            "raw_frobenius_sq": 1.8430598221491183,
+            "raw_orthogonality_error": 2.4240590551052055e-07,
+            "raw_det_error": 1.6624107956886292e-07,
+            "angle_deg_mean": 47.44946046492177,
+            "angle_deg_p95": 152.66497115757787,
+            "angle_deg_max": 179.70887220795996,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 42.13369336958982
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00018701180357088052,
+            "raw_frobenius_sq": 0.0001870118255828568,
+            "raw_orthogonality_error": 2.5266234905968685e-07,
+            "raw_det_error": 1.7648562788963318e-07,
+            "angle_deg_mean": 0.5069075129724401,
+            "angle_deg_p95": 0.9085508116550867,
+            "angle_deg_max": 1.5660287793898924,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.5630682885229623
+          }
+        }
+      },
+      {
+        "head": "canonical",
+        "domain": "full",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0028996539767831564,
+          "full": {
+            "rotation_frobenius_sq": 0.011512367753146707,
+            "raw_frobenius_sq": 0.01151236769959614,
+            "raw_orthogonality_error": 2.5436768453083236e-07,
+            "raw_det_error": 1.7747515812516212e-07,
+            "angle_deg_mean": 3.132533732452811,
+            "angle_deg_p95": 6.43840210905538,
+            "angle_deg_max": 31.50678685418427,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 8.642793023625966
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.018577582015358664,
+            "raw_frobenius_sq": 0.01857758183726813,
+            "raw_orthogonality_error": 2.6472220855869295e-07,
+            "raw_det_error": 1.8830178305506706e-07,
+            "angle_deg_mean": 3.3136989413351627,
+            "angle_deg_p95": 6.148557488687499,
+            "angle_deg_max": 94.32199687557646,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 10.345788051207979
+          }
+        }
+      },
+      {
+        "head": "canonical",
+        "domain": "hemisphere",
+        "final": {
+          "step": 5000,
+          "training_objective": 0.0028996539767831564,
+          "full": {
+            "rotation_frobenius_sq": 0.011512367753146707,
+            "raw_frobenius_sq": 0.01151236769959614,
+            "raw_orthogonality_error": 2.5436768453083236e-07,
+            "raw_det_error": 1.7747515812516212e-07,
+            "angle_deg_mean": 3.132533732452811,
+            "angle_deg_p95": 6.43840210905538,
+            "angle_deg_max": 31.50678685418427,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 8.642793023625966
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.018577582015358664,
+            "raw_frobenius_sq": 0.01857758183726813,
+            "raw_orthogonality_error": 2.6472220855869295e-07,
+            "raw_det_error": 1.8830178305506706e-07,
+            "angle_deg_mean": 3.3136989413351627,
+            "angle_deg_p95": 6.148557488687499,
+            "angle_deg_max": 94.32199687557646,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 10.345788051207979
+          }
+        }
+      },
+      {
+        "head": "canonical",
+        "domain": "positive",
+        "final": {
+          "step": 5000,
+          "training_objective": 8.09886296337936e-06,
+          "full": {
+            "rotation_frobenius_sq": 1.8430598127546318,
+            "raw_frobenius_sq": 1.8430598221491183,
+            "raw_orthogonality_error": 2.4240590551052055e-07,
+            "raw_det_error": 1.6624107956886292e-07,
+            "angle_deg_mean": 47.44946046492177,
+            "angle_deg_p95": 152.66497115757787,
+            "angle_deg_max": 179.70887220795996,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 42.13369336958982
+          },
+          "positive": {
+            "rotation_frobenius_sq": 0.00018701180357088052,
+            "raw_frobenius_sq": 0.0001870118255828568,
+            "raw_orthogonality_error": 2.5266234905968685e-07,
+            "raw_det_error": 1.7648562788963318e-07,
+            "angle_deg_mean": 0.5069075129724401,
+            "angle_deg_p95": 0.9085508116550867,
+            "angle_deg_max": 1.5660287793898924,
+            "seam_count": 98,
+            "seam_angle_deg_mean": 0.5630682885229623
+          }
+        }
+      }
+    ],
+    "identical_full_and_hemisphere_histories": [
+      "quaternion",
+      "matrix",
+      "r6",
+      "euler",
+      "adjugate",
+      "projector",
+      "canonical"
+    ]
+  }
+}

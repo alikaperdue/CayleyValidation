@@ -6,4 +6,4 @@
 
 Returned CPU/GPU FP64 and GPU FP32 results have been reviewed.
 [Public evidence](results/README.md) supports the completed findings. The historical review
-and its saved evidence remain at [1912.01351](../1912.01351/README.md).
+and its saved evidence remain at [1912.01351](README-HISTORICAL.md).

@@ -1,6 +1,6 @@
 # Experiment guide
 
-This campaign uses [trusted CayleyKernel products](../../../tests/papers/radius_1505_01670v1/experiments.py).
+This campaign uses [trusted CayleyKernel products](../../../tests/papers/arxiv_1505_01670v1/experiments.py).
 It tests paper-specific functions and numerical evaluation strategies, not
 CayleyKernel or elementary tower properties. The [findings](FINDINGS.md) analyze
 the three returned runs; [public evidence](results/README.md) preserves their

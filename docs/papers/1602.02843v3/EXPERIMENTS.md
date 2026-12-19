@@ -5,8 +5,8 @@ Protocol `bales-periodicity-v3-1` lives in
 with a [report runner](../../../tests/papers/arxiv_1602_02843v3/run.py) and
 [CPU implementation checks](../../../tests/papers/arxiv_1602_02843v3/test_companion.py).
 See the [summary](1602.02843v3.md) for the printed formulas and deductions.
-This suite is independent of the older `arxiv_1602_02843` draft and
-`test_desktop_historical_1602_02843v3.py` historical campaign; neither is changed or used by this runner.
+This suite is independent of the [earlier draft](../../../tests/papers/arxiv_1602_02843v3/historical/)
+and the [historical desktop campaign](../../../tests/papers/arxiv_1602_02843v3/test_desktop_historical_1602_02843v3.py).
 
 | Report case | Paper location / role | Complete default CPU coverage and criterion |
 | --- | --- | --- |

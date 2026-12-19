@@ -12,5 +12,5 @@ Version-specific research companion for `math-0702075v2.pdf`.
 The reviewed campaign contains 321 measurements across CPU FP64, GPU FP64
 and GPU FP32. It supports the tested main formulas, reproduces two printed
 statement discrepancies and exposes numerical rank limits near the D-locus.
-The [historical companion](../math.0702075/README.md) remains separate.
+The [historical companion](README-HISTORICAL.md) remains separate.
 CayleyKernel products and basis conventions are trusted inputs throughout.

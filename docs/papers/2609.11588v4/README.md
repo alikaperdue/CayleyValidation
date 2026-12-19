@@ -38,6 +38,6 @@ Fresh runs must use new output directories; see [REPRODUCE.md](REPRODUCE.md).
 
 The pre-existing [historical findings](FINDINGS-HISTORICAL.md) and
 [historical evidence](results/README.md) are preserved separately and are not
-pooled with this campaign. The earlier [v1 companion](../2609.11588v1/README.md)
+pooled with this campaign. The earlier [v1 companion](README-HISTORICAL-v1.md)
 is also separate. No additional experiment is required for the stated finite
 findings. No commit or push has been made.

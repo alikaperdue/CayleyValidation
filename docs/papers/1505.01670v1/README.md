@@ -7,4 +7,4 @@
 The CPU float64, GPU float64 and GPU float32 reports have been reviewed.
 All required cases passed; the findings retain printed-claim discrepancies
 and numerical limitations recorded inside those passing reports.
-The [historical review](../1505.01670/README.md) is preserved separately.
+The [historical review](README-HISTORICAL.md) is preserved separately.

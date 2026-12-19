@@ -42,13 +42,13 @@ current checkout matches them. Counts below are passed / skipped.
 | [2001.11797v4](../2001.11797v4/README.md) | A comparison of vector symbolic architectures | 7 / 0 | Prior review | [JSON](../2001.11797v4/results/results.json) |
 | [2002.01113v1](../2002.01113v1/README.md) | Efficient Riemannian optimization on the Stiefel manifold via the Cayley transform | 6 / 0 | Prior review | [JSON](../2002.01113v1/results/results.json) |
 | [20220019441](../20220019441/README.md) | Circuits, methods, and articles of manufacture for hyper-dimensional computing systems and related applications | 11 / 0 | Prior review | [JSON](../20220019441/results/results.json) |
-| [2205.07986v2](../2205.07986v2/README.md) | The twisted group algebra structure of the Cayley-Dickson algebra | 8 / 0 | After relevance filter | [JSON](../2205.07986v2/results/results.json) |
+| [2205.07986v2](../2205.07986v1/README-HISTORICAL-v2.md) | The twisted group algebra structure of the Cayley-Dickson algebra | 8 / 0 | After relevance filter | [JSON](../2205.07986v2/results/results.json) |
 | [2306.15889v4](../2306.15889v4/README.md) | Alternating roots of polynomials over Cayley-Dickson algebras | 9 / 0 | After relevance filter | [JSON](../2306.15889v4/results/results.json) |
 | [2311.02269v1](../2311.02269v1/README.md) | All Hurwitz algebras from 3D geometric algebras | 8 / 0 | After relevance filter | [JSON](../2311.02269v1/results/results.json) |
 | [2407.00449v5](../2407.00449v5/README.md) | Fully tensorial approach to hypercomplex-valued neural networks | 7 / 0 | After relevance filter | [JSON](../2407.00449v5/results/results.json) |
 | [2503.12402v1](../2503.12402v1/README.md) | A calibration in R16 and Federer's product question | 7 / 0 | After relevance filter | [JSON](../2503.12402v1/results/results.json) |
 | [2505.11747v3](../2505.11747v3/README.md) | Structure of the Cayley-Dickson algebras | 10 / 0 | After relevance filter | [JSON](../2505.11747v3/results/results.json) |
-| [2609.11588v1](../2609.11588v1/README.md) | Quasilinear multiplication in the real Cayley-Dickson tower | 7 / 0 | After relevance filter | [JSON](../2609.11588v1/results/results.json) |
+| [2609.11588v1](../2609.11588v4/README-HISTORICAL-v1.md) | Quasilinear multiplication in the real Cayley-Dickson tower | 7 / 0 | After relevance filter | [JSON](../2609.11588v1/results/results.json) |
 
 ## Reproduce the checks
 
@@ -83,7 +83,7 @@ when their prerequisites are available.
 
 ## Deeper checks and significant findings
 
-- [Explicit twist formula](../2205.07986v2/README.md): all 1,048,576 ordered
+- [Explicit twist formula](../2205.07986v1/README-HISTORICAL-v2.md): all 1,048,576 ordered
   basis pairs in dimension 1024, plus sampled indices up to 4096 bits;
   discrepancies in the worked degree example and a displayed equation
   are recorded alongside the independent recursive comparison.
@@ -105,7 +105,7 @@ when their prerequisites are available.
   support counts through dimension 128, subalgebra counts, all printed
   prime/mode products and split-algebra comparisons. Several prose/table
   count discrepancies and sign-counting conventions are documented.
-- [Quasilinear multiplication](../2609.11588v1/README.md): an independent
+- [Quasilinear multiplication](../2609.11588v4/README-HISTORICAL-v1.md): an independent
   [NumPy CPU implementation](https://github.com/alikaperdue/CayleyKernel/blob/12850af9feab89b5fb9993feeae2d8f8b0e3c0e5/scripts/quasilinear_cd.py) reproduces
   the recursion and arithmetic-count table. Actual dense calculations
   reach level 20 (1,048,576 coefficients). Four coordinates of each fully

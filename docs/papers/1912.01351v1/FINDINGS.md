@@ -198,7 +198,7 @@ one evaluation point and one seed. No certified infinite-series error bounds,
 algebraicity of Legendre constants, Galois construction, Hilbert-twelfth-problem
 result, higher-algebra extension or gauge-theory application follows. Section 3's
 lattice qualifications and higher-dimensional analytic issues remain covered by
-the [historical review](../1912.01351/FINDINGS.md), not newly established here.
+the [historical review](FINDINGS-HISTORICAL.md), not newly established here.
 
 No additional run is required for these scoped conclusions. Larger cutoffs and
 second-seed scans remain optional future work; they cannot replace the analytic

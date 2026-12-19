@@ -25,15 +25,15 @@ global cases plus four per dimension give **22 case records**. GPU reports
 still identify host calculations explicitly.
 
 ```bash
-.venv/bin/python -m tests.papers.radius_1505_01670v1.run \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.run \
   --backend cpu --dtype float64 \
   --output validation-output/1505.01670v1/cpu-f64-01
 
-.venv/bin/python -m tests.papers.radius_1505_01670v1.run \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.run \
   --backend gpu --dtype float64 \
   --output validation-output/1505.01670v1/gpu-f64-01
 
-.venv/bin/python -m tests.papers.radius_1505_01670v1.run \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.run \
   --backend gpu --dtype float32 \
   --output validation-output/1505.01670v1/gpu-f32-01
 ```
@@ -66,7 +66,7 @@ and transverse error growth with the same primary parameters. Check
 spectral calculations still originate in host float64 as disclosed in the guide.
 
 ```bash
-.venv/bin/python -m tests.papers.radius_1505_01670v1.run \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.run \
   --backend cpu --dtype longdouble \
   --output validation-output/1505.01670v1/cpu-longdouble-01
 ```
@@ -78,7 +78,7 @@ For paired device evidence, repeat with `--backend gpu --dtype float64` and
 output `validation-output/1505.01670v1/scan-gpu-f64-01`.
 
 ```bash
-.venv/bin/python -m tests.papers.radius_1505_01670v1.run \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.run \
   --backend cpu --dtype float64 --dimensions 16 32 64 \
   --samples 8 --cutoff 256 --seed 150501671 \
   --output validation-output/1505.01670v1/scan-cpu-f64-01
@@ -146,7 +146,7 @@ To reconstruct the measured code in separate checkouts, use that kernel
 revision as a base and overlay `source/kernel-python/*` into its
 `CayleyKernel/` directory and `source/kernel-source/*` into its root. In a
 separate validation checkout, overlay `source/campaign/*` into
-`tests/papers/radius_1505_01670v1/` and `source/validation/*` into its root.
+`tests/papers/arxiv_1505_01670v1/` and `source/validation/*` into its root.
 Install and build using the commands above. The archived Stage 1 runner hashes
 only the files that existed then; later review/evidence-test modules do not
 alter the original measurements. Documentation hashes identify the original
@@ -155,7 +155,7 @@ design, not the subsequently completed findings.
 The original three local reports can regenerate a fresh public extract with:
 
 ```bash
-.venv/bin/python -m tests.papers.radius_1505_01670v1.review \
+.venv/bin/python -m tests.papers.arxiv_1505_01670v1.review \
   --input-root validation-output/1505.01670v1 \
   --output validation-output/1505.01670v1/reexport-01
 ```
@@ -171,9 +171,9 @@ original raw reports nor a GPU.
 ## Implementation and repository checks
 
 ```bash
-.venv/bin/python -m pytest -q tests/papers/radius_1505_01670v1
-.venv/bin/ruff check tests/papers/radius_1505_01670v1
-.venv/bin/ruff format --check tests/papers/radius_1505_01670v1
+.venv/bin/python -m pytest -q tests/papers/arxiv_1505_01670v1
+.venv/bin/ruff check tests/papers/arxiv_1505_01670v1
+.venv/bin/ruff format --check tests/papers/arxiv_1505_01670v1
 .venv/bin/python -m pytest -q -m 'cpu and not slow' tests/
 ```
 

@@ -40,7 +40,7 @@ files absent from the intentional SHA256SUMS inventory:
 | `involutive_dimagmas/test_evidence.py` | 6 |
 | `phase_transport_routing/test_evidence.py` | 7 |
 | `quasiperiodic_transport/test_review.py` | 7 |
-| `radius_1505_01670v1/test_evidence.py` | 7 |
+| `arxiv_1505_01670v1/test_evidence.py` | 7 |
 | `stable_geometric_quantum_simulation/test_evidence.py` | 4 |
 
 Separate read-only checks confirmed that every listed file in these eight

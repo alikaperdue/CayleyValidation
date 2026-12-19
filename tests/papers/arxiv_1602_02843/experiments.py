@@ -6,7 +6,7 @@ from itertools import product
 import numpy as np
 from CayleyKernel import cpu_multiply, twist
 
-from tests.papers.desktop_batch.shuffle import omega
+from tests.support.shuffle import omega
 
 
 def reverse(p, width):

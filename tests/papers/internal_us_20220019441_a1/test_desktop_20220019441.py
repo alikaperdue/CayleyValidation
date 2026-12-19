@@ -2,7 +2,7 @@
 import unittest
 from itertools import product
 
-from .common import e, gpu_replay, mul
+from tests.support.common import e, gpu_replay, mul
 
 try:
     import numpy as np

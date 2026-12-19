@@ -18,11 +18,11 @@ module indices would test a different statement.
 ## Reproduce and inspect results
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_1602_02843v3.py -v
+python3 -m pytest tests/papers/arxiv_1602_02843v3/test_desktop_historical_1602_02843v3.py -v
 ```
 
 See `results/` for per-test outcomes and source/PDF hashes. All implemented
-tests live in `tests/papers/desktop_batch/test_1602_02843v3.py`.
+tests live in `tests/papers/arxiv_1602_02843v3/test_desktop_historical_1602_02843v3.py`.
 
 ## Every test, in section order
 

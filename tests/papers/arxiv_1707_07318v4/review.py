@@ -166,7 +166,7 @@ def publish(raw_root, output, validation_root, kernel_root):
     # Import-only glue not fingerprinted by the measured runner; these are review-time copies.
     for relative in (
         "tests/papers/__init__.py",
-        "tests/papers/desktop_batch/__init__.py",
+        "tests/support/__init__.py",
         "tests/papers/arxiv_2608_28176/__init__.py",
         "tests/papers/arxiv_2608_28176/algebra.py",
     ):

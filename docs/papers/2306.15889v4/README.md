@@ -10,10 +10,10 @@ norms in a composition division algebra. A second construction, the
 "alternating friend", turns these into regular roots in the next doubling.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2306_15889v4 -v
+python3 -m unittest tests.papers.arxiv_2306_15889v4.test_desktop_2306_15889v4 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2306_15889v4.py`; results and the
+Code: `tests/papers/arxiv_2306_15889v4/test_desktop_2306_15889v4.py`; results and the
 exact rank counterexample: `results/`. CPU arithmetic is exact except the
 explicit numerical root-solver test. NumPy is optional for that test.
 

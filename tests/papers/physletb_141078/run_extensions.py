@@ -89,7 +89,7 @@ def main():
             del test.EVIDENCE['unit_profiles']
         sources=list(Path(__file__).parent.glob('*.py'))+[
             KERNEL_ROOT/'CayleyKernel/__init__.py',KERNEL_ROOT/'CayleyKernel/_cpu.py',KERNEL_ROOT/'CayleyKernel/_algebra.py',
-            root/'tests/papers/desktop_batch/common.py',root/'tests/support/type_replay.py',
+            root/'tests/support/common.py',root/'tests/support/type_replay.py',
             root/'tests/papers/arxiv_2608_28176/algebra.py']
         report={'date':datetime.now(ZoneInfo('America/Vancouver')).isoformat(),
             'original_paper':{'doi':'10.1016/j.physletb.2026.141078','sha256':sha(args.paper) if args.paper else None},

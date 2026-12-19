@@ -8,10 +8,10 @@ The finite zero-divisor counts describe particular **basis-pair families**,
 not all zero divisors with arbitrary real coefficients.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2505_11747v3 -v
+python3 -m unittest tests.papers.arxiv_2505_11747v3.test_desktop_2505_11747v3 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2505_11747v3.py`; exact count tables,
+Code: `tests/papers/arxiv_2505_11747v3/test_desktop_2505_11747v3.py`; exact count tables,
 split counts, outcomes and provenance in `results/`.
 
 ## Every coded test in section order

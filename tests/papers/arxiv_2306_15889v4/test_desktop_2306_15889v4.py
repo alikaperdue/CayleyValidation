@@ -5,7 +5,7 @@ from fractions import Fraction as Q
 
 from tests.papers.arxiv_2608_28176.algebra import Algebra, witness
 
-from .common import add, close, conj, e, gpu_replay, mul, neg, pair, rank, scale
+from tests.support.common import add, close, conj, e, gpu_replay, mul, neg, pair, rank, scale
 
 MEASUREMENTS={}
 

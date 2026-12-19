@@ -3,8 +3,8 @@ import random
 import unittest
 from itertools import product
 
-from .common import e, gpu_replay
-from .shuffle import kernel_shuffle, omega
+from tests.support.common import e, gpu_replay
+from tests.support.shuffle import kernel_shuffle, omega
 
 
 

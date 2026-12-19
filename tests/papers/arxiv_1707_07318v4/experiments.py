@@ -9,8 +9,8 @@ from itertools import product
 import CayleyKernel as ck
 import numpy as np
 
-from tests.papers.desktop_batch.shuffle import tree2
-from tests.papers.desktop_batch.test_1707_07318v4 import PAIRS, TRIPLES, sign
+from tests.support.shuffle import tree2
+from tests.papers.arxiv_1707_07318v4.test_desktop_historical_1707_07318v4 import PAIRS, TRIPLES, sign
 
 KINDS = ("P0", "P1", "P2", "P3", "P0T", "P1T", "P2T", "P3T")
 

@@ -10,12 +10,12 @@ not identify ordinary matrix multiplication with a Cayley-Dickson product.
 ## Run / results
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_1703_00144v4.py -v
+python3 -m pytest tests/papers/arxiv_1703_00144v4/test_desktop_1703_00144v4.py -v
 ```
 
 NumPy is required for these matrix experiments. Outcomes, dependency skips,
 source hashes and PDF hash are recorded under `results/`. All coded tests
-are in `tests/papers/desktop_batch/test_1703_00144v4.py`.
+are in `tests/papers/arxiv_1703_00144v4/test_desktop_1703_00144v4.py`.
 
 ## Tests in section order
 

@@ -32,10 +32,6 @@ def provenance():
     files = list(Path(__file__).parent.glob("*.py"))
     files += [ROOT / "tests" / "__init__.py"]
     files += list((ROOT / "tests/support").glob("*.py"))
-    files += [
-        ROOT / "tests/papers/desktop_batch" / name
-        for name in ("shuffle.py", "common.py", "test_1707_07318v4.py")
-    ]
     hashes = {"validation/" + p.relative_to(ROOT).as_posix(): digest(p) for p in files}
     for p in sorted((KERNEL_ROOT / "CayleyKernel").glob("*.py")):
         hashes["kernel/" + p.relative_to(KERNEL_ROOT).as_posix()] = digest(p)

@@ -4,7 +4,7 @@ import unittest
 from fractions import Fraction as Q
 from itertools import combinations, product
 
-from .common import close, e, gpu_replay, mul, phase
+from tests.support.common import close, e, gpu_replay, mul, phase
 
 
 

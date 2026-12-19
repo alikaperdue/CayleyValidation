@@ -6,7 +6,7 @@ from itertools import product
 import CayleyKernel as CK
 from tests.support.oracles import iterative_doubling_sign
 
-from .common import (
+from tests.support.common import (
     Algebra,
     basis_product,
     conj,

@@ -7,10 +7,10 @@ Poppler; mathematical formulas used below were checked against their
 surrounding definitions. OCR is a reading aid, not the test oracle.
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_20220019441.py -v
+python3 -m pytest tests/papers/internal_us_20220019441_a1/test_desktop_20220019441.py -v
 ```
 
-Code: `tests/papers/desktop_batch/test_20220019441.py`; raw finite experiment
+Code: `tests/papers/internal_us_20220019441_a1/test_desktop_20220019441.py`; raw finite experiment
 measurements and historical outcome/PDF/source provenance: `results/`.
 OCR was performed with external Poppler/Tesseract tools; no OCR helper is
 required to run the committed tests.

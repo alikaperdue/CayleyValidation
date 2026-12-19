@@ -7,10 +7,10 @@ R16 is built independently by exterior algebra; it is **not** an ordinary
 sedenion product. The paper explicitly notes that obstruction in Remark 2.4.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2503_12402v1 -v
+python3 -m unittest tests.papers.arxiv_2503_12402v1.test_desktop_2503_12402v1 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2503_12402v1.py`. Exact scalar
+Code: `tests/papers/arxiv_2503_12402v1/test_desktop_2503_12402v1.py`. Exact scalar
 invariants and sampled frame values are saved in `results/` with provenance.
 The form arithmetic uses exact integers/fractions. Complex volume expansion
 has integral real/imaginary coefficients; these are converted to real integer

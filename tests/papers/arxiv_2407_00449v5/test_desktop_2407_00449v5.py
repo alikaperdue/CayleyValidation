@@ -2,7 +2,7 @@
 import unittest
 from itertools import product
 
-from .common import add, gpu_replay, mul
+from tests.support.common import add, gpu_replay, mul
 from tests.support.oracles import iterative_doubling_sign
 
 try:

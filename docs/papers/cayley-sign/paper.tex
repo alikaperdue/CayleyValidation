@@ -456,7 +456,7 @@ commands.
   192, and 256. The first-set cases include both values of the other
   operand's bit and both operand orders.
 \item The CPU class in
-  \path{tests/papers/desktop_batch/test_2205_07986v2.py}
+  \path{tests/papers/arxiv_2205_07986v1/test_desktop_historical_2205_07986v2.py}
   passed all seven tests separately under Python and Rust. Its exhaustive
   test compares equation (4.1), the CPU interfaces, and an independent
   recurrence for all \(1{,}048{,}576\) pairs in dimension 1024.
@@ -565,7 +565,7 @@ for backend in python rust; do
     export CAYLEY_KERNEL_CPU_BACKEND="$backend"
     python "$paper_dir/check_widths.py"
     python -m unittest \
-        tests.papers.desktop_batch.test_2205_07986v2.Sections -v
+        tests.papers.arxiv_2205_07986v1.test_desktop_historical_2205_07986v2.Sections -v
 done
 \end{lstlisting}
 The reported Cargo build used \texttt{--offline} with cached crates.

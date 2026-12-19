@@ -4,7 +4,7 @@ from itertools import product
 
 from tests.papers.arxiv_2608_28176.algebra import witness
 
-from .common import Algebra, add, conj, e, gpu_replay, mul, pair, scale
+from tests.support.common import Algebra, add, conj, e, gpu_replay, mul, pair, scale
 
 try:
     import numpy as np

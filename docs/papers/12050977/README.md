@@ -12,11 +12,11 @@ This is a permutation encoder, not Cayley-Dickson multiplication.
 ## Run and recorded evidence
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_12050977.py -v
+python3 -m pytest tests/papers/internal_us_12050977_b2/test_desktop_12050977.py -v
 ```
 
 The adjacent results directory records test outcomes and PDF/source hashes.
-All tests are in `tests/papers/desktop_batch/test_12050977.py`.
+All tests are in `tests/papers/internal_us_12050977_b2/test_desktop_12050977.py`.
 
 ## Coverage in document order
 

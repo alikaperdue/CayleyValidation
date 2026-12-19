@@ -6,10 +6,10 @@ There is a useful bridge: a module basis unit induces a skew-symmetric real
 matrix J with J^2=-I, on which the matrix transform has a simple exact formula.
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_2002_01113v1.py -v
+python3 -m pytest tests/papers/arxiv_2002_01113v1/test_desktop_2002_01113v1.py -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2002_01113v1.py`; measured errors,
+Code: `tests/papers/arxiv_2002_01113v1/test_desktop_2002_01113v1.py`; measured errors,
 orthogonality defect, source/PDF hashes and outcomes in `results/`.
 
 ## All tests in section order

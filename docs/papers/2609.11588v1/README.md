@@ -13,9 +13,9 @@ with no coefficient conjugation. Three-real-product complex multiplication
 implements (3.5). This distinction is essential to the algorithm.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2609_11588v1 -v
+python3 -m unittest tests.papers.arxiv_2609_11588v4.test_desktop_historical_2609_11588v1 -v
 # Equivalent pytest selection including the slow level-20 CPU check:
-python3 -m pytest -v -m "" tests/papers/desktop_batch/test_2609_11588v1.py
+python3 -m pytest -v -m "" tests/papers/arxiv_2609_11588v4/test_desktop_historical_2609_11588v1.py
 ```
 
 Direct use from the CayleyKernel checkout with the validation environment active:
@@ -26,7 +26,7 @@ from scripts.quasilinear_cd import multiply
 result = multiply(a, b)  # real arrays, coefficient axis last; batch broadcasting
 ```
 
-Tests: `tests/papers/desktop_batch/test_2609_11588v1.py`. Exact arithmetic
+Tests: `tests/papers/arxiv_2609_11588v4/test_desktop_historical_2609_11588v1.py`. Exact arithmetic
 counts, dense extension measurements, environment and source/PDF hashes
 are in `results/`. NumPy is required for this companion.
 

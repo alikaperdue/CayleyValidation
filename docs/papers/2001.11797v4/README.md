@@ -8,10 +8,10 @@ The companion checks selected baseline ingredients, then runs a clearly
 separate CD binding experiment, including negative controls for invertibility.
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_2001_11797v4.py -v
+python3 -m pytest tests/papers/arxiv_2001_11797v4/test_desktop_2001_11797v4.py -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2001_11797v4.py`. Recorded numerical
+Code: `tests/papers/arxiv_2001_11797v4/test_desktop_2001_11797v4.py`. Recorded numerical
 scores, capacity cells, witnesses, outcomes and source/PDF hashes: `results/`.
 NumPy needed for baseline arrays; exact sparse CD uses signed public `basis()`.
 

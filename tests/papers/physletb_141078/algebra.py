@@ -4,7 +4,7 @@ from functools import lru_cache
 
 import sympy as s
 
-from tests.papers.desktop_batch.common import add, basis_product, conj, e, mul, scale
+from tests.support.common import add, basis_product, conj, e, mul, scale
 
 __all__ = [
     "add", "basis_product", "conj", "e", "mul", "scale",

@@ -1,7 +1,7 @@
 """LDR networks: finite reconstruction, embedding and gradient checks."""
 import unittest
 
-from .common import e, gpu_replay, left_matrix, mul
+from tests.support.common import e, gpu_replay, left_matrix, mul
 
 try:
     import numpy as np

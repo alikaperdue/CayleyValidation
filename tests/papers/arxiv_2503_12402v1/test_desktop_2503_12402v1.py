@@ -3,7 +3,7 @@ import unittest
 from fractions import Fraction as Q
 from itertools import combinations, permutations, product
 
-from .common import add, conj, e, gpu_replay, mul
+from tests.support.common import add, conj, e, gpu_replay, mul
 
 MEASUREMENTS={}
 

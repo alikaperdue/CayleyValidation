@@ -44,7 +44,7 @@ GPU test 27 runs full arrays through level 20, dimension 1,048,576. It uses spar
 - [run.py](../../../tests/papers/physletb_141078/run.py): ordered runner with environment, PDF/source hashes, outcomes and experiment data.
 - [results.json](results/results.json): compact recorded evidence, including matrix columns, spectra, sample counts and high-level ranges.
 
-Sparse multiplication reuses the existing [Desktop companion adapter](../../../tests/papers/desktop_batch/common.py). It calls `CayleyKernel.basis_product` if available, otherwise the public `CayleyKernel.basis` routine. The current public name is `basis`; the adapter is named `basis_product`. Signed one-based API labels are converted to zero-based sparse coordinate indices. `twist()` is tested separately against an independent iterative implementation of the four Cayley-Dickson doubling cases. Agreement of `basis` with `twist` alone would not be independent evidence.
+Sparse multiplication reuses the existing [Desktop companion adapter](../../../tests/support/common.py). It calls `CayleyKernel.basis_product` if available, otherwise the public `CayleyKernel.basis` routine. The current public name is `basis`; the adapter is named `basis_product`. Signed one-based API labels are converted to zero-based sparse coordinate indices. `twist()` is tested separately against an independent iterative implementation of the four Cayley-Dickson doubling cases. Agreement of `basis` with `twist` alone would not be independent evidence.
 
 The paper's octonion labels are converted as follows, where `E` denotes CayleyKernel's zero-based basis:
 

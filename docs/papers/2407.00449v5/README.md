@@ -7,10 +7,10 @@ checked against sums of module products, including in nonassociative and
 nonalternative algebras. No training dataset is needed for these identities.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2407_00449v5 -v
+python3 -m unittest tests.papers.arxiv_2407_00449v5.test_desktop_2407_00449v5 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2407_00449v5.py`; measurements and
+Code: `tests/papers/arxiv_2407_00449v5/test_desktop_2407_00449v5.py`; measurements and
 provenance in `results/`. NumPy implements the real tensor contractions;
 independent recursive doubling supplies structure constants. The comparison
 path calls the module's signed basis multiplication.

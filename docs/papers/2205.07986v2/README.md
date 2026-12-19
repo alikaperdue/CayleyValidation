@@ -6,10 +6,10 @@ product as (-1)^sigma(A,B) e_(A XOR B). Its degree means the **least**
 significant set-bit position, not the usual highest-bit degree.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2205_07986v2 -v
+python3 -m unittest tests.papers.arxiv_2205_07986v1.test_desktop_historical_2205_07986v2 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2205_07986v2.py`. Outcomes, witnesses,
+Code: `tests/papers/arxiv_2205_07986v1/test_desktop_historical_2205_07986v2.py`. Outcomes, witnesses,
 equation mismatch pairs, high-index coverage, source/PDF hashes: `results/`.
 
 ## Tests in section order

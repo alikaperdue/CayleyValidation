@@ -5,8 +5,8 @@ from itertools import product
 
 from CayleyKernel import twist
 
-from .common import basis_product, e, gpu_replay, recursive_basis
-from .shuffle import tree2
+from tests.support.common import basis_product, e, gpu_replay, recursive_basis
+from tests.support.shuffle import tree2
 
 
 

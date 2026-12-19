@@ -1,7 +1,7 @@
 """Cayley matrix transform: Stiefel identities and finite-iteration limits."""
 import unittest
 
-from .common import close, e, gpu_replay, left_matrix, mul
+from tests.support.common import close, e, gpu_replay, left_matrix, mul
 
 try:
     import numpy as np

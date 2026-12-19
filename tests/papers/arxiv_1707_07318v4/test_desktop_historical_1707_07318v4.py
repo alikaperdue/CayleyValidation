@@ -3,8 +3,8 @@ import unittest
 from functools import lru_cache
 from itertools import combinations, product
 
-from .common import add, conj, e, gpu_replay
-from .shuffle import kernel_shuffle, omega, tree2
+from tests.support.common import add, conj, e, gpu_replay
+from tests.support.shuffle import kernel_shuffle, omega, tree2
 
 
 

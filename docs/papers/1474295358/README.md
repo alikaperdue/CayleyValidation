@@ -14,11 +14,11 @@ the paper's asserted isomorphism between all eight products.
 ## Reproduce
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_1474295358.py -v
+python3 -m pytest tests/papers/doi_10_35834_mjms_1474295358/test_desktop_1474295358.py -v
 ```
 
 Complete outcomes/provenance are in `results/`. Code is
-`tests/papers/desktop_batch/test_1474295358.py`.
+`tests/papers/doi_10_35834_mjms_1474295358/test_desktop_1474295358.py`.
 
 ## Section-ordered inventory of every coded test
 

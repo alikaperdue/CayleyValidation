@@ -7,10 +7,10 @@ octonions. A Clifford product is associative; the changed product is the
 one compared to CayleyKernel. These are deliberately separate operations.
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2311_02269v1 -v
+python3 -m unittest tests.papers.arxiv_2311_02269v1.test_desktop_2311_02269v1 -v
 ```
 
-Code: `tests/papers/desktop_batch/test_2311_02269v1.py`; saved signature
+Code: `tests/papers/arxiv_2311_02269v1/test_desktop_2311_02269v1.py`; saved signature
 tables, counterexample, outcome/source/PDF provenance in `results/`.
 
 ## Every coded test in section order

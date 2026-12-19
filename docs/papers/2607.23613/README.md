@@ -87,7 +87,7 @@ have costs separate from the module's multiplication performance.
 - [run.py](../../../tests/papers/arxiv_2607_23613/run.py) saves statuses, environment, hashes, numerical residual data and counterexample witnesses.
 
 Paths above are relative to this documentation directory. Sparse arithmetic
-reuses the existing `tests.papers.desktop_batch.common` adapter and the
+reuses the existing `tests.support.common` adapter and the
 independent recursive doubling oracle from `arxiv_2608_28176.algebra`.
 The module's current signed one-based API is `basis()`, exposed in the
 adapter as `basis_product`. Mathematical indices in all reports are **zero

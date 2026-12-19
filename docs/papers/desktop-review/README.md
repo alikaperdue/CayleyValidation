@@ -55,13 +55,13 @@ current checkout matches them. Counts below are passed / skipped.
 Run the committed collection tests from the repository root:
 
 ```bash
-python3 -m unittest discover -s tests/papers/desktop_batch -t . -v
+python3 -m unittest discover -s tests/papers -t . -p 'test_desktop_*.py' -v
 ```
 
 Or run one paper:
 
 ```bash
-python3 -m unittest tests.papers.desktop_batch.test_2609_11588v1 -v
+python3 -m unittest tests.papers.arxiv_2609_11588v4.test_desktop_historical_2609_11588v1 -v
 ```
 
 NumPy is required for the numerical companions. GPU methods additionally
@@ -76,7 +76,7 @@ require PDFs, OCR helpers or machine-specific PDF locations. See the
 [saved-evidence policy](../README.md).
 
 Test sources are in
-[tests/papers/desktop_batch](../../../tests/papers/desktop_batch/).
+[tests/papers](../../../tests/papers/).
 The shared adapter uses signed one-based `basis()` and zero-based `twist()`;
 sparse products expand those basis products. Device checks call `multiply()`
 when their prerequisites are available.

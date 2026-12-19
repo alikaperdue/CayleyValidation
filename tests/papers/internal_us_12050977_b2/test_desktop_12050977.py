@@ -3,7 +3,7 @@ import random
 import unittest
 from itertools import product
 
-from .common import e, gpu_replay, mul, neg
+from tests.support.common import e, gpu_replay, mul, neg
 
 
 

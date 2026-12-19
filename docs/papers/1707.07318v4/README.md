@@ -22,10 +22,10 @@ from the earlier papers that all eight must be octonion conventions.
 ## Run
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_1707_07318v4.py -v
+python3 -m pytest tests/papers/arxiv_1707_07318v4/test_desktop_historical_1707_07318v4.py -v
 ```
 
-Code: `tests/papers/desktop_batch/test_1707_07318v4.py`; provenance and
+Code: `tests/papers/arxiv_1707_07318v4/test_desktop_historical_1707_07318v4.py`; provenance and
 individual results: `results/`. Arithmetic is exact integer sparse arithmetic.
 The generic oracle implements all 32 (f_i,g_j) combinations, separately from
 the eight-product implementation used in the periodicity companion.

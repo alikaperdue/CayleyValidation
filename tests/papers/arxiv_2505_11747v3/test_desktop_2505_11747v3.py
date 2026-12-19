@@ -9,7 +9,7 @@ from itertools import combinations, product
 
 import CayleyKernel as CK
 
-from .common import Algebra, add, e, gpu_replay, mul, neg, scale
+from tests.support.common import Algebra, add, e, gpu_replay, mul, neg, scale
 
 MEASUREMENTS={}
 

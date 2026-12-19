@@ -61,8 +61,8 @@ def main(argv=None):
     try:
         files = list(Path(__file__).parent.glob("*.py"))
         files += [
-            ROOT / "tests/papers/desktop_batch/shuffle.py",
-            ROOT / "tests/papers/desktop_batch/common.py",
+            ROOT / "tests/support/shuffle.py",
+            ROOT / "tests/support/common.py",
             ROOT / "tests/support/provenance.py",
             ROOT / "tests/__init__.py",
         ]

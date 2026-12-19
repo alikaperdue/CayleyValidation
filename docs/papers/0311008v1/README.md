@@ -14,7 +14,7 @@ of the main cohomology or string-connection existence theorems**.
 From the repository root:
 
 ```bash
-python3 -m pytest tests/papers/desktop_batch/test_0311008v1.py -v
+python3 -m pytest tests/papers/arxiv_math_0311008v1/test_desktop_0311008v1.py -v
 ```
 
 See `results/results.json` for source/PDF hashes, environment and individual

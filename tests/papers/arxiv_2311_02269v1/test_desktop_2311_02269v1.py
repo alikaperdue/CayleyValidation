@@ -2,7 +2,7 @@
 import unittest
 from itertools import combinations, product
 
-from .common import Algebra, add, e, gpu_replay, mul, scale
+from tests.support.common import Algebra, add, e, gpu_replay, mul, scale
 
 MEASUREMENTS={}
 

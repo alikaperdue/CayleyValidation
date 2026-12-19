@@ -16,7 +16,7 @@ try:
 except ModuleNotFoundError as exc:
     raise unittest.SkipTest('paper companion requires NumPy and SymPy: ' + str(exc))
 import CayleyKernel as CK
-from tests.papers.desktop_batch.common import (
+from tests.support.common import (
     add,
     basis_product,
     conj,

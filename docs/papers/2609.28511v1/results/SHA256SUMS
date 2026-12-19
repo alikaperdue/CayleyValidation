@@ -1,0 +1,4 @@
+23342d49b640ed8c740c3bb44f2c37e07cda4221bea2dab2b29b3ea695cb6c53  cpu-default/results.json
+f9220af35eefd1fdc4ade8918ee784c843c35fc7e734ec8d6171da7b8980db21  gpu-float64/results.json
+d9af1458ddedeb427fcdacb7120b01a556bf85bc47aeb616810508a596e2baed  cpu-expanded/results.json
+91b3e3a7c8659a301670b98f8cff7f33c9bbef2c7f4f55f9bc586aa58ce7a1db  gpu-expanded/results.json

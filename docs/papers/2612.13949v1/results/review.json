@@ -1,0 +1,252 @@
+{
+  "review_schema_version": 1,
+  "paper": "2612.13949v1",
+  "reviewed_pdf_sha256": "e66f427f972ce28c3a1d53de6dbe66085dac70f3b930e10f06c8bff951ac5c0b",
+  "local_pdf_verified": true,
+  "gpu_experiments_rerun_during_review": false,
+  "review_source_sha256": "e19a023e2f6ff4ab61b0dc4215b38e793552f222d19d3a809ee922aac0559d02",
+  "experiment_source_sha256": "943a0e10e9dec851de707ddda8dd3b6627bf9583e7518a5a62f8ab902b3c1ccc",
+  "pairings": {
+    "gpu-f64": {
+      "all_case_input_hashes_equal": true,
+      "all_discrete_scientific_decisions_equal": true,
+      "case_measurements_identical": true,
+      "recorded_source_differences": [
+        "kernel/compiled_library"
+      ]
+    },
+    "gpu-f32": {
+      "all_case_input_hashes_equal": true,
+      "all_discrete_scientific_decisions_equal": true,
+      "case_measurements_identical": false,
+      "recorded_source_differences": [
+        "kernel/compiled_library"
+      ]
+    }
+  },
+  "plus_i_exact_certificate": {
+    "source": "companion extension of Example 6.12 prompted by the saved nonreal circle scan",
+    "matrix": [
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "lambda": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "eigenvector": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        -3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ]
+    ],
+    "base_operator_order": 12,
+    "base_rank_exact": 12,
+    "double_operator_order": 24,
+    "double_rank_exact": 20,
+    "eigenvector_residual_exact": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "evidence": {
+    "cpu-f64": {
+      "file": "cpu-f64.json",
+      "source_report_sha256": "baad478ea68f57992197cf0ac8dfacb52fff66cf971497106fb8605f27c0396a",
+      "role": "returned main CPU FP64",
+      "review": {
+        "checked_boolean_expectations": 316,
+        "checked_rank_measurements": 196,
+        "maximum_recorded_equality_residual": 2.8638885967516093e-14,
+        "maximum_equality_residual_over_tolerance": 0.1679402033484526,
+        "minimum_retained_singular_value_over_threshold": 125280859316.80223,
+        "maximum_discarded_singular_value_over_threshold": 0.0011120696642039011,
+        "host_recomputed_exact_certificates": {
+          "integer_example_operators": 14,
+          "higher_order_pairs": 21,
+          "cubic_pairs": 4
+        }
+      }
+    },
+    "gpu-f64": {
+      "file": "gpu-f64.json",
+      "source_report_sha256": "7799967f9f84c9741b8faec9198642d4a4057924857c9a2e39c8f2ae46900616",
+      "role": "returned main GPU FP64",
+      "review": {
+        "checked_boolean_expectations": 316,
+        "checked_rank_measurements": 196,
+        "maximum_recorded_equality_residual": 2.8638885967516093e-14,
+        "maximum_equality_residual_over_tolerance": 0.1679402033484526,
+        "minimum_retained_singular_value_over_threshold": 125280859316.80223,
+        "maximum_discarded_singular_value_over_threshold": 0.0011120696642039011,
+        "host_recomputed_exact_certificates": {
+          "integer_example_operators": 14,
+          "higher_order_pairs": 21,
+          "cubic_pairs": 4
+        }
+      }
+    },
+    "gpu-f32": {
+      "file": "gpu-f32.json",
+      "source_report_sha256": "519153388653ea00f3fb4cf1b016e0a3d9bccd03ddf8d9db92199b897a4acf29",
+      "role": "returned main GPU FP32",
+      "review": {
+        "checked_boolean_expectations": 316,
+        "checked_rank_measurements": 196,
+        "maximum_recorded_equality_residual": 1.711427100037355e-08,
+        "maximum_equality_residual_over_tolerance": 0.0002804002160701202,
+        "minimum_retained_singular_value_over_threshold": 233.35379127860506,
+        "maximum_discarded_singular_value_over_threshold": 0.0001181374273186811,
+        "host_recomputed_exact_certificates": {
+          "integer_example_operators": 14,
+          "higher_order_pairs": 21,
+          "cubic_pairs": 4
+        }
+      }
+    },
+    "cpu-wide-f64": {
+      "file": "cpu-wide-f64.json",
+      "source_report_sha256": "0d1769a5db2a4a885fd8b545d9eb154098f319e49415bc68741caa49837705b5",
+      "role": "supplemental Stage 1 CPU wide scan",
+      "review": {
+        "checked_boolean_expectations": 363,
+        "checked_rank_measurements": 0,
+        "maximum_recorded_equality_residual": 5.242487422496855e-15,
+        "maximum_equality_residual_over_tolerance": 0.03074227135735853,
+        "minimum_retained_singular_value_over_threshold": null,
+        "maximum_discarded_singular_value_over_threshold": null,
+        "host_recomputed_exact_certificates": {
+          "integer_example_operators": 0,
+          "higher_order_pairs": 75,
+          "cubic_pairs": 12
+        }
+      }
+    },
+    "cpu-grid-f64": {
+      "file": "cpu-grid-f64.json",
+      "source_report_sha256": "f930c081a4d9d14032ad9c17e11b43959be5e57ba7e81a8ff65371f6030d6148",
+      "role": "supplemental Stage 1 CPU fine grid",
+      "review": {
+        "checked_boolean_expectations": 537,
+        "checked_rank_measurements": 1296,
+        "maximum_recorded_equality_residual": 0.0,
+        "maximum_equality_residual_over_tolerance": 0.0,
+        "minimum_retained_singular_value_over_threshold": 15711921779.144274,
+        "maximum_discarded_singular_value_over_threshold": 0.0014749255488288573,
+        "host_recomputed_exact_certificates": {
+          "integer_example_operators": 0,
+          "higher_order_pairs": 0,
+          "cubic_pairs": 0
+        }
+      }
+    }
+  }
+}

@@ -7,7 +7,7 @@ import math
 
 import CayleyKernel as CK
 from tests.support.gpu_support import require_gpu
-from tests.papers.type_replay import replay_product
+from tests.support.type_replay import replay_product
 from tests.papers.arxiv_2608_28176.algebra import (
     Algebra, add, conj, e, neg, scale, pair, rank, nullity, recursive_basis,
 )

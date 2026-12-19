@@ -1,0 +1,709 @@
+{
+  "classical_measurements_by_base_dimension": {
+    "1": {
+      "disagree": 27,
+      "max_residual": 10.0,
+      "samples": 32
+    },
+    "16": {
+      "disagree": 32,
+      "max_residual": 74.0,
+      "samples": 32
+    },
+    "2": {
+      "disagree": 31,
+      "max_residual": 33.0,
+      "samples": 32
+    },
+    "32": {
+      "disagree": 32,
+      "max_residual": 106.0,
+      "samples": 32
+    },
+    "4": {
+      "disagree": 32,
+      "max_residual": 37.0,
+      "samples": 32
+    },
+    "8": {
+      "disagree": 32,
+      "max_residual": 47.0,
+      "samples": 32
+    }
+  },
+  "cpu_gpu_f64_case_records_identical": true,
+  "gpu_f32_vs_cpu_f64_max_lhs_difference": 6.284409828083426e-07,
+  "max_difference_row": {
+    "case": "vectors",
+    "label": "random_norm_deduction",
+    "row_index": 50
+  },
+  "min_zero_domain_closure_counterexample": {
+    "T_f": [
+      5,
+      0
+    ],
+    "T_squared_of_sum": [
+      0,
+      0
+    ],
+    "derivation": "Host deduction from returned f=[0,5]; not an additional device run",
+    "f": [
+      0,
+      5
+    ],
+    "f_plus_T_f": [
+      5,
+      5
+    ],
+    "minimum_of_max": 5,
+    "minimum_of_sum": 5,
+    "pointwise_max": [
+      5,
+      5
+    ]
+  },
+  "numeric_rows_per_run": 666,
+  "paper_id": "10.3390_math12070996",
+  "partition_min_normalization_matches_all_36": true,
+  "review_date": "2026-12-12",
+  "rows_per_run": 687,
+  "runs": {
+    "cpu-f64": {
+      "classical": {
+        "kinds": {
+          "deduction_control": 192,
+          "discrepancy_regression": 12,
+          "measurement": 192
+        },
+        "labels": {
+          "eq23_nonassociative": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "expanded_literal_specialization": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 7.712515071034431e-10,
+            "within_tolerance": 192
+          },
+          "printed_vs_classical_sample": {
+            "residual_max": 106.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 7.712515071034431e-10,
+            "within_tolerance": 6
+          },
+          "unit_witness": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 396
+      },
+      "complex_closure": {
+        "kinds": {
+          "discrepancy_regression": 4,
+          "extension": 32,
+          "static_scope": 1
+        },
+        "labels": {
+          "B_average_zero": {
+            "rows": 1
+          },
+          "eq27_velocity_zero": {
+            "rows": 1
+          },
+          "eq30_pole": {
+            "rows": 1
+          },
+          "eq31_mass_zero": {
+            "rows": 1
+          },
+          "map_types": {
+            "rows": 1
+          },
+          "three_dimensional_extension": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 32,
+            "tolerance_max": 0.0,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 37
+      },
+      "interval": {
+        "kinds": {
+          "deduction_control": 7,
+          "discrepancy_regression": 7,
+          "extension": 7,
+          "measurement": 7
+        },
+        "labels": {
+          "both_denominator_readings": {
+            "rows": 7
+          },
+          "ordinary_denominator_partial_sum": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 7,
+            "tolerance_max": 0.0,
+            "within_tolerance": 7
+          },
+          "outside_interval": {
+            "residual_max": 2047.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "weighted_extension": {
+            "rows": 7
+          },
+          "zero_link_undefined": {
+            "rows": 1
+          }
+        },
+        "rows": 28
+      },
+      "parentheses": {
+        "kinds": {
+          "discrepancy_regression": 1,
+          "implementation_control": 81
+        },
+        "labels": {
+          "printed_tree": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 81,
+            "tolerance_max": 0.0,
+            "within_tolerance": 81
+          },
+          "reassociation_changes_value": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 82
+      },
+      "partitions": {
+        "kinds": {
+          "deduction_control": 36,
+          "discrepancy_regression": 1,
+          "extension": 2,
+          "measurement": 36,
+          "static_scope": 1
+        },
+        "labels": {
+          "double_conjugate_formula": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 36
+          },
+          "eq37_involution_measurement": {
+            "residual_max": 5.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "infinite_domain_obstruction": {
+            "rows": 1
+          },
+          "min_zero_restriction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 2,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "positive_minimum_counterexample": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 76
+      },
+      "vectors": {
+        "kinds": {
+          "deduction_control": 44,
+          "discrepancy_regression": 9,
+          "implementation_control": 12,
+          "restricted_agreement": 3
+        },
+        "labels": {
+          "eq24_with_declared_angle": {
+            "residual_max": 8.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.1368683772161603e-12,
+            "within_tolerance": 3
+          },
+          "eq25_vector_part": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.0231815394945443e-12,
+            "within_tolerance": 12
+          },
+          "norm_based_deduction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.1368683772161603e-12,
+            "within_tolerance": 12
+          },
+          "random_norm_deduction": {
+            "residual_max": 3.552713678800501e-15,
+            "residual_min": 0.0,
+            "rows": 32,
+            "tolerance_max": 2.3236616428916638e-12,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 68
+      }
+    },
+    "gpu-f32": {
+      "classical": {
+        "kinds": {
+          "deduction_control": 192,
+          "discrepancy_regression": 12,
+          "measurement": 192
+        },
+        "labels": {
+          "eq23_nonassociative": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "expanded_literal_specialization": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 0.4140625,
+            "within_tolerance": 192
+          },
+          "printed_vs_classical_sample": {
+            "residual_max": 106.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 0.4140625,
+            "within_tolerance": 6
+          },
+          "unit_witness": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 396
+      },
+      "complex_closure": {
+        "kinds": {
+          "discrepancy_regression": 4,
+          "extension": 32,
+          "static_scope": 1
+        },
+        "labels": {
+          "B_average_zero": {
+            "rows": 1
+          },
+          "eq27_velocity_zero": {
+            "rows": 1
+          },
+          "eq30_pole": {
+            "rows": 1
+          },
+          "eq31_mass_zero": {
+            "rows": 1
+          },
+          "map_types": {
+            "rows": 1
+          },
+          "three_dimensional_extension": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 32,
+            "tolerance_max": 0.0,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 37
+      },
+      "interval": {
+        "kinds": {
+          "deduction_control": 7,
+          "discrepancy_regression": 7,
+          "extension": 7,
+          "measurement": 7
+        },
+        "labels": {
+          "both_denominator_readings": {
+            "rows": 7
+          },
+          "ordinary_denominator_partial_sum": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 7,
+            "tolerance_max": 0.0,
+            "within_tolerance": 7
+          },
+          "outside_interval": {
+            "residual_max": 2047.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "weighted_extension": {
+            "rows": 7
+          },
+          "zero_link_undefined": {
+            "rows": 1
+          }
+        },
+        "rows": 28
+      },
+      "parentheses": {
+        "kinds": {
+          "discrepancy_regression": 1,
+          "implementation_control": 81
+        },
+        "labels": {
+          "printed_tree": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 81,
+            "tolerance_max": 0.0,
+            "within_tolerance": 81
+          },
+          "reassociation_changes_value": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 82
+      },
+      "partitions": {
+        "kinds": {
+          "deduction_control": 36,
+          "discrepancy_regression": 1,
+          "extension": 2,
+          "measurement": 36,
+          "static_scope": 1
+        },
+        "labels": {
+          "double_conjugate_formula": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 36
+          },
+          "eq37_involution_measurement": {
+            "residual_max": 5.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "infinite_domain_obstruction": {
+            "rows": 1
+          },
+          "min_zero_restriction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 2,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "positive_minimum_counterexample": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 76
+      },
+      "vectors": {
+        "kinds": {
+          "deduction_control": 44,
+          "discrepancy_regression": 9,
+          "implementation_control": 12,
+          "restricted_agreement": 3
+        },
+        "labels": {
+          "eq24_with_declared_angle": {
+            "residual_max": 8.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 0.0006103515625,
+            "within_tolerance": 3
+          },
+          "eq25_vector_part": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 0.00054931640625,
+            "within_tolerance": 12
+          },
+          "norm_based_deduction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 0.0006103515625,
+            "within_tolerance": 12
+          },
+          "random_norm_deduction": {
+            "residual_max": 6.553890941063401e-07,
+            "residual_min": 5.200347708012032e-09,
+            "rows": 32,
+            "tolerance_max": 0.0012475063558667898,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 68
+      }
+    },
+    "gpu-f64": {
+      "classical": {
+        "kinds": {
+          "deduction_control": 192,
+          "discrepancy_regression": 12,
+          "measurement": 192
+        },
+        "labels": {
+          "eq23_nonassociative": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "expanded_literal_specialization": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 7.712515071034431e-10,
+            "within_tolerance": 192
+          },
+          "printed_vs_classical_sample": {
+            "residual_max": 106.0,
+            "residual_min": 0.0,
+            "rows": 192,
+            "tolerance_max": 7.712515071034431e-10,
+            "within_tolerance": 6
+          },
+          "unit_witness": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 396
+      },
+      "complex_closure": {
+        "kinds": {
+          "discrepancy_regression": 4,
+          "extension": 32,
+          "static_scope": 1
+        },
+        "labels": {
+          "B_average_zero": {
+            "rows": 1
+          },
+          "eq27_velocity_zero": {
+            "rows": 1
+          },
+          "eq30_pole": {
+            "rows": 1
+          },
+          "eq31_mass_zero": {
+            "rows": 1
+          },
+          "map_types": {
+            "rows": 1
+          },
+          "three_dimensional_extension": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 32,
+            "tolerance_max": 0.0,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 37
+      },
+      "interval": {
+        "kinds": {
+          "deduction_control": 7,
+          "discrepancy_regression": 7,
+          "extension": 7,
+          "measurement": 7
+        },
+        "labels": {
+          "both_denominator_readings": {
+            "rows": 7
+          },
+          "ordinary_denominator_partial_sum": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 7,
+            "tolerance_max": 0.0,
+            "within_tolerance": 7
+          },
+          "outside_interval": {
+            "residual_max": 2047.0,
+            "residual_min": 1.0,
+            "rows": 6,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          },
+          "weighted_extension": {
+            "rows": 7
+          },
+          "zero_link_undefined": {
+            "rows": 1
+          }
+        },
+        "rows": 28
+      },
+      "parentheses": {
+        "kinds": {
+          "discrepancy_regression": 1,
+          "implementation_control": 81
+        },
+        "labels": {
+          "printed_tree": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 81,
+            "tolerance_max": 0.0,
+            "within_tolerance": 81
+          },
+          "reassociation_changes_value": {
+            "residual_max": 1.0,
+            "residual_min": 1.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 82
+      },
+      "partitions": {
+        "kinds": {
+          "deduction_control": 36,
+          "discrepancy_regression": 1,
+          "extension": 2,
+          "measurement": 36,
+          "static_scope": 1
+        },
+        "labels": {
+          "double_conjugate_formula": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 36
+          },
+          "eq37_involution_measurement": {
+            "residual_max": 5.0,
+            "residual_min": 0.0,
+            "rows": 36,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "infinite_domain_obstruction": {
+            "rows": 1
+          },
+          "min_zero_restriction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 2,
+            "tolerance_max": 0.0,
+            "within_tolerance": 2
+          },
+          "positive_minimum_counterexample": {
+            "residual_max": 2.0,
+            "residual_min": 2.0,
+            "rows": 1,
+            "tolerance_max": 0.0,
+            "within_tolerance": 0
+          }
+        },
+        "rows": 76
+      },
+      "vectors": {
+        "kinds": {
+          "deduction_control": 44,
+          "discrepancy_regression": 9,
+          "implementation_control": 12,
+          "restricted_agreement": 3
+        },
+        "labels": {
+          "eq24_with_declared_angle": {
+            "residual_max": 8.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.1368683772161603e-12,
+            "within_tolerance": 3
+          },
+          "eq25_vector_part": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.0231815394945443e-12,
+            "within_tolerance": 12
+          },
+          "norm_based_deduction": {
+            "residual_max": 0.0,
+            "residual_min": 0.0,
+            "rows": 12,
+            "tolerance_max": 1.1368683772161603e-12,
+            "within_tolerance": 12
+          },
+          "random_norm_deduction": {
+            "residual_max": 3.552713678800501e-15,
+            "residual_min": 0.0,
+            "rows": 32,
+            "tolerance_max": 2.3236616428916638e-12,
+            "within_tolerance": 32
+          }
+        },
+        "rows": 68
+      }
+    }
+  },
+  "same_inputs": true,
+  "same_source_manifest": true,
+  "schema_version": 1
+}

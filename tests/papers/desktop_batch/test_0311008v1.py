@@ -78,7 +78,7 @@ class GPUVerification(unittest.TestCase):
         import numpy as np
 
         import CayleyKernel as CK
-        from tests.papers.type_replay import host, require_gpu
+        from tests.support.type_replay import host, require_gpu
         require_gpu(self)
         angles=np.array([-.8,0.,.3,1.2])
         for dtype,tol in ((np.complex64,2e-6),(np.complex128,1e-14)):

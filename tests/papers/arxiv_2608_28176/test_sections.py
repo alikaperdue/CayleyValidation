@@ -13,7 +13,7 @@ from functools import lru_cache
 
 import CayleyKernel as CK
 from tests.support.gpu_support import require_gpu
-from tests.papers.type_replay import replay_product
+from tests.support.type_replay import replay_product
 
 from .algebra import (
     Algebra,
@@ -697,7 +697,7 @@ def recursive_basis_iterative(i,j,n):
 
 class GPUVerification(unittest.TestCase):
     def test_06_complexified_all_signatures(self):
-        from tests.papers.type_replay import replay_signatures
+        from tests.support.type_replay import replay_signatures
         replay_signatures(self,(g for n in range(1,5) for g in it.product((-1,1),repeat=n)))
 
     def setUp(self):

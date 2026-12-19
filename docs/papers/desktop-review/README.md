@@ -1,5 +1,10 @@
 # Desktop paper verification collection
 
+This directory is an aggregate index, rather than a single-paper companion.
+Findings and curated results live in the individual paper directories linked
+below. The root-level JSON files preserve collection history and keep their
+existing paths for citations and links.
+
 The historical collection classified 26 supplied PDFs: 16 were reviewed and
 10 were archived outside the source tree. Nine reviews preceded a stricter
 relevance filter; seven later reviews directly concern Cayley-Dickson
@@ -33,7 +38,7 @@ current checkout matches them. Counts below are passed / skipped.
 | [1474295358](../1474295358/README.md) | An alternate Cayley-Dickson product | 5 / 0 | Prior review | [JSON](../1474295358/results/results.json) |
 | [1602.02843v3](../1602.02843v3/README.md) | Periodicity of the Cayley-Dickson twists | 6 / 0 | Prior review | [JSON](../1602.02843v3/results/results.json) |
 | [1703.00144v4](../1703.00144v4/README.md) | Theoretical properties for neural networks with weight matrices of low displacement rank | 7 / 0 | Prior review | [JSON](../1703.00144v4/results/results.json) |
-| [1707.07318v4](../1707.07318v4/README.md) | The Cayley-Dickson doubling products | 8 / 0 | Prior review | [JSON](../1707.07318v4/results/results.json) |
+| [1707.07318v4](../1707.07318v4/1707.07318v4.md) | The Cayley-Dickson doubling products | 8 / 0 (historical) | New CPU/GPU review complete: 444 records | [Historical JSON](../1707.07318v4/results/results.json); [reviewed evidence](../1707.07318v4/results/reviewed-baseline1/README.md); [commands](../1707.07318v4/REPRODUCE.md) |
 | [2001.11797v4](../2001.11797v4/README.md) | A comparison of vector symbolic architectures | 7 / 0 | Prior review | [JSON](../2001.11797v4/results/results.json) |
 | [2002.01113v1](../2002.01113v1/README.md) | Efficient Riemannian optimization on the Stiefel manifold via the Cayley transform | 6 / 0 | Prior review | [JSON](../2002.01113v1/results/results.json) |
 | [20220019441](../20220019441/README.md) | Circuits, methods, and articles of manufacture for hyper-dimensional computing systems and related applications | 11 / 0 | Prior review | [JSON](../20220019441/results/results.json) |

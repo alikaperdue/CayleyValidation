@@ -1,0 +1,92 @@
+{
+  "elapsed_seconds": 2.7436896310100565,
+  "errors": [],
+  "execution_scope": "device dense products only; host paper tables, phase lifts and reductions",
+  "failed_records": 0,
+  "finished_utc": "2026-12-13T02:47:17.890633+00:00",
+  "gpu": {
+    "abi": 5,
+    "compiled_sha256": "40f0212df0194fdb100132ef2441ff47d6623c59f27fff81544ce65c7b36b1af",
+    "cupy": "14.2.0",
+    "driver": 13000,
+    "runtime": 12090
+  },
+  "host_arithmetic": {
+    "cpu_backend": "python",
+    "reference_mantissa_bits": 63
+  },
+  "local_paper_verified": false,
+  "paper_id": "2205.07986v1",
+  "paper_sha256": "ce76079127aa037b64d8fcc42f7cf4a5d3f1de35676ec5750cf3d38c218b41e9",
+  "parameters": {
+    "associator_level": 4,
+    "dense_levels": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "index_bits": [
+      32,
+      128,
+      1024,
+      4096
+    ],
+    "index_samples": 128,
+    "levels": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "mode": "gpu",
+    "precision": "float64",
+    "samples": 8,
+    "seed": 220507986
+  },
+  "provenance": {
+    "files": {
+      "kernel/CayleyKernel/__init__.py": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+      "kernel/CayleyKernel/_algebra.py": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+      "kernel/CayleyKernel/_cpu.py": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+      "kernel/CayleyKernel/_distributed.py": "8d92c6b20bd3faab716079222cabaf60205badf717bf02a4a990f61ef98c2d67",
+      "kernel/CayleyKernel/_jax.py": "42b650bdbc1cb85bdd675c232e8e500e46f4ff0b2227c1fb9dc2334aa2e6b864",
+      "kernel/CayleyKernel/_sparse.py": "b63bb1bca01ff32830253bea8c908f6c8f5ad69a11b563c1a3ce4e2204af3836",
+      "kernel/CayleyKernel/_torch.py": "26c415bc9a044c285ff3e74aae7b65044bd434de998e54cb99a792c22656eec4",
+      "kernel/Makefile": "bc110fefe7f5541d8993dd9ab814c87270dbf43e2611df8c5135eda1a8ff38b2",
+      "kernel/cuda/amd_kernel.cu": "a16e684a996a8f36cef6dc9026b9d19908224c4802e450be8e74fe822fbeafcb",
+      "kernel/cuda/cuda_kernel.cu": "356541c270bf2b9f4890093a6f1c96c42b0e63241ec62fbbb0ed5e1315714bc1",
+      "kernel/pyproject.toml": "cb02712ea04173f11494268d138a753cb77d764070ad6af522000f8569cc72f8",
+      "kernel/rust/src/lib.rs": "6ff8ec2c3e7a7dd4656c0bbfedf044b947da6d8b1ebc34cef383a4966a7208e6",
+      "validation/docs/papers/2205.07986v1/2205.07986v1.md": "a7c1b3110f93800de5767ea6b7f61e1e387e857a05f28e453d852bf4dff964d3",
+      "validation/docs/papers/2205.07986v1/EXPERIMENTS.md": "b9bc887d67260a3b691e27a77aa11256dbf29fdd0119e6af676bb27026892b58",
+      "validation/docs/papers/2205.07986v1/FINDINGS.md": "22698be2f5425a041afbb2588254fd2ceea58915c71f95761cbab69fc2ffe133",
+      "validation/docs/papers/2205.07986v1/PREPARATION.md": "3d46113195238e755c89236599065fa1f03d84b5712c70497d12c7c23ca38ddc",
+      "validation/docs/papers/2205.07986v1/README.md": "74b4614edd5f04495dd655b6f6aef28dea605152eeb6dc9f3bdc5fc1501ed0f0",
+      "validation/docs/papers/2205.07986v1/REPRODUCE.md": "f63e85dae7ebeb4adefbb7bf795811bb3efe47003d55111ea4f4abd3f1b014e7",
+      "validation/pyproject.toml": "02ac9ac14bdccb7641262bd650341183151818eb6da90e01d249af33e06a4b9f",
+      "validation/tests/papers/arxiv_2205_07986v1/__init__.py": "8b77b74e57d37d7dafad9418c7259423dcc124feba6388ae3e73e434942b2d6c",
+      "validation/tests/papers/arxiv_2205_07986v1/experiments.py": "54b29f272e60110c44ad7eb23ad2df8c3f379e8dde729e6ff8c43994e81c5311",
+      "validation/tests/papers/arxiv_2205_07986v1/run.py": "6573921ffd14b7c1b5cfa45cd74783430549565f12261bde754a84f8f2574f50",
+      "validation/tests/papers/arxiv_2205_07986v1/test_companion.py": "9c59735b902becf56e376c74824057f477beaeec25154dc6c56677528a6ed66d"
+    },
+    "kernel_revision": "1344e4a95ea718171da8edf49e83e87011613adf",
+    "source_id": "946b44bde2b5f46e91b3ea16aa0c34b0d8053bb97b34f60f55965684741b5d18",
+    "validation_revision": "38a867e33882616c7ac3e7e4bc7f5d7a43654fef"
+  },
+  "python": "3.14.3",
+  "records": 96,
+  "schema": "ren-zhao-v1/1",
+  "started_utc": "2026-12-13T02:47:15.146800+00:00",
+  "status": "complete",
+  "versions": {
+    "CayleyKernel": "0.3.0",
+    "numpy": "2.5.5"
+  }
+}

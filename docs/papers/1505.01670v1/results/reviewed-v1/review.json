@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "paper": "1505.01670v1",
+  "original_report_sha256": {
+    "cpu-f64": "27e86e61bc58aab5db718bb6c746b272f830302fe98df114efac92aad2d1ccd8",
+    "gpu-f64": "e4b37d849ef456da464d476574675356f865e3984cb40ad7a75a8fb567eb9dfb",
+    "gpu-f32": "600758d81730b83268d44f211e31f8540660b1cc62c1b6aeee54f142a3fba417"
+  },
+  "review_tool_sha256": "2a7198b814c0195641c1d6a4dfbc9d38ffb66c6ebfa4f75f07ea18d74938f0fb",
+  "archived_measured_source_count": 24,
+  "checks": [
+    "original checksums",
+    "complete case coverage",
+    "matched parameters",
+    "identical measured source fingerprints",
+    "precision-cast input correspondence",
+    "current archived-source hash agreement"
+  ],
+  "publication": "scientific fields retained; timing, checkout dirtiness and terminal transcripts excluded; no binaries or PDF distributed"
+}

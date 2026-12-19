@@ -18,7 +18,7 @@ from pathlib import Path
 
 import CayleyKernel as CK
 
-from tests.papers.provenance import KERNEL_ROOT, source_provenance
+from tests.support.provenance import KERNEL_ROOT, source_provenance
 
 from . import test_sections
 from .figures import line_chart

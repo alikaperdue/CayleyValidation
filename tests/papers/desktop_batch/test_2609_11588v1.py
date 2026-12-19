@@ -4,7 +4,7 @@ from itertools import product
 
 import CayleyKernel as CK
 from tests.support.gpu_support import require_gpu
-from tests.papers.type_replay import replay_product
+from tests.support.type_replay import replay_product
 
 try:
     import numpy as np
@@ -112,7 +112,7 @@ class GPUVerification(unittest.TestCase):
             np.testing.assert_array_equal(CK.cp.asnumpy(replay_product(a,b)),multiply(a,b))
 
     def test_08_gpu_complex_quasilinear_extension(self):
-        from tests.papers.type_replay import host, require_gpu
+        from tests.support.type_replay import host, require_gpu
         require_gpu(self)
         rng=np.random.default_rng(260911594)
         for n in (3,4,5):

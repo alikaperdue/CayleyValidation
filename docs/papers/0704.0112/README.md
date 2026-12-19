@@ -1,5 +1,10 @@
 # 0704.0112v3: Placeholder Substructures III
 
+For the completed version-specific CPU/GPU FP64 and GPU FP32 campaign, see
+[0704.0112v3](../0704.0112v3/0704.0112v3.md) and its
+[reviewed findings](../0704.0112v3/FINDINGS.md). The results below describe
+the historical companion and its earlier evidence.
+
 Robert P. C. de Marrais, *Placeholder Substructures III: A Bit-String-Driven “Recipe Theory” for Infinite-Dimensional Zero-Divisor Spaces*.
 
 Reviewed source: `0704.0112v3.pdf`, 32 pages. The arXiv banner says v3, 22 November 2007; the document's title-page date and PDF creation metadata say 29 October 2018. This review identifies the actual supplied bytes by SHA256 rather than resolving that date discrepancy. Page numbers below are the printed page numbers. The full text was read; Figure 1 and the central counting/cookbook formulas were also inspected in rendered pages.

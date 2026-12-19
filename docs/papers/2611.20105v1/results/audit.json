@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "paper": "2611.20105v1",
+  "status": "verified",
+  "checks": [
+    "input checksums",
+    "parameters and complete case coverage",
+    "matching source identities and host versions",
+    "CPU/GPU exact evidence equality",
+    "all exact levels independently replayed on CPU",
+    "GPU call counts, batch sizes, residuals and tolerances",
+    "exact quotient Smith factors"
+  ],
+  "source_report_sha256": {
+    "cpu-main": "98c234eb8f2d6bb32d68b487c85c0d3d9558c7f6a80195250434a4cd152b34fc",
+    "gpu-f64": "8fd5a84dcb78872eb220a8201894325877bd45f8f3b250f0b97bd5c807b345f4",
+    "gpu-f32": "00ac1b984cc0a8bc1bfcbbc1abc461dcaeb5e2c9fb8ca355c56d99f80f6ff997",
+    "cpu-n6": "11479ca76207f01a6af739b49d3e69400c795f5d0e1def6f329e411dc9f2bdc0"
+  },
+  "reviewer_source_sha256": "2bae0c674d4cb9b0a8959444ad05e0ecec554c92d339c0ce946a80517243280e",
+  "quotient_nonunit_smith_factors": [
+    {
+      "n": 2,
+      "PL_in_P": [],
+      "PP_in_half_L": []
+    },
+    {
+      "n": 3,
+      "PL_in_P": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "PP_in_half_L": [
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "PL_in_P": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "PP_in_half_L": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 5,
+      "PL_in_P": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PP_in_half_L": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "n": 6,
+      "PL_in_P": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PP_in_half_L": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "gpu_product_count_each": 5962,
+  "gpu_residuals_each": {
+    "gpu-f32": {
+      "0.0": 55
+    },
+    "gpu-f64": {
+      "0.0": 55
+    }
+  }
+}

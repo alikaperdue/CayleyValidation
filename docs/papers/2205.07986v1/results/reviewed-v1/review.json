@@ -1,0 +1,166 @@
+{
+  "archived_executable_sources": {
+    "kernel/CayleyKernel/__init__.py": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+    "kernel/CayleyKernel/_algebra.py": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+    "kernel/CayleyKernel/_cpu.py": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+    "kernel/CayleyKernel/_distributed.py": "8d92c6b20bd3faab716079222cabaf60205badf717bf02a4a990f61ef98c2d67",
+    "kernel/CayleyKernel/_jax.py": "42b650bdbc1cb85bdd675c232e8e500e46f4ff0b2227c1fb9dc2334aa2e6b864",
+    "kernel/CayleyKernel/_sparse.py": "b63bb1bca01ff32830253bea8c908f6c8f5ad69a11b563c1a3ce4e2204af3836",
+    "kernel/CayleyKernel/_torch.py": "26c415bc9a044c285ff3e74aae7b65044bd434de998e54cb99a792c22656eec4",
+    "kernel/Makefile": "bc110fefe7f5541d8993dd9ab814c87270dbf43e2611df8c5135eda1a8ff38b2",
+    "kernel/cuda/amd_kernel.cu": "a16e684a996a8f36cef6dc9026b9d19908224c4802e450be8e74fe822fbeafcb",
+    "kernel/cuda/cuda_kernel.cu": "356541c270bf2b9f4890093a6f1c96c42b0e63241ec62fbbb0ed5e1315714bc1",
+    "kernel/pyproject.toml": "cb02712ea04173f11494268d138a753cb77d764070ad6af522000f8569cc72f8",
+    "kernel/rust/src/lib.rs": "6ff8ec2c3e7a7dd4656c0bbfedf044b947da6d8b1ebc34cef383a4966a7208e6",
+    "validation/pyproject.toml": "02ac9ac14bdccb7641262bd650341183151818eb6da90e01d249af33e06a4b9f",
+    "validation/tests/papers/arxiv_2205_07986v1/__init__.py": "8b77b74e57d37d7dafad9418c7259423dcc124feba6388ae3e73e434942b2d6c",
+    "validation/tests/papers/arxiv_2205_07986v1/experiments.py": "54b29f272e60110c44ad7eb23ad2df8c3f379e8dde729e6ff8c43994e81c5311",
+    "validation/tests/papers/arxiv_2205_07986v1/run.py": "6573921ffd14b7c1b5cfa45cd74783430549565f12261bde754a84f8f2574f50",
+    "validation/tests/papers/arxiv_2205_07986v1/test_companion.py": "9c59735b902becf56e376c74824057f477beaeec25154dc6c56677528a6ed66d"
+  },
+  "archived_prose": "Prior prose is identified by hashes in report provenance, not republished.",
+  "fp32_measurements_available": false,
+  "matched_dense_records": 96,
+  "original_checksums": {
+    "cpu-f64": {
+      "measurements_sha256": "9c951a65bda7c9488ce7beb1152a6a6f4a86fd32dec5575bda0301fa065dcaea",
+      "original_manifest_sha256": "3db6b2a31832477915fad78bfee94618cd61929e32a91ffaa8c5a47fb64648c6",
+      "report_sha256": "99aad14945e28a6a647dc6ac0cf07b48d65d6ec867e9f4631fccc56f4a65ddd4"
+    },
+    "gpu-f32": {
+      "measurements_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_manifest_sha256": "55e9bca2d6d0f39aba65adf408262289e6c7538859e407a348261ca585c3946e",
+      "report_sha256": "950e0ca73ef89fe989aba2e9f19f7df1a6c2e97f5850f9b7dfc35a1e43fefe7a"
+    },
+    "gpu-f64": {
+      "measurements_sha256": "e4fe419a1c58567e15960fbafae130c2521b58cfec8f5acab64b0f3025d94ba4",
+      "original_manifest_sha256": "2b73a5e3ceecf7edc93ab5d02b3b71d79db4ec46bfab4ef7cd75068a4e3e7d6c",
+      "report_sha256": "661aad86cbbadd953db4ba0446c2f94c9dbc8694e7c80a808d6dbe33b8d04e89"
+    }
+  },
+  "paper_sha256": "ce76079127aa037b64d8fcc42f7cf4a5d3f1de35676ec5750cf3d38c218b41e9",
+  "runs": {
+    "cpu-f64": {
+      "cases": {
+        "C1_highest_bit_degree": {
+          "comparisons": 87380,
+          "mismatches": 42933,
+          "records": 8
+        },
+        "C2_omitted_split_flip": {
+          "comparisons": 87380,
+          "mismatches": 21845,
+          "records": 8
+        },
+        "D1_definition3_printed_XOR": {
+          "comparisons": 16,
+          "mismatches": 8,
+          "records": 1
+        },
+        "D2_eq5.9_penultimate": {
+          "comparisons": 340,
+          "mismatches": 115,
+          "records": 4
+        },
+        "D2_eq5.9_with_bit_factors": {
+          "comparisons": 340,
+          "mismatches": 0,
+          "records": 4
+        },
+        "E1_eq1.3_4.8": {
+          "comparisons": 87380,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E1_eq4.4": {
+          "comparisons": 87380,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E2_eq3.3": {
+          "comparisons": 87380,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E2_lemma5_eq4.1": {
+          "comparisons": 85866,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E3_eq5.4": {
+          "comparisons": 87380,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E3_eq5.8": {
+          "comparisons": 87380,
+          "mismatches": 0,
+          "records": 8
+        },
+        "E4_large_index_formula": {
+          "comparisons": 6144,
+          "mismatches": 0,
+          "records": 4
+        },
+        "E5_associator_and_split_invariance": {
+          "comparisons": 9360,
+          "mismatches": 0,
+          "records": 4
+        },
+        "E6_dense_ordinary": {
+          "comparisons": 4032,
+          "max_abs_residual": 1.9591533256813065e-16,
+          "max_relative_error": 9.552705184915336e-16,
+          "max_residual_over_budget": 0.0057659149169921875,
+          "mismatches": 0,
+          "records": 48
+        },
+        "E6_dense_split": {
+          "comparisons": 4032,
+          "max_abs_residual": 1.6458188978329957e-16,
+          "max_relative_error": 5.820750099906426e-16,
+          "max_residual_over_budget": 0.0045261383056640625,
+          "mismatches": 0,
+          "records": 48
+        }
+      },
+      "expected_records": 177,
+      "measurements_available": true,
+      "records": 177,
+      "status": "complete"
+    },
+    "gpu-f32": {
+      "cases": {},
+      "expected_records": 96,
+      "measurements_available": false,
+      "records": 0,
+      "status": "error"
+    },
+    "gpu-f64": {
+      "cases": {
+        "E6_dense_ordinary": {
+          "comparisons": 4032,
+          "max_abs_residual": 1.9591533256813065e-16,
+          "max_relative_error": 9.552705184915336e-16,
+          "max_residual_over_budget": 0.0057659149169921875,
+          "mismatches": 0,
+          "records": 48
+        },
+        "E6_dense_split": {
+          "comparisons": 4032,
+          "max_abs_residual": 1.9591533256813065e-16,
+          "max_relative_error": 9.166368516587418e-16,
+          "max_residual_over_budget": 0.0030355453491210938,
+          "mismatches": 0,
+          "records": 48
+        }
+      },
+      "expected_records": 96,
+      "measurements_available": true,
+      "records": 96,
+      "status": "complete"
+    }
+  },
+  "schema": "ren-zhao-v1-reviewed/1",
+  "source_id": "946b44bde2b5f46e91b3ea16aa0c34b0d8053bb97b34f60f55965684741b5d18"
+}

@@ -1,6 +1,6 @@
 # Coefficient types in the paper tests
 
-The optional device replays use `tests/papers/type_replay.py`. Every original
+The optional device replays use `tests/support/type_replay.py`. Every original
 real product still runs with its original inputs and expected result. The
 same operand fixtures also exercise `float16`, `complex64` and `complex128`
 through the actual `CayleyKernel.multiply()` API, with dtype assertions.
@@ -61,7 +61,7 @@ Run without writing paper reports:
 python3 -m pytest tests/papers -q -p no:cacheprovider
 ```
 
-The CPU tests in `tests/papers/test_type_replay.py` independently validate
+The CPU tests in `tests/support/test_type_replay.py` independently validate
 fixture expectations, all signatures through dimension 16, broadcasting,
 zero-divisor phase covariance and the half quantization protocol. They do
 not establish device execution. Device replays require CuPy, CUDA and a

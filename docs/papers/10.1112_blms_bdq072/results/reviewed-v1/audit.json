@@ -1,0 +1,26 @@
+{
+  "complete_records": 240,
+  "failed_checkpoint_records": 40,
+  "runs": {
+    "cpu-f64-seed981": {
+      "records": 80,
+      "max_constraint_residual": 2.5673907444456745e-16,
+      "min_retained_sigma_over_threshold": 171006919660.36172,
+      "max_combined_spectrum_delta_from_cpu": 0.0
+    },
+    "gpu-f64-seed981": {
+      "records": 80,
+      "max_constraint_residual": 2.5673907444456745e-16,
+      "min_retained_sigma_over_threshold": 171006919660.36172,
+      "max_combined_spectrum_delta_from_cpu": 0.0
+    },
+    "gpu-f32-seed981-r2": {
+      "records": 80,
+      "max_constraint_residual": 1.8653784017441666e-08,
+      "min_retained_sigma_over_threshold": 318.5251994385901,
+      "max_combined_spectrum_delta_from_cpu": 3.9844400223643106e-08
+    }
+  },
+  "kernel_hashes_match": true,
+  "reporting_only_source_change_verified": true
+}

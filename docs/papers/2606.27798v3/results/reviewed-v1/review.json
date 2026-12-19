@@ -1,0 +1,350 @@
+{
+  "paper": "2606.27798v3",
+  "reviewed_pdf_sha256": "fc737919d2d8a792c56cabd9d466b87474d53b5656445f598e6a3633a15a228f",
+  "scope_verified": true,
+  "stored_inputs_identical": true,
+  "cpu_gpu_fp64_case_payloads_identical": true,
+  "finite_dual_payloads_identical_all_precisions": true,
+  "accepted_sets_fixed_dimensions_exact_nullities_identical": true,
+  "source_differences_from_cpu": {
+    "cpu-f64": [],
+    "gpu-f64": [
+      "documentation/EXPERIMENTS.md",
+      "documentation/README.md"
+    ],
+    "gpu-f32": [
+      "documentation/EXPERIMENTS.md",
+      "documentation/README.md"
+    ]
+  },
+  "statistics": {
+    "cpu-f64": {
+      "real_involutions": {
+        "rows": 45,
+        "checks": 245,
+        "largest_positive_residual": {
+          "location": "base_dimension=16,mu=-2,b=1/random_anti",
+          "max_abs": 1.0658141036401503e-14,
+          "tolerance": 2.781044460945074e-11,
+          "scale": 30.577907221711467,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0007308746580216188
+      },
+      "finite_dual": {
+        "rows": 11,
+        "checks": 1867,
+        "largest_positive_residual": null,
+        "largest_residual_tolerance_ratio": null
+      },
+      "shears": {
+        "rows": 4,
+        "checks": 32,
+        "largest_positive_residual": {
+          "location": "shear_3/multiplicativity_random",
+          "max_abs": 1.7763568394002505e-15,
+          "tolerance": 1.3400445278848182e-12,
+          "scale": 11.787156321175663,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.001592298322344425
+      },
+      "matrix_example": {
+        "rows": 3,
+        "checks": 101,
+        "largest_positive_residual": {
+          "location": "example1_printed_commutator_discrepancy/replacement_diag",
+          "max_abs": 0.0,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "table1": {
+        "rows": 12,
+        "checks": 36,
+        "largest_positive_residual": {
+          "location": "H_conjugation/square",
+          "max_abs": 0.0,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "remark4": {
+        "rows": 11,
+        "checks": 17,
+        "largest_positive_residual": {
+          "location": "symmetric_b,star=transpose,angle_index=1/direct/multiplicativity",
+          "max_abs": 2.0293072715139053e-17,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true
+        },
+        "largest_residual_tolerance_ratio": 8.924987765439709e-05
+      },
+      "finite_counts": {
+        "dual_Z2,involutions,mu=1": 4,
+        "dual_Z2,isomorphisms,mu1=1,mu2=1": 4,
+        "dual_Z3,involutions,mu=1": 4,
+        "dual_Z3,isomorphisms,mu1=1,mu2=1": 18,
+        "dual_Z3,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,involutions,mu=1": 24,
+        "dual_Z4,involutions,mu=2": 24,
+        "dual_Z4,isomorphisms,mu1=1,mu2=1": 64,
+        "dual_Z4,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=1": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=2": 64
+      }
+    },
+    "gpu-f64": {
+      "real_involutions": {
+        "rows": 45,
+        "checks": 245,
+        "largest_positive_residual": {
+          "location": "base_dimension=16,mu=-2,b=1/random_anti",
+          "max_abs": 1.0658141036401503e-14,
+          "tolerance": 2.781044460945074e-11,
+          "scale": 30.577907221711467,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0007308746580216188
+      },
+      "finite_dual": {
+        "rows": 11,
+        "checks": 1867,
+        "largest_positive_residual": null,
+        "largest_residual_tolerance_ratio": null
+      },
+      "shears": {
+        "rows": 4,
+        "checks": 32,
+        "largest_positive_residual": {
+          "location": "shear_3/multiplicativity_random",
+          "max_abs": 1.7763568394002505e-15,
+          "tolerance": 1.3400445278848182e-12,
+          "scale": 11.787156321175663,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.001592298322344425
+      },
+      "matrix_example": {
+        "rows": 3,
+        "checks": 101,
+        "largest_positive_residual": {
+          "location": "example1_printed_commutator_discrepancy/replacement_diag",
+          "max_abs": 0.0,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "table1": {
+        "rows": 12,
+        "checks": 36,
+        "largest_positive_residual": {
+          "location": "H_conjugation/square",
+          "max_abs": 0.0,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "remark4": {
+        "rows": 11,
+        "checks": 17,
+        "largest_positive_residual": {
+          "location": "symmetric_b,star=transpose,angle_index=1/direct/multiplicativity",
+          "max_abs": 2.0293072715139053e-17,
+          "tolerance": 2.2737367544323206e-13,
+          "scale": 1.0,
+          "holds": true
+        },
+        "largest_residual_tolerance_ratio": 8.924987765439709e-05
+      },
+      "finite_counts": {
+        "dual_Z2,involutions,mu=1": 4,
+        "dual_Z2,isomorphisms,mu1=1,mu2=1": 4,
+        "dual_Z3,involutions,mu=1": 4,
+        "dual_Z3,isomorphisms,mu1=1,mu2=1": 18,
+        "dual_Z3,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,involutions,mu=1": 24,
+        "dual_Z4,involutions,mu=2": 24,
+        "dual_Z4,isomorphisms,mu1=1,mu2=1": 64,
+        "dual_Z4,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=1": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=2": 64
+      }
+    },
+    "gpu-f32": {
+      "real_involutions": {
+        "rows": 45,
+        "checks": 245,
+        "largest_positive_residual": {
+          "location": "base_dimension=16,mu=-2,b=1/random_anti",
+          "max_abs": 4.0531158447265625e-06,
+          "tolerance": 0.014930620789527893,
+          "scale": 30.577911376953125,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0014582657198932286
+      },
+      "finite_dual": {
+        "rows": 11,
+        "checks": 1867,
+        "largest_positive_residual": null,
+        "largest_residual_tolerance_ratio": null
+      },
+      "shears": {
+        "rows": 4,
+        "checks": 32,
+        "largest_positive_residual": {
+          "location": "shear_3/multiplicativity_random",
+          "max_abs": 1.2516975402832031e-06,
+          "tolerance": 0.0007194308771545366,
+          "scale": 11.787155491299927,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0017398440628985314
+      },
+      "matrix_example": {
+        "rows": 3,
+        "checks": 101,
+        "largest_positive_residual": {
+          "location": "example1_printed_commutator_discrepancy/replacement_diag",
+          "max_abs": 0.0,
+          "tolerance": 0.0001220703125,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "table1": {
+        "rows": 12,
+        "checks": 36,
+        "largest_positive_residual": {
+          "location": "H_conjugation/square",
+          "max_abs": 0.0,
+          "tolerance": 0.0001220703125,
+          "scale": 1.0,
+          "holds": true,
+          "expected_holds": true
+        },
+        "largest_residual_tolerance_ratio": 0.0
+      },
+      "remark4": {
+        "rows": 11,
+        "checks": 17,
+        "largest_positive_residual": {
+          "location": "symmetric_b,star=transpose,angle_index=1/direct/multiplicativity",
+          "max_abs": 2.0293069766530718e-17,
+          "tolerance": 0.0001220703125,
+          "scale": 1.0,
+          "holds": true
+        },
+        "largest_residual_tolerance_ratio": 1.6624082752741964e-13
+      },
+      "finite_counts": {
+        "dual_Z2,involutions,mu=1": 4,
+        "dual_Z2,isomorphisms,mu1=1,mu2=1": 4,
+        "dual_Z3,involutions,mu=1": 4,
+        "dual_Z3,isomorphisms,mu1=1,mu2=1": 18,
+        "dual_Z3,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,involutions,mu=1": 24,
+        "dual_Z4,involutions,mu=2": 24,
+        "dual_Z4,isomorphisms,mu1=1,mu2=1": 64,
+        "dual_Z4,isomorphisms,mu1=1,mu2=2": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=1": 0,
+        "dual_Z4,isomorphisms,mu1=2,mu2=2": 64
+      }
+    }
+  },
+  "reconstructed_shear_parameters": {
+    "cpu-f64": [
+      {
+        "label": "shear_0",
+        "t": 0.11571983048431156,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_1",
+        "t": 0.9381343130119081,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_2",
+        "t": -0.2355705287366839,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_3",
+        "t": -0.22556548353611863,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      }
+    ],
+    "gpu-f64": [
+      {
+        "label": "shear_0",
+        "t": 0.11571983048431156,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_1",
+        "t": 0.9381343130119081,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_2",
+        "t": -0.2355705287366839,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_3",
+        "t": -0.22556548353611863,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      }
+    ],
+    "gpu-f32": [
+      {
+        "label": "shear_0",
+        "t": 0.11571983048431156,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_1",
+        "t": 0.9381343130119081,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_2",
+        "t": -0.2355705287366839,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      },
+      {
+        "label": "shear_3",
+        "t": -0.22556548353611863,
+        "status": "reconstructed from seed, not explicitly stored in raw report"
+      }
+    ]
+  },
+  "original_report_sha256": {
+    "cpu-f64": "07f9538851d0773b402c2d2b62a9d56b91b0295f7b566d7a6e2752d67da76fa4",
+    "gpu-f64": "f34fd2fa86a79ed3f595ccb5b9ef3125f994f01719b077b5220d173fa2813b5d",
+    "gpu-f32": "68985d1dcca220970a81df6e2d07cf5a9654a18b65dc06e536d1ef6cecd8fcd6"
+  }
+}

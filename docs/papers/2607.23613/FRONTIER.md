@@ -10,11 +10,11 @@ new experiments below have separate local CPU evidence and an optional GPU test.
 
 ## Run the new experiments
 
-Run these commands from the repository root in a Python environment with NumPy and SciPy 1.12 or newer. Install the
+Run these commands from the repository root in a Python environment with NumPy and SciPy 1.14 or newer. Install the
 additional dependencies if needed:
 
 ```bash
-python -m pip install -r tests/papers/arxiv_2607_23613/requirements-frontier.txt
+python -m pip install -e ".[test,research-test]"
 pytest -q tests/papers/arxiv_2607_23613/test_frontier.py
 ```
 

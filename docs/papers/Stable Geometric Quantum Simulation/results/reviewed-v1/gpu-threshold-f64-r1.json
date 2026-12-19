@@ -1,0 +1,2275 @@
+{
+  "evidence_kind": "reviewed scientific extract",
+  "source_report_sha256": "53f8aacf69bdc0b1c78785a56fe7788f354cc1e8ae5131b6ede076bb8c0013a2",
+  "paper": "Stable Geometric Quantum Simulation",
+  "reviewed_version": "2026-05-31; 3 pages; no author or revision identifier printed",
+  "parameters": {
+    "backend": "gpu",
+    "dtype": "float64",
+    "seed": 20260531,
+    "samples": 8,
+    "levels": [
+      15,
+      16,
+      17
+    ],
+    "operator_levels": [
+      4,
+      5
+    ],
+    "witness_levels": [
+      4,
+      8,
+      12,
+      16,
+      17,
+      18,
+      20
+    ],
+    "steps": 8,
+    "deltas": [
+      0.1,
+      0.001,
+      1e-06
+    ],
+    "noise_samples": 64,
+    "noise_sigma": 0.5,
+    "cases": [
+      "dense"
+    ],
+    "allow_expensive": true
+  },
+  "rng": "NumPy PCG64; SeedSequence([seed, canonical_case_index, level, trial, ensemble_index])",
+  "arithmetic": {
+    "products": "CK compiled multiply and guarded compiled sparse_multiply; no CPU product fallback",
+    "host": "PCG64 generation, normalization, dtype conversion, sparse packing/extraction, reductions and float64 NumPy SVD/eigenvalues/matrix powers; GPU transfers per product",
+    "parenthesization": "associator=(a*b)*c-a*(b*c); orbit x[k+1]=a*x[k]; operator column j=a*e_j; noisy state=(a*s)+sigma*(a*eta)",
+    "tolerance": "64*eps(product dtype)*dimension*max(1,scale); witness integer cancellation tolerance=0",
+    "meaning": "measured means execution succeeded; passed means controls/regressions succeeded, not agreement with all printed claims; no asymptotic acceptance band",
+    "precision": "host reductions float64; CK CPU float64; GPU inputs and each product rounded to selected dtype"
+  },
+  "versions": {
+    "python": "3.14.3",
+    "CayleyKernel": "0.3.0",
+    "cpu_backend": "python",
+    "numpy": "2.5.5"
+  },
+  "provenance": {
+    "validation": {
+      "head": "38a867e33882616c7ac3e7e4bc7f5d7a43654fef",
+      "dirty": true
+    },
+    "kernel": {
+      "head": "1344e4a95ea718171da8edf49e83e87011613adf",
+      "dirty": true
+    },
+    "source_sha256": {
+      "experiment/__init__.py": "f54dfb11c7af2c33e3b56c3f8e090ffebf8325ed1b1f181905301ebcbf5d5db7",
+      "experiment/experiments.py": "8f157a112af5243fead2aa8aed7b52ff9df6db9851e4f49c2912ea08bc227fb3",
+      "experiment/run.py": "c72c3986019609ce6e29205f518d9ff6849ef4f56d37c11d4f4a5bd95bcd9017",
+      "experiment/test_reports.py": "0e213c88fef3d85549a9222f6303b9139b7d144414d744b23b84292c7e52d666",
+      "kernel/__init__.py": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+      "kernel/_algebra.py": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+      "kernel/_cpu.py": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+      "kernel/_distributed.py": "8d92c6b20bd3faab716079222cabaf60205badf717bf02a4a990f61ef98c2d67",
+      "kernel/_jax.py": "42b650bdbc1cb85bdd675c232e8e500e46f4ff0b2227c1fb9dc2334aa2e6b864",
+      "kernel/_sparse.py": "b63bb1bca01ff32830253bea8c908f6c8f5ad69a11b563c1a3ce4e2204af3836",
+      "kernel/_torch.py": "26c415bc9a044c285ff3e74aae7b65044bd434de998e54cb99a792c22656eec4",
+      "validation/tests/__init__.py": "74121de4a7fa4894a3493677d93faddd89f7ec5aa9fc4b0352e41b92052eff4f",
+      "validation/tests/support/gpu_support.py": "01398c36628c8187e0e7e9f282b9a9f7133fc7af06e1aaf31e2008d87c044476",
+      "validation/pyproject.toml": "02ac9ac14bdccb7641262bd650341183151818eb6da90e01d249af33e06a4b9f",
+      "kernel-source/cuda/amd_kernel.cu": "a16e684a996a8f36cef6dc9026b9d19908224c4802e450be8e74fe822fbeafcb",
+      "kernel-source/cuda/cuda_kernel.cu": "356541c270bf2b9f4890093a6f1c96c42b0e63241ec62fbbb0ed5e1315714bc1",
+      "kernel-source/rust/src/lib.rs": "6ff8ec2c3e7a7dd4656c0bbfedf044b947da6d8b1ebc34cef383a4966a7208e6",
+      "kernel-source/Makefile": "bc110fefe7f5541d8993dd9ab814c87270dbf43e2611df8c5135eda1a8ff38b2",
+      "kernel-source/pyproject.toml": "cb02712ea04173f11494268d138a753cb77d764070ad6af522000f8569cc72f8",
+      "kernel-source/setup.py": "41bef67a463da3485edf7091ce77f529a882ff6df07f2c51991f99dfacb5f0e8",
+      "kernel-source/rust/Cargo.toml": "3fb91bca7c465019fcd9aa5c8c94cdade209aeba3aa590951d629befd47ad895",
+      "kernel-source/rust/Cargo.lock": "9e3e6aed47b917b896d326395043d624935216ddf33e8b8aecbf0b25d122215d",
+      "kernel/compiled_gpu_binary": "40f0212df0194fdb100132ef2441ff47d6623c59f27fff81544ce65c7b36b1af"
+    },
+    "reviewed_pdf_sha256": "e35e7068152ec6df8b95e15ad59547122765594671193f2329ccd687528ad6b2"
+  },
+  "product_counts": {
+    "dense_calls": 240,
+    "sparse_calls": 0,
+    "vectors": 240,
+    "compiled_gpu_calls": 240
+  },
+  "cases": [
+    {
+      "id": "dense",
+      "state": "measured",
+      "expected_rows": 48,
+      "rows": [
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 0,
+          "ensemble": "independent",
+          "input_sha256": "1f90ad251f969c08d00cdb70f5b8862d67eab654528d8a472ac24586cf6e0edc",
+          "input_inner_products": [
+            -0.00023596374833288403,
+            -0.004717698090456281,
+            -0.004756464886816441
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 1.0060480408257122,
+            "target": 1.0,
+            "absolute_residual": 0.006048040825712198,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.403586542517722,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.010627019855373065,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.012096026307256,
+            "target": 2.0,
+            "absolute_residual": 0.012096026307256036,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0019177591911137,
+            0.9898660072193436
+          ],
+          "branch_inner_product": 0.006809363047027353,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 1,
+          "ensemble": "independent",
+          "input_sha256": "312d4239abca294c9c976b6367a5178b3f4d01cb6dbd9ab239f16f1b11066e00",
+          "input_inner_products": [
+            0.0018007029629091712,
+            0.0060935320558496925,
+            0.000961674410560638
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 1.0057433836027427,
+            "target": 1.0,
+            "absolute_residual": 0.005743383602742735,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4237044790174604,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0094909166443653,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0114835431884925,
+            "target": 2.0,
+            "absolute_residual": 0.01148354318849254,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0037615489783636,
+            1.0073837928153038
+          ],
+          "branch_inner_product": -0.0022875451699941587,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 2,
+          "ensemble": "independent",
+          "input_sha256": "9b368cbba093c9094d2a7c01d072e49ad18fd1637e112461fb44ffa79fa20111",
+          "input_inner_products": [
+            0.004594702759164807,
+            0.0030547100025235426,
+            0.0009114894379628937
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9960399158329198,
+            "target": 1.0,
+            "absolute_residual": 0.003960084167080158,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4123975189272735,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0018160434458216468,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9920586363247488,
+            "target": 2.0,
+            "absolute_residual": 0.007941363675251223,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0035574753881225,
+            1.0035410457722962
+          ],
+          "branch_inner_product": 0.009677742742609163,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 3,
+          "ensemble": "independent",
+          "input_sha256": "049f02604b5b5e53f3aca9ec3a3c74480fe0ab55d17d4f7c0038ea49d7cbf374",
+          "input_inner_products": [
+            0.004650787586621703,
+            -0.0024500749280430487,
+            0.009251187372872257
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999998,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9980146764790478,
+            "target": 1.0,
+            "absolute_residual": 0.0019853235209521536,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.409933553544925,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.004280008828170256,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.996007679987632,
+            "target": 2.0,
+            "absolute_residual": 0.003992320012367934,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.005098107074341,
+            0.9971303613838941
+          ],
+          "branch_inner_product": 0.008289268513089938,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 4,
+          "ensemble": "independent",
+          "input_sha256": "a192e8461a1e891e504013be55be78afc12fde8f54c1b98109bcb961b552467d",
+          "input_inner_products": [
+            0.006632726685115055,
+            -0.003132673836448542,
+            0.0007602988122634298
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9963338054006179,
+            "target": 1.0,
+            "absolute_residual": 0.003666194599382111,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.3948533865733823,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.01936017579971283,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.99262345536812,
+            "target": 2.0,
+            "absolute_residual": 0.007376544631880089,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9949141785978787,
+            0.9837047760678044
+          ],
+          "branch_inner_product": 0.005956669599233629,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 5,
+          "ensemble": "independent",
+          "input_sha256": "a7eaa9bb3905019c699017ae5890ecdf7ae88854853d5c212ef0a254209ffe56",
+          "input_inner_products": [
+            -0.0019517899639634243,
+            -0.0023428711427409517,
+            -0.00048016001848709324
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0020245796102325,
+            "target": 1.0,
+            "absolute_residual": 0.002024579610232502,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4137452342092962,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0004683281637989367,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0040453574298156,
+            "target": 2.0,
+            "absolute_residual": 0.004045357429815599,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0056200922211023,
+            0.992182595169425
+          ],
+          "branch_inner_product": -0.001488757606792168,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 6,
+          "ensemble": "independent",
+          "input_sha256": "822b85c25dbec11a6264824314c144d5fb21526d749322f4a7fad14342dd8e28",
+          "input_inner_products": [
+            -0.0030513794588877133,
+            0.01004938940248755,
+            -0.0073131672443364
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.000818053466628,
+            "target": 1.0,
+            "absolute_residual": 0.0008180534666279993,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.393064732663967,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.021148829709128236,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0016268036056353,
+            "target": 2.0,
+            "absolute_residual": 0.0016268036056352742,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9976686307515914,
+            0.9939171994494859
+          ],
+          "branch_inner_product": 0.021292373377567203,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 7,
+          "ensemble": "independent",
+          "input_sha256": "cc89dd579b7d045882daebd855dafb31fe672691fbbb2c4783987b542d2c22b4",
+          "input_inner_products": [
+            -0.0007090839167409658,
+            -0.0011527672513903051,
+            0.00462366988551351
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9969598682101039,
+            "target": 1.0,
+            "absolute_residual": 0.00304013178989615,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.3902909562263441,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.023922606146751013,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9939192320869032,
+            "target": 2.0,
+            "absolute_residual": 0.006080767913096752,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9893349059650521,
+            0.9973253009591484
+          ],
+          "branch_inner_product": 0.020266184564686162,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 0,
+          "ensemble": "orthonormal",
+          "input_sha256": "d810d7ead17f6ad6708855ea3467093688527957263ce62e3e7c03785ad2eb1b",
+          "input_inner_products": [
+            1.8431436932253575e-18,
+            8.456776945386935e-18,
+            -1.1926223897340549e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0046478932513319,
+            "target": 1.0,
+            "absolute_residual": 0.004647893251331858,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.427617280999981,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.01340371862688583,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0092957865026637,
+            "target": 2.0,
+            "absolute_residual": 0.009295786502663717,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.013256797930982,
+            1.005351617822006
+          ],
+          "branch_inner_product": -0.00033494349955338844,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 1,
+          "ensemble": "orthonormal",
+          "input_sha256": "6cfef05ba0cb6b7c97bf5daf730df4b1eab0c9cb4260a359e2c2e23686cbb8e7",
+          "input_inner_products": [
+            -1.0842021724855044e-18,
+            -1.0842021724855044e-18,
+            1.3010426069826053e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 1.0023575182119535,
+            "target": 1.0,
+            "absolute_residual": 0.002357518211953513,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4208287795124397,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0066152171393445425,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0047150364239066,
+            "target": 2.0,
+            "absolute_residual": 0.004715036423906582,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0052374841279976,
+            0.9956545134059195
+          ],
+          "branch_inner_product": -0.008462055564622062,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 2,
+          "ensemble": "orthonormal",
+          "input_sha256": "543fb4bc26e1a940a7e474d4918292a22235cd2ac44ee4aeb70489eec2ceda2e",
+          "input_inner_products": [
+            1.7889335846010823e-18,
+            5.421010862427522e-19,
+            -1.734723475976807e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9929666455516025,
+            "target": 1.0,
+            "absolute_residual": 0.0070333544483974775,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4001277871583635,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.014085775214731644,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9859332911032048,
+            "target": 2.0,
+            "absolute_residual": 0.014066708896795177,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9907085248522851,
+            0.9943086046023489
+          ],
+          "branch_inner_product": 0.004897581014142916,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 3,
+          "ensemble": "orthonormal",
+          "input_sha256": "77ca48298e6a958d7905840072d2bc0847b0137e369ceff1ca82424efda83f76",
+          "input_inner_products": [
+            -2.6020852139652106e-18,
+            -3.686287386450715e-18,
+            -1.0842021724855044e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9970861986853086,
+            "target": 1.0,
+            "absolute_residual": 0.0029138013146914332,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.406251985511018,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.007961576862077102,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.994172397370617,
+            "target": 2.0,
+            "absolute_residual": 0.0058276026293830885,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9926296018086289,
+            0.9996750543486607
+          ],
+          "branch_inner_product": 0.0035595469600371403,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 4,
+          "ensemble": "orthonormal",
+          "input_sha256": "cb303231c5936830d6a0209b674ecf1b868a411ea09cd49bcefb57003f123605",
+          "input_inner_products": [
+            2.168404344971009e-19,
+            1.111307226797642e-18,
+            -1.951563910473908e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0001072414899326,
+            "target": 1.0,
+            "absolute_residual": 0.00010724148993257465,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.420393955396321,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.006180393023225816,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0002144829798647,
+            "target": 2.0,
+            "absolute_residual": 0.00021448297986470521,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0035797362831325,
+            0.997945645343816
+          ],
+          "branch_inner_product": -0.007225595193799062,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 5,
+          "ensemble": "orthonormal",
+          "input_sha256": "0fc0c80e9060193accc3711d19c9c1d406ec001af2423b8ec5d0ee9e18a58d2d",
+          "input_inner_products": [
+            3.903127820947816e-18,
+            2.3310346708438345e-18,
+            -3.903127820947816e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999998,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9950525292460388,
+            "target": 1.0,
+            "absolute_residual": 0.004947470753961181,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4219877475603946,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.007774185187299443,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.990105058492077,
+            "target": 2.0,
+            "absolute_residual": 0.009894941507923027,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9867927402539541,
+            1.0059273245153053
+          ],
+          "branch_inner_product": -0.01819972989372807,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 6,
+          "ensemble": "orthonormal",
+          "input_sha256": "3de666dd9bfce89b9d5b436e135818c3be1c4972bfded053c58803b3a18fb32b",
+          "input_inner_products": [
+            -3.2526065174565133e-18,
+            -3.686287386450715e-18,
+            -4.119968255444917e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9913116904073269,
+            "target": 1.0,
+            "absolute_residual": 0.008688309592673082,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4008432091414795,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.013370353231615617,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9826233808146536,
+            "target": 2.0,
+            "absolute_residual": 0.017376619185346387,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.990141249510739,
+            0.9947229631541479
+          ],
+          "branch_inner_product": 0.003745885405528166,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 15,
+          "dimension": 32768,
+          "trial": 7,
+          "ensemble": "orthonormal",
+          "input_sha256": "65128ac6d8c21e5673de0b10ea7a122bae40c5d93f792af0004b7509c43a13d5",
+          "input_inner_products": [
+            -1.6263032587282567e-18,
+            -3.2526065174565133e-19,
+            -1.5178830414797062e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9915054536538649,
+            "target": 1.0,
+            "absolute_residual": 0.008494546346135112,
+            "arithmetic_tolerance": 4.656612873077393e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.3961105427440765,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.018103019629018613,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9830109073077298,
+            "target": 2.0,
+            "absolute_residual": 0.016989092692270225,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.987637491469228,
+            0.9921741637705026
+          ],
+          "branch_inner_product": 0.005356369124082818,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 0,
+          "ensemble": "independent",
+          "input_sha256": "8c935101c61813edb70d4ae248b3ba9c47f9330595d0e09406c3d0cdd2ff868d",
+          "input_inner_products": [
+            0.0038604264864834583,
+            -0.0042934908120576265,
+            -0.0016963307394928196
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9968254099823755,
+            "target": 1.0,
+            "absolute_residual": 0.0031745900176245456,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4113511561599126,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0028624062131825667,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9936358695547927,
+            "target": 2.0,
+            "absolute_residual": 0.006364130445207339,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9948458350345616,
+            0.998665791273928
+          ],
+          "branch_inner_product": -0.002430243923763621,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 1,
+          "ensemble": "independent",
+          "input_sha256": "d9a52b30b9daf6adf6fa636ddbccc7bfafb057172fbac0ead38b6663dc906a6a",
+          "input_inner_products": [
+            -0.0001572475262821639,
+            0.0033092659068282943,
+            0.0063124491861346
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9981306343781725,
+            "target": 1.0,
+            "absolute_residual": 0.0018693656218274901,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4199027994365945,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0056892370634993306,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.99626124398325,
+            "target": 2.0,
+            "absolute_residual": 0.003738756016749889,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9998680313064301,
+            1.0023664568551014
+          ],
+          "branch_inner_product": -0.005824682995516081,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 2,
+          "ensemble": "independent",
+          "input_sha256": "8c0f53b14d9c3d56153684459a3fb40132ed3c3a307a31ea7a2341c92177f86e",
+          "input_inner_products": [
+            -0.0017877231591027362,
+            0.006378813205039056,
+            -0.006079115128433356
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 0.9978251447311332,
+            "target": 1.0,
+            "absolute_residual": 0.0021748552688668488,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4154909977232542,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0012774353501590063,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9956470865397147,
+            "target": 2.0,
+            "absolute_residual": 0.004352913460285324,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0024349360011076,
+            1.0000218149796236
+          ],
+          "branch_inner_product": 0.0006523333575559835,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 3,
+          "ensemble": "independent",
+          "input_sha256": "de823b0d1bcfafa19d7f9e66df91e5bbfb85afdac5b6d537d34dba12bfee4903",
+          "input_inner_products": [
+            -0.004324242190595618,
+            0.0029385885755821716,
+            0.0016638990180773974
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9997518510139857,
+            "target": 1.0,
+            "absolute_residual": 0.00024814898601432933,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4082411780160828,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.005972384357012306,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9994849982286615,
+            "target": 2.0,
+            "absolute_residual": 0.0005150017713384525,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9922327383531298,
+            0.99914187460104
+          ],
+          "branch_inner_product": -0.0001664614095472478,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 4,
+          "ensemble": "independent",
+          "input_sha256": "e458534414631a0803419bf688007ed56928d79a2465829198a3e503c1eae9ac",
+          "input_inner_products": [
+            -0.004742209236360765,
+            -0.001571033837469893,
+            0.004035447602410524
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 1.0049695867013246,
+            "target": 1.0,
+            "absolute_residual": 0.004969586701324635,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4113155576373924,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.002898004735702786,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0099167959357818,
+            "target": 2.0,
+            "absolute_residual": 0.009916795935781764,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0050606887522626,
+            0.9982818096857685
+          ],
+          "branch_inner_product": 0.007450978197660339,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 5,
+          "ensemble": "independent",
+          "input_sha256": "38193dd93a7582efa2748e71eb9785ab55f85289cede40009de92c7e2d30e1ad",
+          "input_inner_products": [
+            0.004324280417828536,
+            -0.004417929131184183,
+            -0.007490444197106335
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9986045705928099,
+            "target": 1.0,
+            "absolute_residual": 0.001395429407190063,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4225455480931144,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.008331985720019253,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9971904155665456,
+            "target": 2.0,
+            "absolute_residual": 0.0028095844334543596,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0025865492286032,
+            1.002516802625936
+          ],
+          "branch_inner_product": -0.006708054079045509,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 6,
+          "ensemble": "independent",
+          "input_sha256": "98703708457083d12c62096d888c3ecec4f34cc9549c9847f7c29906015a733d",
+          "input_inner_products": [
+            0.001077536072673482,
+            0.005497993609061467,
+            0.003447276066544346
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 1.0014132427958717,
+            "target": 1.0,
+            "absolute_residual": 0.0014132427958717386,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4147420496017662,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0005284872286710485,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.002825326145998,
+            "target": 2.0,
+            "absolute_residual": 0.002825326145997842,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0008092028844273,
+            0.9948693472748392
+          ],
+          "branch_inner_product": -0.005055494093089201,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 7,
+          "ensemble": "independent",
+          "input_sha256": "188e353c26ac9ab3031cce96dee534c89f73996066d2206e070b3dddb14b7a0a",
+          "input_inner_products": [
+            0.006526029050738994,
+            -0.0032508532402996332,
+            0.006112659586889906
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.996226024933362,
+            "target": 1.0,
+            "absolute_residual": 0.0037739750666380134,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4082032851776582,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.006010277195436897,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9924092990139917,
+            "target": 2.0,
+            "absolute_residual": 0.007590700986008336,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.997436970436538,
+            1.00222085334126
+          ],
+          "branch_inner_product": 0.008145328240276571,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 0,
+          "ensemble": "orthonormal",
+          "input_sha256": "e43072ac335c6dd111cc6b565a774be0dd9def0dfff22ba5623d6bedf12ff1ca",
+          "input_inner_products": [
+            -2.8189256484623115e-18,
+            1.1926223897340549e-18,
+            -2.3852447794681098e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0033225066760814,
+            "target": 1.0,
+            "absolute_residual": 0.0033225066760813604,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4111408335935722,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0030727287795229152,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.006645013352162,
+            "target": 2.0,
+            "absolute_residual": 0.006645013352161833,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9999215598955219,
+            0.9919545264984826
+          ],
+          "branch_inner_product": -0.003750771825219771,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 1,
+          "ensemble": "orthonormal",
+          "input_sha256": "3ee0a9f667a17a34ae7eff5113c452b6479c8a7b99f8f5ad630e9ea73a4a5daa",
+          "input_inner_products": [
+            -4.119968255444917e-18,
+            3.469446951953614e-18,
+            -3.2526065174565133e-19
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0060276615942685,
+            "target": 1.0,
+            "absolute_residual": 0.006027661594268485,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4152047231335345,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.000991160760439369,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.012055323188537,
+            "target": 2.0,
+            "absolute_residual": 0.01205532318853697,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0076789045749743,
+            1.0033210729300583
+          ],
+          "branch_inner_product": 0.009632770865739845,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 2,
+          "ensemble": "orthonormal",
+          "input_sha256": "fc585177a1e2bc2b19451aa430b9d7f769b411ae2803ec9944bd638166daaa5e",
+          "input_inner_products": [
+            2.6291902682773483e-18,
+            8.673617379884035e-19,
+            1.6805133673525319e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9948941861141557,
+            "target": 1.0,
+            "absolute_residual": 0.005105813885844301,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4088761902130558,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0053373721600393775,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9897883722283112,
+            "target": 2.0,
+            "absolute_residual": 0.010211627771688825,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9964211880548163,
+            0.9991164276498029
+          ],
+          "branch_inner_product": 0.0030783503275109074,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 3,
+          "ensemble": "orthonormal",
+          "input_sha256": "3acfee98de6171cc1ec1f5e132c806da25127e23e206103dbc51e37a3c86f18a",
+          "input_inner_products": [
+            3.0357660829594124e-18,
+            -2.168404344971009e-19,
+            -3.957337929572091e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9980740588540112,
+            "target": 1.0,
+            "absolute_residual": 0.0019259411459887632,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4127697639616772,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0014437984114179514,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9961481177080223,
+            "target": 2.0,
+            "absolute_residual": 0.0038518822919777485,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9973451446308175,
+            1.001189809958458
+          ],
+          "branch_inner_product": 0.0005799835594930494,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 4,
+          "ensemble": "orthonormal",
+          "input_sha256": "7332696b48391e7bcfa3743c8e75b52d74bcb98fe84de413047c69574751b846",
+          "input_inner_products": [
+            -2.4936649967166602e-18,
+            -9.215718466126788e-19,
+            -9.75781955236954e-19
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.993566365465676,
+            "target": 1.0,
+            "absolute_residual": 0.006433634534323995,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.410429304318441,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0037842580546540994,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9871327309313518,
+            "target": 2.0,
+            "absolute_residual": 0.012867269068648213,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9934667714769513,
+            0.9990237294544201
+          ],
+          "branch_inner_product": -0.002143092219173256,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 5,
+          "ensemble": "orthonormal",
+          "input_sha256": "b82fe757c51fbea8529a0f593c35e0a849ab46b5b4b8f640f33618112fcb2784",
+          "input_inner_products": [
+            4.0115480381963664e-18,
+            2.520770051028798e-18,
+            -1.1926223897340549e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999998,
+            0.9999999999999999,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 1.003231594975251,
+            "target": 1.0,
+            "absolute_residual": 0.003231594975251051,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.41675433142464,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0025407690515448778,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.006463189950501,
+            "target": 2.0,
+            "absolute_residual": 0.006463189950501214,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0079865343876355,
+            0.9974903565811839
+          ],
+          "branch_inner_product": 0.0019155146843871547,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 6,
+          "ensemble": "orthonormal",
+          "input_sha256": "1aac7a85e1ed15b8e5192126bfd2667e6c53c8be880007365e8b0c088ed66c58",
+          "input_inner_products": [
+            4.7704895589362195e-18,
+            -1.951563910473908e-18,
+            1.0842021724855044e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9951294941617868,
+            "target": 1.0,
+            "absolute_residual": 0.004870505838213246,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4154373125622293,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0012237501891341207,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.990258988323573,
+            "target": 2.0,
+            "absolute_residual": 0.009741011676426936,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9937360682400581,
+            1.0052069255984348
+          ],
+          "branch_inner_product": -0.0027552246005595003,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 16,
+          "dimension": 65536,
+          "trial": 7,
+          "ensemble": "orthonormal",
+          "input_sha256": "89c017839881cf12496b9e0b951cf048437ee2defa9c9437e271959dc3d2aa6f",
+          "input_inner_products": [
+            -2.303929616531697e-18,
+            -2.7647155398380363e-18,
+            -1.0028870095490916e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 0.9987911870155682,
+            "target": 1.0,
+            "absolute_residual": 0.0012088129844317619,
+            "arithmetic_tolerance": 9.313225746154785e-10,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4137578308638745,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0004557315092206249,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9975823740311363,
+            "target": 2.0,
+            "absolute_residual": 0.002417625968863746,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9995617134186433,
+            1.000533606952302
+          ],
+          "branch_inner_product": 0.0007399566222351337,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 0,
+          "ensemble": "independent",
+          "input_sha256": "0151301c0390ebe4d9686837cf647f34ad060ed8a3d4c809a90b972b6f532e72",
+          "input_inner_products": [
+            0.002601641074867456,
+            -0.0064308482415754925,
+            -0.0004514011504460857
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999998,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.999532664353921,
+            "target": 1.0,
+            "absolute_residual": 0.00046733564607903677,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.410868955543405,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0033446068296900666,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9990585569954324,
+            "target": 2.0,
+            "absolute_residual": 0.0009414430045675548,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0015789254607057,
+            0.9972051376844367
+          ],
+          "branch_inner_product": 0.003513610417560095,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 1,
+          "ensemble": "independent",
+          "input_sha256": "5d90c127b0670ef01895f7cd0660ae69000d2f4b18a5346369718f3457c68bbf",
+          "input_inner_products": [
+            -0.0018275357997630632,
+            0.0013874647888422371,
+            0.004295587783975606
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.002280141855269,
+            "target": 1.0,
+            "absolute_residual": 0.0022801418552689245,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.418093124204438,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0038795618313427482,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0045569514187602,
+            "target": 2.0,
+            "absolute_residual": 0.0045569514187602245,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0022017504424219,
+            0.9980827474405084
+          ],
+          "branch_inner_product": -0.005205294793827707,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 2,
+          "ensemble": "independent",
+          "input_sha256": "f258a98fefa4cb259405742a24e5dcf6aa99cc5d5abbfaa7346eb88478a56e66",
+          "input_inner_products": [
+            -0.003949425057469884,
+            0.0003668894819308835,
+            0.005441137821008861
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0025405351911094,
+            "target": 1.0,
+            "absolute_residual": 0.0025405351911094165,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4137470840366302,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0004664783364649594,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0050655118903133,
+            "target": 2.0,
+            "absolute_residual": 0.005065511890313346,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0047840599017899,
+            0.9961820365938798
+          ],
+          "branch_inner_product": 0.0016444197214895624,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 3,
+          "ensemble": "independent",
+          "input_sha256": "423901bf0565dd271d98c9b8ea601661e63ba0f25792eabb971401b39038b236",
+          "input_inner_products": [
+            -0.0009165064501728966,
+            0.002832284507814098,
+            -0.003888258236734164
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999998,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.000993786052271,
+            "target": 1.0,
+            "absolute_residual": 0.0009937860522710729,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4127137987045362,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0014997636685589733,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.001986732954228,
+            "target": 2.0,
+            "absolute_residual": 0.001986732954228021,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.001009851816775,
+            0.9994862251491656
+          ],
+          "branch_inner_product": 0.0026165803234844886,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 4,
+          "ensemble": "independent",
+          "input_sha256": "7d73682ae426b4170780698e7aa87633acbeaf10aa5b978b9bce3ff0cf2f8c26",
+          "input_inner_products": [
+            0.0008227119647295789,
+            0.002089981116472138,
+            -0.0030231817509952727
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            0.9999999999999999,
+            1.0000000000000002
+          ],
+          "norm_ratio": {
+            "value": 0.9978572936427681,
+            "target": 1.0,
+            "absolute_residual": 0.002142706357231905,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4145758437248175,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0003622813517223378,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.995713908977028,
+            "target": 2.0,
+            "absolute_residual": 0.004286091022972061,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9960267276276612,
+            1.004890880938579
+          ],
+          "branch_inner_product": 0.00042505354620106457,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 5,
+          "ensemble": "independent",
+          "input_sha256": "45d0b8e2d33f88bd7a12a25f896ff73072b852a7582d4172f6492cf1924cb054",
+          "input_inner_products": [
+            -0.0034841819305615074,
+            0.004906906624905549,
+            -0.0004105539100492455
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999999,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 0.9970468176349413,
+            "target": 1.0,
+            "absolute_residual": 0.002953182365058704,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.412849374766538,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.001364187606557099,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.994081459752573,
+            "target": 2.0,
+            "absolute_residual": 0.0059185402474271065,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9959222106968417,
+            1.0003236692402582
+          ],
+          "branch_inner_product": -0.001817431388309676,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 6,
+          "ensemble": "independent",
+          "input_sha256": "0a813779a79a3e5fd8362581d5064c303a1fb7c2d2147204a01f9defadc05a0e",
+          "input_inner_products": [
+            0.0007216651810546061,
+            -0.0021844188242280856,
+            -0.004380296526293558
+          ],
+          "input_norms_after_cast": [
+            1.0000000000000002,
+            0.9999999999999999,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9981596917915248,
+            "target": 1.0,
+            "absolute_residual": 0.0018403082084752498,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.41578241394322,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.001568851570124874,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9963188618221472,
+            "target": 2.0,
+            "absolute_residual": 0.0036811381778527608,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.998426214499455,
+            0.9969295221510955
+          ],
+          "branch_inner_product": -0.006858232847384484,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 7,
+          "ensemble": "independent",
+          "input_sha256": "f587982b48d8bedbb906877ade903bb995057f75fbadb2d82f1743fc8353efc0",
+          "input_inner_products": [
+            0.0013369992343124017,
+            -0.0011678702666656098,
+            -0.0011797594752984192
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999998,
+            1.0000000000000002
+          ],
+          "norm_ratio": {
+            "value": 1.0024469333113248,
+            "target": 1.0,
+            "absolute_residual": 0.0024469333113248393,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4152527740552512,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0010392116821560382,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0048920834182837,
+            "target": 2.0,
+            "absolute_residual": 0.0048920834182837325,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0013901601160557,
+            0.9996872160155426
+          ],
+          "branch_inner_product": -0.00039181591445884345,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 0,
+          "ensemble": "orthonormal",
+          "input_sha256": "e5406671e4b5ebaba19b3a90fd6ce8968d5b8f92e08e53724715169b1c809274",
+          "input_inner_products": [
+            -7.860465750519907e-19,
+            3.469446951953614e-18,
+            -1.4907779871675686e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            0.9999999999999998,
+            0.9999999999999998
+          ],
+          "norm_ratio": {
+            "value": 0.9994668780549809,
+            "target": 1.0,
+            "absolute_residual": 0.0005331219450190883,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.417911974149628,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0036984117765328506,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.998933756109961,
+            "target": 2.0,
+            "absolute_residual": 0.0010662438900390647,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9975645072369707,
+            0.9990592311084974
+          ],
+          "branch_inner_product": -0.008610036537426672,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 1,
+          "ensemble": "orthonormal",
+          "input_sha256": "776efc2d9cbaf51bcdd732ea2db416e8e8922b1a5b0250f2fe08d65c70f7ef06",
+          "input_inner_products": [
+            4.336808689942018e-19,
+            1.0842021724855044e-19,
+            0.0
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 1.0015312341994478,
+            "target": 1.0,
+            "absolute_residual": 0.001531234199447784,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.420227396514601,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.006013834141505914,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0030624683988956,
+            "target": 2.0,
+            "absolute_residual": 0.003062468398895568,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0017696983985298,
+            1.0063674033310936
+          ],
+          "branch_inner_product": -0.0003639893468958021,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 2,
+          "ensemble": "orthonormal",
+          "input_sha256": "8289209f283423fec451f4d591d33cf11f2759e8003ca12b4eb2da4c4902f464",
+          "input_inner_products": [
+            0.0,
+            1.951563910473908e-18,
+            -2.0599841277224584e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9965352969136769,
+            "target": 1.0,
+            "absolute_residual": 0.0034647030863230732,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4121815378308427,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0020320245422524863,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9930705938273539,
+            "target": 2.0,
+            "absolute_residual": 0.0069294061726461464,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9987708275246783,
+            1.0007927364116551
+          ],
+          "branch_inner_product": 0.002436285689188112,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 3,
+          "ensemble": "orthonormal",
+          "input_sha256": "68fa0a0f6161435df349c585468c85ae2fa96612eb5159849fe5160eb5658cc8",
+          "input_inner_products": [
+            -2.710505431213761e-20,
+            -1.951563910473908e-18,
+            -2.3310346708438345e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            0.9999999999999999
+          ],
+          "norm_ratio": {
+            "value": 0.9997444659039111,
+            "target": 1.0,
+            "absolute_residual": 0.0002555340960889163,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4149566338317323,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0007430714586371678,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9994889318078222,
+            "target": 2.0,
+            "absolute_residual": 0.0005110681921778326,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0020124545940785,
+            1.0013129628509956
+          ],
+          "branch_inner_product": 0.0022771665553307984,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 4,
+          "ensemble": "orthonormal",
+          "input_sha256": "480ab93428d2d816181341bd5e26e871c1c91ef5943f39b3fb7cf04e783f61b5",
+          "input_inner_products": [
+            -8.131516293641283e-19,
+            1.7618285302889447e-19,
+            -2.9680034471790684e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0008595735004138,
+            "target": 1.0,
+            "absolute_residual": 0.0008595735004137683,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.41211267531011,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0021008870629850573,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0017191470008275,
+            "target": 2.0,
+            "absolute_residual": 0.0017191470008275367,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.999803154713434,
+            0.9997363186003748
+          ],
+          "branch_inner_product": 0.0025084235660444093,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 5,
+          "ensemble": "orthonormal",
+          "input_sha256": "96cf599fa193537de3445c3023d443a24241327f99a6447c971fe14830d01f51",
+          "input_inner_products": [
+            4.0115480381963664e-18,
+            1.0842021724855044e-18,
+            2.927345865710862e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999998,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0034395898295145,
+            "target": 1.0,
+            "absolute_residual": 0.0034395898295145333,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4201256143500045,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0059120519769093605,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0068791796590286,
+            "target": 2.0,
+            "absolute_residual": 0.0068791796590286225,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0040999902715313,
+            1.004018257551169
+          ],
+          "branch_inner_product": -0.00024365428680140082,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 6,
+          "ensemble": "orthonormal",
+          "input_sha256": "a10ffbab54e56c23d366c7f8ca9afa790f282f6319c2a5df1873d6af29bec390",
+          "input_inner_products": [
+            1.599198204416119e-18,
+            -1.8295911660692887e-19,
+            -3.2255014631443757e-18
+          ],
+          "input_norms_after_cast": [
+            0.9999999999999999,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 1.0026911564844676,
+            "target": 1.0,
+            "absolute_residual": 0.002691156484467605,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4168046839047774,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.0025911215316822833,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 2.0053823129689348,
+            "target": 2.0,
+            "absolute_residual": 0.005382312968934766,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            0.9998474182896938,
+            1.0008657372289744
+          ],
+          "branch_inner_product": -0.0029542142575256147,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        },
+        {
+          "kind": "dense_trial",
+          "level": 17,
+          "dimension": 131072,
+          "trial": 7,
+          "ensemble": "orthonormal",
+          "input_sha256": "a8643befcb4ff91fcd0dc2b7df903583dd4b8d495f4a0ec5799e0dba5587d426",
+          "input_inner_products": [
+            -7.589415207398531e-19,
+            -6.505213034913027e-19,
+            3.2932640989247197e-18
+          ],
+          "input_norms_after_cast": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "norm_ratio": {
+            "value": 0.9992037509126976,
+            "target": 1.0,
+            "absolute_residual": 0.0007962490873023587,
+            "arithmetic_tolerance": 1.862645149230957e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "associator_gap": {
+            "value": 1.4182272719965112,
+            "target": 1.4142135623730951,
+            "absolute_residual": 0.004013709623416073,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "commutator_norm": {
+            "value": 1.9984075018253957,
+            "target": 2.0,
+            "absolute_residual": 0.0015924981746042732,
+            "arithmetic_tolerance": 3.725290298461914e-09,
+            "within_arithmetic_tolerance": false
+          },
+          "branch_norms": [
+            1.0016354149325108,
+            1.0029483447141643
+          ],
+          "branch_inner_product": -0.0010948542113802104,
+          "interpretation": "finite sample; arithmetic closeness is not an asymptotic convergence test"
+        }
+      ]
+    }
+  ],
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 5070 Ti",
+    "cupy": "14.2.0",
+    "runtime": 12090,
+    "driver": 13000,
+    "kernel_abi": 5
+  }
+}

@@ -1,0 +1,39 @@
+# Findings: awaiting returned results
+
+**Stage 1 only. Scientific campaign findings are awaiting the user's
+CPU/GPU reports.** No GPU experiment has been run during preparation.
+Implementation checks and local CPU preparation observations are documented
+separately in [PREPARATION.md](PREPARATION.md).
+
+The [summary](10.1112_blms_bdq072.md) records review deductions, including
+the printed vector-rank/sphere-dimension distinction. These deductions must
+not be confused with empirical confirmation of the printed claims.
+
+## Planned evidence review
+
+Verify report schema, completion state, expected case counts, parameters,
+input hashes, source identities, precision, actual GPU calls, all failures,
+and singular gaps. Match CPU FP64 and GPU FP64 inputs; relate GPU FP32 to
+the same original FP64 frames while accounting for casting. Keep original
+local reports unchanged and curate sanitized evidence with checksums here.
+A failed or interrupted run remains evidence of its measured scope.
+
+## Questions to resolve from the reports
+
+- Does each sampled printed-construction orbit have full individual rank,
+  pairwise zero intersection and, independently, full combined rank?
+- Does the f=4 fixed complement vanish while the f=5 control retains the
+  predicted dimension, for the explicit C2 family?
+- Are weak fixed points excluded by precisely the omitted constraints?
+- Are the stable-range arithmetic and literal rank wording discrepancy
+  reproduced, with corrected vector rank and sphere dimension kept separate?
+- Do precision, seed or next-level scans expose near singularity or a
+  failure of extending the construction?
+
+A passing discrepancy regression reproduces disagreement; it does not
+confirm the literal printed formula. A passing linear control does not
+refute the complete global hypotheses of Lemma 3.3. Numerical evidence
+cannot establish the smooth bundle or homology conclusions.
+
+[Experiment map](EXPERIMENTS.md) · [Reproduction](REPRODUCE.md) ·
+[Public evidence status](results/README.md)

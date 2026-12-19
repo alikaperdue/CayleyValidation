@@ -1,5 +1,18 @@
 # The Cayley-Dickson doubling products
 
+The current companion is [1707.07318v4.md](1707.07318v4.md).
+The current three-run CPU/GPU review is complete (444 records):
+[experiments](EXPERIMENTS.md), [commands](REPRODUCE.md),
+[findings](FINDINGS.md), [reviewed evidence](results/reviewed-baseline1/README.md),
+[verification](VERIFICATION.md).
+
+## Historical companion and evidence
+
+The material below describes the earlier test protocol and its saved evidence.
+Its omissions and run status refer to that protocol; the new guide supersedes
+its reproduction instructions for this investigation. Existing evidence is
+preserved unchanged and is not evidence for the new runner.
+
 John W. Bales, arXiv:1707.07318v4, 28 August 2023, 24 PDF pages.
 The v4 text makes an important distinction: four of the eight catalogued
 products give octonions at the third doubling; four are **pseudo** products

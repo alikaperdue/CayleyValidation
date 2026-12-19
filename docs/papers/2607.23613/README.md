@@ -46,8 +46,13 @@ argument, including the important distinction between left and right eigenvalues
 
 From the Git repository root, use a Python environment with NumPy and SymPy:
 
+Dependencies are declared centrally in `pyproject.toml`: NumPy is a base
+dependency, `research-test` supplies SymPy and SciPy for the paper and frontier
+experiments, and `test` supplies pytest. Install CayleyKernel separately from
+a source checkout as described in the repository README.
+
 ```bash
-python -m pip install -r tests/papers/arxiv_2607_23613/requirements.txt
+python -m pip install -e ".[test,research-test]"
 python -m tests.papers.arxiv_2607_23613.run
 python -m pytest -v tests/papers/arxiv_2607_23613/test_sections.py
 ```

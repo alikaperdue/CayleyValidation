@@ -1,5 +1,13 @@
 # Periodicity of the Cayley-Dickson twists
 
+The current two-stage companion is [1602.02843v3.md](1602.02843v3.md),
+with a [claim-to-experiment map](EXPERIMENTS.md), [run commands](REPRODUCE.md),
+and [completed findings](FINDINGS.md). The [reviewed evidence](results/reviewed-campaign1/README.md)
+contains 875 records from CPU/GPU FP64, GPU FP32 and a wider CPU scan,
+including the query-count extension suggested in the historical review.
+The review and saved results below are retained as historical material;
+they are not measurements from the current protocol.
+
 John W. Bales, arXiv:1602.02843v3, 14 May 2016, eight PDF pages.
 This paper reduces large basis-sign queries to smaller indices by identifying
 repeating parts of the twist table. It uses the shuffle basis. Your module

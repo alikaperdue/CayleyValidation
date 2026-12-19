@@ -12,7 +12,7 @@ from pathlib import Path
 import CayleyKernel as ck
 import numpy as np
 
-from tests.papers.provenance import KERNEL_ROOT, source_provenance
+from tests.support.provenance import KERNEL_ROOT, source_provenance
 
 from . import test_sections
 from .algebra import norm_certificate

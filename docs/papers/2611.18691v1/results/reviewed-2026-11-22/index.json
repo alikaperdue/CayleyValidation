@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "paper": "2611.18691v1",
+  "runs": [
+    {
+      "id": "cpu-f64-s261118691",
+      "file": "cpu-f64-s261118691.json",
+      "sha256": "358079d6c430176b1855ff3126aa2c24cb8ff4e1f818465dfd965ac046839d76",
+      "original_report_sha256": "168495772197272715a789253badc3043547af37dbcdd0b5a3e3060621a82a4a",
+      "controls": 892,
+      "max_control_residual": 8.39051050860462e-14,
+      "max_control_residual_to_tolerance": 5.877821377768082e-06
+    },
+    {
+      "id": "gpu-f64-s261118691",
+      "file": "gpu-f64-s261118691.json",
+      "sha256": "c8a1bddb026d8a650bd63599c8b621fe079148ae33b9c1d9d7a3974b0acd4e36",
+      "original_report_sha256": "a3db26b6bcd61c25c5e9c3b8d341ca683b7442f53a6b4e9d47c4843001e86c56",
+      "controls": 892,
+      "max_control_residual": 8.39051050860462e-14,
+      "max_control_residual_to_tolerance": 5.877821377768082e-06
+    },
+    {
+      "id": "gpu-f32-s261118691",
+      "file": "gpu-f32-s261118691.json",
+      "sha256": "bb1a76b1f813cd81f52b4bea812d9eb89d5a5effa303ec640d176f8336199740",
+      "original_report_sha256": "149b43dfba7ea582ca79122319d68b24642a784af7c3cdf3c9bf4c7e089b7a9d",
+      "controls": 874,
+      "max_control_residual": 2.888756071683929e-06,
+      "max_control_residual_to_tolerance": 0.0008459072895984076
+    },
+    {
+      "id": "cpu-scan-s261118692",
+      "file": "cpu-scan-s261118692.json",
+      "sha256": "c6c4880170e9aac2033df7dcded63dafac2fa586854d0452d5a0fef03093eda1",
+      "original_report_sha256": "6e094fd22be59382af9a422ed4b0badd132c5b9ddbdf7e13470e8716c0e411e3",
+      "controls": 1674,
+      "max_control_residual": 1.0369483049998962e-12,
+      "max_control_residual_to_tolerance": 1.3501931054686148e-05
+    },
+    {
+      "id": "gpu-scan-s261118692",
+      "file": "gpu-scan-s261118692.json",
+      "sha256": "22eb2f8bf8471e172e4f43b9147511c88d37490f454cbfe6160260cbe889900d",
+      "original_report_sha256": "63ceeb07674363a2e30e688659d718fe25765f4d612c89733f822e78133ca921",
+      "controls": 1674,
+      "max_control_residual": 1.0369483049998962e-12,
+      "max_control_residual_to_tolerance": 1.3501931054686148e-05
+    }
+  ],
+  "verified_current_validation_sources": [
+    "validation/pyproject.toml",
+    "validation/tests/__init__.py",
+    "validation/tests/papers/arxiv_2611_18691/__init__.py",
+    "validation/tests/papers/arxiv_2611_18691/experiments.py",
+    "validation/tests/papers/arxiv_2611_18691/run.py",
+    "validation/tests/papers/arxiv_2611_18691/test_experiments.py",
+    "validation/tests/support/gpu_support.py"
+  ],
+  "exporter_sha256": "84a128041162c5331d62ec620047e0cb09488204d5f82218c4617aa4bdab2ea9",
+  "omissions": "Elapsed timings and raw terminal output omitted; original reports unchanged",
+  "binary_provenance": "Recorded binary hashes agree across runs; device binaries not independently rebuilt here",
+  "comparisons": [
+    {
+      "cpu": "cpu-f64-s261118691",
+      "gpu": "gpu-f64-s261118691",
+      "measurements_identical": true,
+      "max_comparable_numeric_difference": {
+        "path": "/beats/discrete_rest_mass",
+        "absolute_difference": 0.0
+      },
+      "note": "Only common numeric leaves compared; propagator rows with different pole masks excluded entirely",
+      "different_pole_masks": []
+    },
+    {
+      "cpu": "cpu-scan-s261118692",
+      "gpu": "gpu-scan-s261118692",
+      "measurements_identical": true,
+      "max_comparable_numeric_difference": {
+        "path": "/beats/discrete_rest_mass",
+        "absolute_difference": 0.0
+      },
+      "note": "Only common numeric leaves compared; propagator rows with different pole masks excluded entirely",
+      "different_pole_masks": []
+    },
+    {
+      "cpu": "cpu-f64-s261118691",
+      "gpu": "gpu-f32-s261118691",
+      "measurements_identical": false,
+      "max_comparable_numeric_difference": {
+        "path": "/propagator/detuning/3/inverse_norm",
+        "absolute_difference": 0.00014653500511485618
+      },
+      "note": "Only common numeric leaves compared; propagator rows with different pole masks excluded entirely",
+      "different_pole_masks": [
+        42,
+        43,
+        49,
+        54
+      ]
+    }
+  ]
+}

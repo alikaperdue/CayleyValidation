@@ -1,5 +1,10 @@
 # Verification of Goldberg and Laffey, arXiv:1505.01670v1
 
+This historical review and its saved results are preserved unchanged below.
+For the subsequent measurement-based CPU/GPU campaign, see the
+[completed companion](../1505.01670v1/1505.01670v1.md) and its
+[reviewed evidence](../1505.01670v1/results/README.md).
+
 Moshe Goldberg and Thomas J. Laffey, **On the Radius in Cayley-Dickson Algebras**, arXiv version 1, 7 May 2015, 14 PDF pages. Printed page numbers match PDF page numbers. Page 14 contains author addresses; the references begin on page 13.
 
 Input: `1505.01670v1.pdf`.

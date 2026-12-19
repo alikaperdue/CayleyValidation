@@ -9,7 +9,7 @@ import numpy as np
 
 import CayleyKernel as CK
 from tests.support.gpu_support import require_gpu
-from tests.papers.type_replay import replay_product
+from tests.support.type_replay import replay_product
 
 from .algebra import (
     Angle,

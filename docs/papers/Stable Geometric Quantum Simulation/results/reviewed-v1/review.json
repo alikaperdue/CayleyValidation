@@ -1,0 +1,588 @@
+{
+  "paper": "Stable Geometric Quantum Simulation",
+  "reviewed_pdf_sha256": "e35e7068152ec6df8b95e15ad59547122765594671193f2329ccd687528ad6b2",
+  "runs": {
+    "cpu-f64-r1": {
+      "source_report_sha256": "bf238ba5b45423c6cfca3ce45038859e0dca677136967556a3df84c2343bd851",
+      "top_level_rows": 381,
+      "regenerated_input_hashes": 1263,
+      "checksums_verified": true,
+      "sources_verified": true,
+      "scope_and_completeness_verified": true
+    },
+    "gpu-f64-r2": {
+      "source_report_sha256": "94e1d932d5f6be86c30aceeddac82350e8c175f33be8ce9b7bb168d7bc906588",
+      "top_level_rows": 381,
+      "regenerated_input_hashes": 1263,
+      "checksums_verified": true,
+      "sources_verified": true,
+      "scope_and_completeness_verified": true
+    },
+    "gpu-f32-r1": {
+      "source_report_sha256": "52c41b781c2ce6688bdd2cf2f00fcdad56b3203efb15bd09b73afdca63e79201",
+      "top_level_rows": 381,
+      "regenerated_input_hashes": 1263,
+      "checksums_verified": true,
+      "sources_verified": true,
+      "scope_and_completeness_verified": true
+    },
+    "gpu-threshold-f64-r1": {
+      "source_report_sha256": "53f8aacf69bdc0b1c78785a56fe7788f354cc1e8ae5131b6ede076bb8c0013a2",
+      "top_level_rows": 48,
+      "regenerated_input_hashes": 48,
+      "checksums_verified": true,
+      "sources_verified": true,
+      "scope_and_completeness_verified": true
+    }
+  },
+  "all_common_measured_sources_match": true,
+  "all_gpu_binaries_match": true,
+  "comparisons_to_cpu": {
+    "gpu-f64-r2": {
+      "paired_input_hashes": 1263,
+      "all_initial_inputs_match": true,
+      "maximum_absolute_measurement_difference_by_case": {
+        "dense": 0.0,
+        "orbits": 0.0,
+        "operators": 0.0,
+        "confinement": 0.0,
+        "noise": 0.0
+      }
+    },
+    "gpu-f32-r1": {
+      "paired_input_hashes": 1263,
+      "all_initial_inputs_match": true,
+      "maximum_absolute_measurement_difference_by_case": {
+        "dense": 1.3884494265425928e-07,
+        "orbits": 7.283643608246848e-06,
+        "operators": 1.0096535185688538e-07,
+        "confinement": 2.8484878678014525e-08,
+        "noise": 2.4587241509443913e-07
+      }
+    }
+  },
+  "dense_statistics": [
+    {
+      "run": "cpu-f64-r1",
+      "level": 2,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0,
+        "sample_std": 1.4536231567507431e-16,
+        "min": 1.0,
+        "max": 1.0000000000000002
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.5786963406924378e-16,
+        "sample_std": 5.71134628944553e-17,
+        "min": 1.0031442548020353e-16,
+        "max": 2.486410087150353e-16
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.721019063529241,
+        "sample_std": 0.3579269686304203,
+        "min": 1.1149837466659611,
+        "max": 1.9859487045491588
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 2,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0,
+        "sample_std": 1.2588745812754728e-16,
+        "min": 0.9999999999999999,
+        "max": 1.0000000000000002
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 8.949725939537872e-17,
+        "sample_std": 3.3228494816100745e-17,
+        "min": 3.241469642659845e-17,
+        "max": 1.31242923596317e-16
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9999999999999996,
+        "sample_std": 2.7834764294710043e-16,
+        "min": 1.9999999999999996,
+        "max": 2.0
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 3,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0,
+        "sample_std": 1.5129789507223254e-16,
+        "min": 0.9999999999999999,
+        "max": 1.0000000000000002
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.2969769606963677,
+        "sample_std": 0.3087612500494849,
+        "min": 0.8366136377346062,
+        "max": 1.7364010631325817
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.8650908072866268,
+        "sample_std": 0.17583528554859154,
+        "min": 1.5741585162242862,
+        "max": 1.999915905785447
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 3,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0,
+        "sample_std": 1.4536231567507431e-16,
+        "min": 1.0,
+        "max": 1.0000000000000002
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.7672807139284625,
+        "sample_std": 0.34681117558787034,
+        "min": 0.9597869553209812,
+        "max": 1.9991153524528045
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.0,
+        "sample_std": 1.18687833744435e-16,
+        "min": 1.9999999999999998,
+        "max": 2.0
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 4,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9733376774203312,
+        "sample_std": 0.08124355681919668,
+        "min": 0.8343677337325048,
+        "max": 1.0911880403446927
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.538897509503287,
+        "sample_std": 0.2985117054360102,
+        "min": 0.9387656657687491,
+        "max": 1.8706475804425244
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.8856434824368522,
+        "sample_std": 0.13546629183021036,
+        "min": 1.661914633943732,
+        "max": 2.1089468083641565
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 4,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.03724267892629,
+        "sample_std": 0.06542011579857865,
+        "min": 0.9508769329274994,
+        "max": 1.1701117308745008
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.699835642425532,
+        "sample_std": 0.4265340389260721,
+        "min": 1.168486952594613,
+        "max": 2.389265665728798
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.0744853578525806,
+        "sample_std": 0.1308402315971573,
+        "min": 1.9017538658549988,
+        "max": 2.3402234617490016
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 5,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.008737753557119,
+        "sample_std": 0.08036091241050745,
+        "min": 0.9122307874060815,
+        "max": 1.179033181761724
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.3869111742857607,
+        "sample_std": 0.2032257524959369,
+        "min": 1.1156674703119691,
+        "max": 1.6462713360596204
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9837948398568055,
+        "sample_std": 0.16534791559717427,
+        "min": 1.818669401074003,
+        "max": 2.3572322089569506
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 5,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9884806422237947,
+        "sample_std": 0.12373763993109795,
+        "min": 0.7749913715702849,
+        "max": 1.1594802486025035
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.5268363539982648,
+        "sample_std": 0.15226443151292662,
+        "min": 1.251866088491324,
+        "max": 1.7482252717946847
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9769612844475892,
+        "sample_std": 0.24747527986219578,
+        "min": 1.5499827431405697,
+        "max": 2.318960497205007
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 6,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9763958632569039,
+        "sample_std": 0.10062522401513234,
+        "min": 0.8455562860044352,
+        "max": 1.171989681259351
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.406387102091129,
+        "sample_std": 0.13412667980634724,
+        "min": 1.273344491221263,
+        "max": 1.6886607412300039
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9474931970607314,
+        "sample_std": 0.20050621836492286,
+        "min": 1.6869645180366066,
+        "max": 2.3389938070122267
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 6,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0239025386627545,
+        "sample_std": 0.04443117132857628,
+        "min": 0.9501421854867871,
+        "max": 1.0851189533256813
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4232183102070408,
+        "sample_std": 0.1796399592794691,
+        "min": 1.2348030154732386,
+        "max": 1.74827578927081
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.047805077325509,
+        "sample_std": 0.0888623426571527,
+        "min": 1.900284370973574,
+        "max": 2.170237906651363
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 7,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9494363271083148,
+        "sample_std": 0.028376037925284193,
+        "min": 0.9012909818903238,
+        "max": 0.9945610849153415
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.393602221396788,
+        "sample_std": 0.13772883835253996,
+        "min": 1.1814025848805272,
+        "max": 1.5662888095808716
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.8907683537235636,
+        "sample_std": 0.05866678544136625,
+        "min": 1.802303171945351,
+        "max": 1.9857199769165153
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 7,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.979537361511784,
+        "sample_std": 0.045532961129427015,
+        "min": 0.883162762870975,
+        "max": 1.0400045225431296
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.470966559250808,
+        "sample_std": 0.1058493906147706,
+        "min": 1.3571087210555843,
+        "max": 1.6983580497963684
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9590747230235679,
+        "sample_std": 0.091065922258854,
+        "min": 1.76632552574195,
+        "max": 2.080009045086259
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 8,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9821752844597158,
+        "sample_std": 0.03771481278375314,
+        "min": 0.9371647821474831,
+        "max": 1.0440101844708072
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4027888180970463,
+        "sample_std": 0.13730627501078102,
+        "min": 1.166850288819391,
+        "max": 1.6190248617130405
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.958292706860181,
+        "sample_std": 0.07694412727452196,
+        "min": 1.861676027510713,
+        "max": 2.0880096632178553
+      }
+    },
+    {
+      "run": "cpu-f64-r1",
+      "level": 8,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9858117645476496,
+        "sample_std": 0.04421294616112908,
+        "min": 0.9147298971396258,
+        "max": 1.049812729009492
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4315171251902514,
+        "sample_std": 0.055388120548480406,
+        "min": 1.3632561912913976,
+        "max": 1.5400073787136725
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9716235290952988,
+        "sample_std": 0.08842589232225816,
+        "min": 1.8294597942792514,
+        "max": 2.099625458018984
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 15,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0002477904285005,
+        "sample_std": 0.004073421632488822,
+        "min": 0.9960399158329198,
+        "max": 1.0060480408257122
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4051970504600462,
+        "sample_std": 0.011764641113346906,
+        "min": 1.3902909562263441,
+        "max": 1.4237044790174604
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.0004825917873252,
+        "sample_std": 0.008156740331523749,
+        "min": 1.9920586363247488,
+        "max": 2.012096026307256
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 15,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9968793963121699,
+        "sample_std": 0.005061716062548181,
+        "min": 0.9913116904073269,
+        "max": 1.0046478932513319
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4117701610030093,
+        "sample_std": 0.012204072720625354,
+        "min": 1.3961105427440765,
+        "max": 1.427617280999981
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9937587926243396,
+        "sample_std": 0.010123432125096345,
+        "min": 1.9826233808146536,
+        "max": 2.0092957865026637
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 16,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9992183081411294,
+        "sample_std": 0.0028375025207333098,
+        "min": 0.996226024933362,
+        "max": 1.0049695867013246
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4139740714807219,
+        "sample_std": 0.005232130196870947,
+        "min": 1.4082032851776582,
+        "max": 1.4225455480931144
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.998421379371092,
+        "sample_std": 0.005676958518990801,
+        "min": 1.9924092990139917,
+        "max": 2.0099167959357818
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 16,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 0.9991296318570999,
+        "sample_std": 0.0045998125639705335,
+        "min": 0.993566365465676,
+        "max": 1.0060276615942685
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.413046286258878,
+        "sample_std": 0.002740627174049004,
+        "min": 1.4088761902130558,
+        "max": 1.41675433142464
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 1.9982592637141994,
+        "sample_std": 0.009199625127940972,
+        "min": 1.9871327309313518,
+        "max": 2.012055323188537
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 17,
+      "ensemble": "independent",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.0001072329791412,
+        "sample_std": 0.0022505263356932927,
+        "min": 0.9970468176349413,
+        "max": 1.0025405351911094
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4142354211223545,
+        "sample_std": 0.0022114629056703187,
+        "min": 1.410868955543405,
+        "max": 1.418093124204438
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.0002092584035958,
+        "sample_std": 0.004500655197441749,
+        "min": 1.994081459752573,
+        "max": 2.0050655118903133
+      }
+    },
+    {
+      "run": "gpu-threshold-f64-r1",
+      "level": 17,
+      "ensemble": "orthonormal",
+      "norm_ratio": {
+        "count": 8,
+        "mean": 1.000433993224889,
+        "sample_std": 0.0021921138529250187,
+        "min": 0.9965352969136769,
+        "max": 1.0034395898295145
+      },
+      "associator_gap": {
+        "count": 8,
+        "mean": 1.4165684734860258,
+        "sample_std": 0.0032149370055371313,
+        "min": 1.41211267531011,
+        "max": 1.420227396514601
+      },
+      "commutator_norm": {
+        "count": 8,
+        "mean": 2.0008679864497774,
+        "sample_std": 0.0043842277058499055,
+        "min": 1.9930705938273539,
+        "max": 2.0068791796590286
+      }
+    }
+  ],
+  "analysis_source_sha256": "871e6a49c1006eea14ed44b4abe33faefacae81b65384b6af647b7541cb5f1c9",
+  "measurement_comparison_scope": "dense target values; orbit norms/recurrence residuals; operator singular values, orthogonality/four-cycle errors/spectral radius; confinement product norms; noise output norms, squared cosine and norm SNR"
+}

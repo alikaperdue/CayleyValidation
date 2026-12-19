@@ -124,7 +124,7 @@ class Sections(unittest.TestCase):
 
 class GPUVerification(unittest.TestCase):
     def test_07_gpu_complex_split_signatures(self):
-        from tests.papers.type_replay import replay_signatures
+        from tests.support.type_replay import replay_signatures
         replay_signatures(self,product((-1,1),repeat=3))
 
     def test_06_gpu_octonion_products(self):

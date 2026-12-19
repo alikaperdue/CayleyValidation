@@ -1,0 +1,200 @@
+{
+  "runs": {
+    "cpu-f64": {
+      "records": 272,
+      "dense_products": 80,
+      "cases": {
+        "T2": 40,
+        "T3": 40,
+        "T4": 40,
+        "T5": 40,
+        "figures-vs-table1": 4,
+        "page5-binary-discrepancy": 1,
+        "page5-product": 2,
+        "negative-control-drop-block": 8,
+        "page2-bilinear-transpose": 12,
+        "reduction-cost": 5,
+        "dense-reduced-product": 80
+      },
+      "comparisons": {
+        "T2": 27280,
+        "T3": 13640,
+        "T4": 160,
+        "T5": 160,
+        "dense-reduced-product": 3968,
+        "figures-vs-table1": 4096,
+        "negative-control-drop-block": 249,
+        "page2-bilinear-transpose": 224,
+        "page5-binary-discrepancy": 2,
+        "page5-product": 2,
+        "reduction-cost": 21824
+      },
+      "families": {
+        "integer": {
+          "products": 20,
+          "max_absolute_error": 0.0,
+          "max_normalized_error": 0.0,
+          "max_budget_fraction": 0
+        },
+        "gaussian": {
+          "products": 20,
+          "max_absolute_error": 1.8995602251689474e-14,
+          "max_normalized_error": 2.2296233477829267e-16,
+          "max_budget_fraction": 0.004526365025553719
+        },
+        "dynamic": {
+          "products": 20,
+          "max_absolute_error": 2.7328697859500656e-08,
+          "max_normalized_error": 4.6274567274036825e-16,
+          "max_budget_fraction": 0.0037004518884321503
+        },
+        "scalar-cancellation": {
+          "products": 20,
+          "max_absolute_error": 1.4210854715202004e-14,
+          "max_normalized_error": 6.344131569286608e-17,
+          "max_budget_fraction": 0.002232142857142849
+        }
+      }
+    },
+    "gpu-f64": {
+      "records": 85,
+      "dense_products": 80,
+      "cases": {
+        "reduction-cost": 5,
+        "dense-reduced-product": 80
+      },
+      "comparisons": {
+        "dense-reduced-product": 3968,
+        "reduction-cost": 21824
+      },
+      "families": {
+        "integer": {
+          "products": 20,
+          "max_absolute_error": 0.0,
+          "max_normalized_error": 0.0,
+          "max_budget_fraction": 0
+        },
+        "gaussian": {
+          "products": 20,
+          "max_absolute_error": 1.8995602251689474e-14,
+          "max_normalized_error": 2.2296233477829267e-16,
+          "max_budget_fraction": 0.004526365025553719
+        },
+        "dynamic": {
+          "products": 20,
+          "max_absolute_error": 2.7328697859500656e-08,
+          "max_normalized_error": 4.6274567274036825e-16,
+          "max_budget_fraction": 0.0037004518884321503
+        },
+        "scalar-cancellation": {
+          "products": 20,
+          "max_absolute_error": 1.4210854715202004e-14,
+          "max_normalized_error": 6.344131569286608e-17,
+          "max_budget_fraction": 0.002232142857142849
+        }
+      }
+    },
+    "gpu-f32": {
+      "records": 85,
+      "dense_products": 80,
+      "cases": {
+        "reduction-cost": 5,
+        "dense-reduced-product": 80
+      },
+      "comparisons": {
+        "dense-reduced-product": 3968,
+        "reduction-cost": 21824
+      },
+      "families": {
+        "integer": {
+          "products": 20,
+          "max_absolute_error": 0.0,
+          "max_normalized_error": 0.0,
+          "max_budget_fraction": 0
+        },
+        "gaussian": {
+          "products": 20,
+          "max_absolute_error": 1.4715309239521357e-05,
+          "max_normalized_error": 1.5661479409699093e-07,
+          "max_budget_fraction": 0.0033333036670388024
+        },
+        "dynamic": {
+          "products": 20,
+          "max_absolute_error": 11.553153645346859,
+          "max_normalized_error": 3.4535627094097296e-07,
+          "max_budget_fraction": 0.0028703853750156314
+        },
+        "scalar-cancellation": {
+          "products": 20,
+          "max_absolute_error": 7.62939453125e-06,
+          "max_normalized_error": 3.40597958544392e-08,
+          "max_budget_fraction": 0.0022321385236420454
+        }
+      }
+    },
+    "cpu-wide": {
+      "records": 433,
+      "dense_products": 192,
+      "cases": {
+        "T2": 56,
+        "T3": 56,
+        "T4": 48,
+        "T5": 48,
+        "figures-vs-table1": 4,
+        "page5-binary-discrepancy": 1,
+        "page5-product": 2,
+        "negative-control-drop-block": 8,
+        "page2-bilinear-transpose": 12,
+        "reduction-cost": 6,
+        "dense-reduced-product": 192
+      },
+      "comparisons": {
+        "T2": 436880,
+        "T3": 218440,
+        "T4": 384,
+        "T5": 384,
+        "dense-reduced-product": 16128,
+        "figures-vs-table1": 65536,
+        "negative-control-drop-block": 249,
+        "page2-bilinear-transpose": 224,
+        "page5-binary-discrepancy": 2,
+        "page5-product": 2,
+        "reduction-cost": 87360
+      },
+      "families": {
+        "integer": {
+          "products": 48,
+          "max_absolute_error": 0.0,
+          "max_normalized_error": 0.0,
+          "max_budget_fraction": 0
+        },
+        "gaussian": {
+          "products": 48,
+          "max_absolute_error": 5.2240996149170016e-14,
+          "max_normalized_error": 3.944038124815302e-16,
+          "max_budget_fraction": 0.003634697605875809
+        },
+        "dynamic": {
+          "products": 48,
+          "max_absolute_error": 7.747716374411438e-08,
+          "max_normalized_error": 9.10527157394715e-16,
+          "max_budget_fraction": 0.006321475524580057
+        },
+        "scalar-cancellation": {
+          "products": 48,
+          "max_absolute_error": 2.842170943040401e-14,
+          "max_normalized_error": 6.344131569286608e-17,
+          "max_budget_fraction": 0.002232142857142849
+        }
+      }
+    }
+  },
+  "pairing": {
+    "matched_fp64_inputs": 80,
+    "bitwise_equal_fp64_outputs": 80,
+    "fp32_rounded_input_pairs": 60,
+    "precision_specific_cancellation_pairs": 20
+  },
+  "reviewer_sha256": "67618c816a37e6df55158af59826cd0ba7b8da75fb6d2b2f7b6e014fc7d2c3dc",
+  "scope": "CPU re-evaluation of references and metrics around stored CPU/GPU outputs; no GPU product execution"
+}

@@ -11,7 +11,7 @@ from pathlib import Path
 
 import CayleyKernel as CK
 
-from tests.papers.provenance import KERNEL_ROOT, source_provenance
+from tests.support.provenance import KERNEL_ROOT, source_provenance
 
 from . import test_sections
 
@@ -58,7 +58,7 @@ def main():
         'successful':result.wasSuccessful(),
         **source_provenance(
             list(Path(__file__).parent.glob('*.py'))
-            + [Path(__file__).resolve().parents[1] / 'type_replay.py',
+            + [Path(__file__).resolve().parents[2] / 'support/type_replay.py',
                KERNEL_ROOT / 'CayleyKernel/__init__.py']
         ),
         'scope':'Finite checks; mixed signatures use independent real references and complex coordinate-embedding GPU replays.',

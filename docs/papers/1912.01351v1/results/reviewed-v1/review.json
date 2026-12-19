@@ -1,0 +1,62 @@
+{
+  "cpu-f64": {
+    "records": 120,
+    "statuses": {
+      "pass": 106,
+      "diagnostic": 14
+    },
+    "max_dense_corrected_relative_residual": 4.440892098500624e-16,
+    "printed_dense_defect_range": [
+      0.2267080745341616,
+      2.185529715762274
+    ],
+    "zeta_proposed_max_derivative_defect": 1.931168895907831e-07,
+    "review_diagnostic_absolute_bound": 2e-05,
+    "trace_rhs_e4": [
+      -9.089801067458836,
+      -8.43742897625547
+    ]
+  },
+  "gpu-f64": {
+    "records": 119,
+    "statuses": {
+      "pass": 105,
+      "diagnostic": 14
+    },
+    "max_dense_corrected_relative_residual": 4.440892098500624e-16,
+    "printed_dense_defect_range": [
+      0.2267080745341616,
+      2.185529715762274
+    ],
+    "zeta_proposed_max_derivative_defect": 1.931168895907831e-07,
+    "review_diagnostic_absolute_bound": 2e-05,
+    "trace_rhs_e4": [
+      -9.089801067458836,
+      -8.43742897625547
+    ]
+  },
+  "gpu-f32": {
+    "records": 119,
+    "statuses": {
+      "pass": 105,
+      "diagnostic": 14
+    },
+    "max_dense_corrected_relative_residual": 2.980232238769531e-07,
+    "printed_dense_defect_range": [
+      0.22670809924602509,
+      2.185529947280884
+    ],
+    "zeta_proposed_max_derivative_defect": 0.003995266581540591,
+    "review_diagnostic_absolute_bound": 0.02,
+    "trace_rhs_e4": [
+      -9.089805655181408,
+      -8.43743435444776
+    ]
+  },
+  "cpu_gpu_fp64_scientific_records_identical": true,
+  "original_report_sha256": {
+    "cpu-f64": "aa58665cdfb2a55bf5cf578e97c16fb099849900857317f41f58841e9cb4c81f",
+    "gpu-f64": "a63d723835620dcc0872a208a6bccbbc8111a935dace017f79c21ac66b7ce2f9",
+    "gpu-f32": "fac36419b06759d3a6628cfd01495ff0b04f69ae50c71e4e8956271c5fb5d734"
+  }
+}

@@ -129,7 +129,7 @@ class Sections(unittest.TestCase):
 
 class GPUVerification(unittest.TestCase):
     def test_08_gpu_complex_split_last_parameter(self):
-        from tests.papers.type_replay import replay_signatures
+        from tests.support.type_replay import replay_signatures
         replay_signatures(self,([-1]*(n-1)+[1] for n in range(1,7)))
 
     def test_07_gpu_basis_and_dense_doubling(self):

@@ -116,7 +116,7 @@ class GPUVerification(unittest.TestCase):
 
     def test_07_gpu_typed_dense_layer(self):
         import CayleyKernel as CK
-        from tests.papers.type_replay import host, require_gpu
+        from tests.support.type_replay import host, require_gpu
         require_gpu(self)
         rng=np.random.default_rng(240700453)
         for dim in (2,4,8,16,32):

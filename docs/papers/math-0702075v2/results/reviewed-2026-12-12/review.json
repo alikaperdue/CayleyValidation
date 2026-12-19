@@ -1,0 +1,138 @@
+{
+  "runs": {
+    "cpu-f64": {
+      "rows": 107,
+      "case_counts": {
+        "formula": 32,
+        "d_locus": 23,
+        "off_locus": 4,
+        "sensitivity": 24,
+        "families": 4,
+        "large": 12,
+        "discrepancies": 8
+      },
+      "operator_and_kernel_certificates_valid": true,
+      "singular_spectra_and_thresholds_valid": true,
+      "scientific_constraints_valid": true
+    },
+    "gpu-f64": {
+      "rows": 107,
+      "case_counts": {
+        "formula": 32,
+        "d_locus": 23,
+        "off_locus": 4,
+        "sensitivity": 24,
+        "families": 4,
+        "large": 12,
+        "discrepancies": 8
+      },
+      "operator_and_kernel_certificates_valid": true,
+      "singular_spectra_and_thresholds_valid": true,
+      "scientific_constraints_valid": true
+    },
+    "gpu-f32": {
+      "rows": 107,
+      "case_counts": {
+        "formula": 32,
+        "d_locus": 23,
+        "off_locus": 4,
+        "sensitivity": 24,
+        "families": 4,
+        "large": 12,
+        "discrepancies": 8
+      },
+      "operator_and_kernel_certificates_valid": true,
+      "singular_spectra_and_thresholds_valid": true,
+      "scientific_constraints_valid": true
+    }
+  },
+  "paired_inputs_identical": true,
+  "FP64_scientific_rows_identical": true,
+  "structural_rows_agree_across_precisions": true,
+  "total_rows": 321,
+  "verification": "CPU-only trusted CK operator assembly, rational zero products and complementary modular rank bounds at prime 1000003; host SVD replay",
+  "original_report_sha256": {
+    "cpu-f64": "53254c7380b8039b4364ddaed185ea65b82927f1369d9136de6d10db92d6e090",
+    "gpu-f64": "5b932dd1d257c2ae6a8031ac65b6c4fab724284f483c2d9f7c636fa34a42b9d4",
+    "gpu-f32": "b17a36430bf1c99df4426fc65cce4d9741cf2e736043cf69a01318e15df8e26a"
+  },
+  "intake_all_recorded_source_hashes_match": true,
+  "source_snapshots": {
+    "validation/__init__.py": {
+      "sha256": "beafc9114925e0bc6e31b1b3b58ce51cef72a9d08ef65fb002078e50628051d4",
+      "file": "source/validation/tests/papers/arxiv_math_0702075v2/__init__.py"
+    },
+    "validation/experiments.py": {
+      "sha256": "63d570708c23ecc70bf6f6418e4cf8ca17b220d93b298c88cdeca151ffa1f088",
+      "file": "source/validation/tests/papers/arxiv_math_0702075v2/experiments.py"
+    },
+    "validation/run.py": {
+      "sha256": "aa723177f72d8338d932c2e5962f1fda4146c6b0a900c795808d663bc5ab939d",
+      "file": "source/validation/tests/papers/arxiv_math_0702075v2/run.py"
+    },
+    "validation/test_campaign.py": {
+      "sha256": "bc986887572ae87e87596b2aa10a9a474a78cb6159cddae388b3884d8f07b869",
+      "file": "source/validation/tests/papers/arxiv_math_0702075v2/test_campaign.py"
+    },
+    "kernel/__init__.py": {
+      "sha256": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+      "file": "source/kernel/__init__.py"
+    },
+    "kernel/_algebra.py": {
+      "sha256": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+      "file": "source/kernel/_algebra.py"
+    },
+    "kernel/_cpu.py": {
+      "sha256": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+      "file": "source/kernel/_cpu.py"
+    },
+    "kernel/_distributed.py": {
+      "sha256": "8d92c6b20bd3faab716079222cabaf60205badf717bf02a4a990f61ef98c2d67",
+      "file": "source/kernel/_distributed.py"
+    },
+    "kernel/_jax.py": {
+      "sha256": "42b650bdbc1cb85bdd675c232e8e500e46f4ff0b2227c1fb9dc2334aa2e6b864",
+      "file": "source/kernel/_jax.py"
+    },
+    "kernel/_sparse.py": {
+      "sha256": "b63bb1bca01ff32830253bea8c908f6c8f5ad69a11b563c1a3ce4e2204af3836",
+      "file": "source/kernel/_sparse.py"
+    },
+    "kernel/_torch.py": {
+      "sha256": "26c415bc9a044c285ff3e74aae7b65044bd434de998e54cb99a792c22656eec4",
+      "file": "source/kernel/_torch.py"
+    },
+    "validation/tests/__init__.py": {
+      "sha256": "74121de4a7fa4894a3493677d93faddd89f7ec5aa9fc4b0352e41b92052eff4f",
+      "file": "source/validation/tests/__init__.py"
+    },
+    "validation/tests/papers/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "file": "source/validation/tests/papers/__init__.py"
+    },
+    "validation/tests/support/__init__.py": {
+      "sha256": "c4dad87abc875e6453a191d38e63021abcc4bc618199483cc3481b0717ed725b",
+      "file": "source/validation/tests/support/__init__.py"
+    },
+    "validation/tests/support/gpu_support.py": {
+      "sha256": "01398c36628c8187e0e7e9f282b9a9f7133fc7af06e1aaf31e2008d87c044476",
+      "file": "source/validation/tests/support/gpu_support.py"
+    },
+    "kernel-source/cuda/amd_kernel.cu": {
+      "sha256": "a16e684a996a8f36cef6dc9026b9d19908224c4802e450be8e74fe822fbeafcb",
+      "file": "source/kernel/cuda/amd_kernel.cu"
+    },
+    "kernel-source/cuda/cuda_kernel.cu": {
+      "sha256": "356541c270bf2b9f4890093a6f1c96c42b0e63241ec62fbbb0ed5e1315714bc1",
+      "file": "source/kernel/cuda/cuda_kernel.cu"
+    },
+    "kernel-source/Makefile": {
+      "sha256": "bc110fefe7f5541d8993dd9ab814c87270dbf43e2611df8c5135eda1a8ff38b2",
+      "file": "source/kernel/Makefile"
+    },
+    "kernel-source/setup.py": {
+      "sha256": "41bef67a463da3485edf7091ce77f529a882ff6df07f2c51991f99dfacb5f0e8",
+      "file": "source/kernel/setup.py"
+    }
+  }
+}

@@ -16,7 +16,7 @@ import sympy as sp
 
 import CayleyKernel as CK
 
-from tests.papers.provenance import KERNEL_ROOT, source_provenance
+from tests.support.provenance import KERNEL_ROOT, source_provenance
 
 from . import test_sections
 
@@ -60,7 +60,7 @@ def main():
     sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
     sources=list(Path(__file__).parent.glob('*.py'))+[
         KERNEL_ROOT/'CayleyKernel/__init__.py',KERNEL_ROOT/'CayleyKernel/_cpu.py',KERNEL_ROOT/'CayleyKernel/_algebra.py',
-        root/'tests/papers/desktop_batch/common.py',root/'tests/papers/type_replay.py',
+        root/'tests/papers/desktop_batch/common.py',root/'tests/support/type_replay.py',
         root/'tests/papers/arxiv_2608_28176/algebra.py']
     if args.output:
         report={

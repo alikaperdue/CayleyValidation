@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "original_report_sha256": {
+    "cpu-f64": "7c3d4b43064ac38b90eb5548d685ca9d1c1d33f63e654fcf32c97f9c0dd8de93",
+    "gpu-f64": "cdeb3c01433e6fc864e18f6d36410b87b5e2360121551d07bffda161d4f1b596",
+    "gpu-f32": "98f6ddbc03a5842fbb6f89dd61ebdc6c59514f70d3d4302c530fc8575fdbb159"
+  },
+  "validation": "all three complete runs validated; all input rows regenerated; summaries, bootstrap intervals, fits, exponents and sparse certificates checked; no new GPU execution",
+  "source_validation": "all 28 recorded GPU source/binary/guide hashes matched at review; 22 text sources retained; binary and historical guide hashes retained without bytes",
+  "comparisons": {
+    "cpu-f64_vs_gpu-f64": {
+      "paired_input_rows": 1044,
+      "max_absolute_differences": {
+        "statistics_measurements": 0.0,
+        "pca_top2_energy": 0.0,
+        "tangent_exponent": 0.0,
+        "fft_peak_frequency": 0.0,
+        "operator_singular_values": 0.0,
+        "sparse_product_norm": 0.0,
+        "perturbed_product_norm": 0.0
+      }
+    },
+    "gpu-f64_vs_gpu-f32": {
+      "paired_input_rows": 1656,
+      "max_absolute_differences": {
+        "statistics_measurements": 2.441589797008703e-07,
+        "pca_top2_energy": 2.2081323103328998e-08,
+        "tangent_exponent": 2.4210200973107294e-08,
+        "fft_peak_frequency": 0.0,
+        "operator_singular_values": 2.5092692146344575e-08,
+        "sparse_product_norm": 8.429369668938591e-08,
+        "perturbed_product_norm": 2.6615293108323e-08
+      }
+    }
+  },
+  "row_counts": {
+    "cpu-f64": {
+      "statistics": 652,
+      "trajectories": 40,
+      "operators": 24,
+      "zero_search": 340
+    },
+    "gpu-f64": {
+      "statistics": 1042,
+      "trajectories": 64,
+      "operators": 24,
+      "zero_search": 544
+    },
+    "gpu-f32": {
+      "statistics": 1042,
+      "trajectories": 64,
+      "operators": 24,
+      "zero_search": 544
+    }
+  }
+}

@@ -11,7 +11,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-from tests.papers.provenance import source_provenance
+from tests.support.provenance import source_provenance
 
 from .algebra import (
     decode,

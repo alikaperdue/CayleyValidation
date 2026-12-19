@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "paper": "hal-01552462v1",
+  "reviewed_pdf_sha256": "ac65ed1e6060947aefbddbccf9783a3628857773a3474799687718d5aa8a0d65",
+  "runs": {
+    "cpu-fp64": {
+      "evidence": "cpu-fp64.json",
+      "origin": "returned campaign",
+      "raw_report_sha256": "97666c2e05900600c43d2bd3ec762b5e14a70e0b0639e5e233ee9674a712ee1c",
+      "review": {
+        "outer_workloads": 20,
+        "method_measurements": 80,
+        "grade_rows": 625,
+        "grade_discrepancies": 500,
+        "coefficient_products": 59792,
+        "compiled_gpu_calls": 0,
+        "max_abs_residual": 0.0,
+        "max_residual_over_tolerance": 0.0,
+        "max_residual_outside_input_rounding": 0.0
+      }
+    },
+    "gpu-fp64": {
+      "evidence": "gpu-fp64.json",
+      "origin": "returned campaign",
+      "raw_report_sha256": "9d636e3b05171a64db3717ec9673ff6ec0385c2cbfa8521aa0d2552e093369f4",
+      "review": {
+        "outer_workloads": 20,
+        "method_measurements": 80,
+        "grade_rows": 625,
+        "grade_discrepancies": 500,
+        "coefficient_products": 59792,
+        "compiled_gpu_calls": 72,
+        "max_abs_residual": 0.0,
+        "max_residual_over_tolerance": 0.0,
+        "max_residual_outside_input_rounding": 0.0
+      }
+    },
+    "gpu-fp32": {
+      "evidence": "gpu-fp32.json",
+      "origin": "returned campaign",
+      "raw_report_sha256": "0414161a8dba7f0476a669642f73c24e1bc35ad2052564e77653928dff34a6b4",
+      "review": {
+        "outer_workloads": 20,
+        "method_measurements": 80,
+        "grade_rows": 625,
+        "grade_discrepancies": 500,
+        "coefficient_products": 59792,
+        "compiled_gpu_calls": 72,
+        "max_abs_residual": 4.612264181691472e-09,
+        "max_residual_over_tolerance": 0.0006045386908226646,
+        "max_residual_outside_input_rounding": 0.0
+      }
+    },
+    "preparation-cpu-wide": {
+      "evidence": "preparation-cpu-wide.json",
+      "origin": "agent preparation CPU scan; no paired wide GPU run",
+      "raw_report_sha256": "8b58369fddf34f8fb2723294a1c531498def6af5e0c8c89c30a9d2e20dff136a",
+      "review": {
+        "outer_workloads": 34,
+        "method_measurements": 170,
+        "grade_rows": 2401,
+        "grade_discrepancies": 2058,
+        "coefficient_products": 445315,
+        "compiled_gpu_calls": 0,
+        "max_abs_residual": 0.0,
+        "max_residual_over_tolerance": 0.0,
+        "max_residual_outside_input_rounding": 0.0
+      }
+    }
+  },
+  "source_map": {
+    "validation/__init__.py": "source/validation/tests/papers/hal_01552462v1/__init__.py",
+    "validation/experiments.py": "source/validation/tests/papers/hal_01552462v1/experiments.py",
+    "validation/run.py": "source/validation/tests/papers/hal_01552462v1/run.py",
+    "validation/test_experiments.py": "source/validation/tests/papers/hal_01552462v1/test_experiments.py",
+    "kernel/__init__.py": "source/kernel/CayleyKernel/__init__.py",
+    "kernel/_algebra.py": "source/kernel/CayleyKernel/_algebra.py",
+    "kernel/_cpu.py": "source/kernel/CayleyKernel/_cpu.py",
+    "kernel/_distributed.py": "source/kernel/CayleyKernel/_distributed.py",
+    "kernel/_jax.py": "source/kernel/CayleyKernel/_jax.py",
+    "kernel/_sparse.py": "source/kernel/CayleyKernel/_sparse.py",
+    "kernel/_torch.py": "source/kernel/CayleyKernel/_torch.py",
+    "validation/tests/__init__.py": "source/validation/tests/__init__.py",
+    "validation/tests/conftest.py": "source/validation/tests/conftest.py",
+    "validation/tests/support/gpu_support.py": "source/validation/tests/support/gpu_support.py",
+    "validation/pyproject.toml": "source/validation/pyproject.toml",
+    "documentation/EXPERIMENTS.md": "source/validation/docs/papers/hal-01552462v1/EXPERIMENTS.md",
+    "documentation/FINDINGS.md": "source/validation/docs/papers/hal-01552462v1/FINDINGS.md",
+    "documentation/README.md": "source/validation/docs/papers/hal-01552462v1/README.md",
+    "documentation/REPRODUCE.md": "source/validation/docs/papers/hal-01552462v1/REPRODUCE.md",
+    "documentation/VERIFICATION.md": "source/validation/docs/papers/hal-01552462v1/VERIFICATION.md",
+    "documentation/hal-01552462v1.md": "source/validation/docs/papers/hal-01552462v1/hal-01552462v1.md",
+    "kernel-source/cuda/amd_kernel.cu": "source/kernel/cuda/amd_kernel.cu",
+    "kernel-source/cuda/cuda_kernel.cu": "source/kernel/cuda/cuda_kernel.cu",
+    "kernel-source/rust/Cargo.lock": "source/kernel/rust/Cargo.lock",
+    "kernel-source/rust/Cargo.toml": "source/kernel/rust/Cargo.toml",
+    "kernel-source/rust/clippy.toml": "source/kernel/rust/clippy.toml",
+    "kernel-source/rust/pyproject.toml": "source/kernel/rust/pyproject.toml",
+    "kernel-source/rust/src/lib.rs": "source/kernel/rust/src/lib.rs",
+    "kernel-source/Makefile": "source/kernel/Makefile",
+    "kernel-source/pyproject.toml": "source/kernel/pyproject.toml",
+    "kernel-source/setup.py": "source/kernel/setup.py"
+  },
+  "supplemental_source_files": [
+    "source/validation/LICENSE",
+    "source/kernel/LICENSE",
+    "source/validation/tests/papers/__init__.py",
+    "source/validation/tests/support/__init__.py",
+    "source/validation/README.md",
+    "source/kernel/README.md"
+  ],
+  "extraction": "Scientific fields retained; elapsed timings and raw directory identities omitted. Original report checksums retained. Source snapshots match recorded hashes; binaries identified by checksum but not redistributed."
+}

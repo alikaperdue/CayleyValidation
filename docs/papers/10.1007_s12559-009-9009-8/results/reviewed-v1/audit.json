@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "reports": 4,
+  "records": 196,
+  "raw_manifests_verified": true,
+  "jsonl_pairing_verified": true,
+  "identical_measured_sources": true,
+  "paired_device_differences": {
+    "cpu64_vs_gpu64": [
+      {
+        "record": 45,
+        "case": "cd_binding_extension",
+        "dimension": 32,
+        "field": "metric_max_distortion",
+        "absolute_difference": 2.220446049250313e-16
+      }
+    ],
+    "cpu32_vs_gpu32": [
+      {
+        "record": 46,
+        "case": "cd_binding_extension",
+        "dimension": 32,
+        "field": "inverse_max_residual",
+        "absolute_difference": 1.1920928955078125e-07
+      }
+    ]
+  },
+  "originals": {
+    "cpu64": {
+      "report.json": "413437d2a7c7e93eda3d2d59555afad45c8bb5c5623ec07cab51f00982c3da16",
+      "measurements.jsonl": "282b44cc80973c3407cd0418014c96dd9455597984085114ab909e5037dc5e9d",
+      "SHA256SUMS.json": "313d8dca405132ac27c6894264d81a8ff9c2f64a7a852c3b7fca282c2aedfab6"
+    },
+    "cpu32": {
+      "report.json": "13c2572653bb1fa1bba57b06dbeeb0c331d5892d7f145e4b8ded4ecf7b106402",
+      "measurements.jsonl": "8f7a88c1c6b02809c811cc5e91c57ade10024d75f9cc6cff5ec124b605bb9a58",
+      "SHA256SUMS.json": "63e603edcbe39040033beadc6199e8e89e0ae7037557ffdf311eb82f49c7aabe"
+    },
+    "gpu64": {
+      "report.json": "4b2d53a01225cc10521e90e82da0f1899ee34d1f7154ae658a4cde188601e36f",
+      "measurements.jsonl": "2bab4d18725ee443ac80b96ee49803e9fba3c608cabdf42f5a363a8bce8cc784",
+      "SHA256SUMS.json": "6f2e913885db7d491b0482f1322211fe8e5d4f16a01b5bcaa0806828043b7162"
+    },
+    "gpu32": {
+      "report.json": "bb1d07087741a51ee62ab75c425d4cad8d8ff8ae622f13067a3e883357d3b277",
+      "measurements.jsonl": "e975a6fa8cde0566ac3f3bda966b263c4319948e517e37741b69ba268e11a1c7",
+      "SHA256SUMS.json": "4439a59c726b6183dc9c47294229a1258a46f80c5bd6791f4ac475c546ed12c0"
+    }
+  },
+  "published_sources": {
+    "source/validation/tests/papers/kanerva_9009/__init__.py": "7459e3f6e39619cbabd3038f5900b0609d7f475d40ae45750b5e6b8323c97c5b",
+    "source/validation/tests/papers/kanerva_9009/experiments.py": "8c82ff9eec4a9c81dfad7ccaf67b2ac82826c90099466e2ab379fda4b49ac8fc",
+    "source/validation/tests/papers/kanerva_9009/run.py": "fe22bd5d004b7e6a5b9051c240de9bccb945ff6a941c87d2013ecd9a58fe9698",
+    "source/validation/tests/papers/kanerva_9009/test_experiments.py": "4a1e7ae2f364f86bfa430eec10b16d24e413e46059a9a5c1d2de803596189ed5",
+    "source/kernel/CayleyKernel/__init__.py": "719d3797bbcbfff61bc1cf50fb8a026236e989e1dd1524c119e79428450dd16c",
+    "source/kernel/CayleyKernel/_algebra.py": "e6357d3b95003a59bfcafd4cccd2b075dc4e1be7666a8958e0da9aed3b5ff92f",
+    "source/kernel/CayleyKernel/_cpu.py": "139d3f8cfeeaf50d287e9a7843a0020b3671b2f5417a9776524934f84fde6f15",
+    "source/kernel/CayleyKernel/_distributed.py": "8d92c6b20bd3faab716079222cabaf60205badf717bf02a4a990f61ef98c2d67",
+    "source/kernel/CayleyKernel/_jax.py": "42b650bdbc1cb85bdd675c232e8e500e46f4ff0b2227c1fb9dc2334aa2e6b864",
+    "source/kernel/CayleyKernel/_sparse.py": "b63bb1bca01ff32830253bea8c908f6c8f5ad69a11b563c1a3ce4e2204af3836",
+    "source/kernel/CayleyKernel/_torch.py": "26c415bc9a044c285ff3e74aae7b65044bd434de998e54cb99a792c22656eec4",
+    "source/validation/tests/support/gpu_support.py": "01398c36628c8187e0e7e9f282b9a9f7133fc7af06e1aaf31e2008d87c044476",
+    "source/kernel/pyproject.toml": "cb02712ea04173f11494268d138a753cb77d764070ad6af522000f8569cc72f8",
+    "source/kernel/Makefile": "bc110fefe7f5541d8993dd9ab814c87270dbf43e2611df8c5135eda1a8ff38b2",
+    "source/kernel/setup.py": "41bef67a463da3485edf7091ce77f529a882ff6df07f2c51991f99dfacb5f0e8",
+    "source/kernel/cuda/amd_kernel.cu": "a16e684a996a8f36cef6dc9026b9d19908224c4802e450be8e74fe822fbeafcb",
+    "source/kernel/cuda/cuda_kernel.cu": "356541c270bf2b9f4890093a6f1c96c42b0e63241ec62fbbb0ed5e1315714bc1",
+    "source/kernel/cuda/tools/compare_sign_tables.cpp": "b5743771dc647c7fadd486dced6cc2a87c6b4aef953dc6c17eb7e2998dcddf43",
+    "source/kernel/rust/src/lib.rs": "6ff8ec2c3e7a7dd4656c0bbfedf044b947da6d8b1ebc34cef383a4966a7208e6",
+    "source/validation/pyproject.toml": "ee950ffacee58b4d4cd3ed9707736bd6eeafa332ca476271863ed2ee39e29b7c"
+  }
+}

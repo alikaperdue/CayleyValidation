@@ -15,7 +15,7 @@ import numpy as np
 
 import CayleyKernel as CK
 
-from tests.papers.provenance import KERNEL_ROOT, source_provenance
+from tests.support.provenance import KERNEL_ROOT, source_provenance
 
 from . import test_sections
 
@@ -54,7 +54,7 @@ def main():
     start = time.perf_counter()
     result = unittest.TextTestRunner(stream=stream, verbosity=2, resultclass=RecordedResult).run(suite)
     root = Path(__file__).resolve().parents[3]
-    files = list(Path(__file__).parent.glob('*.py')) + [KERNEL_ROOT/'CayleyKernel/__init__.py', root/'tests/papers/type_replay.py']
+    files = list(Path(__file__).parent.glob('*.py')) + [KERNEL_ROOT/'CayleyKernel/__init__.py', root/'tests/support/type_replay.py']
     report = {
         'paper': 'Quasilinear actions on products of spheres; doi:10.1112/blms/bdq072',
         'paper_sha256': hashlib.sha256(args.paper.read_bytes()).hexdigest() if args.paper else None,

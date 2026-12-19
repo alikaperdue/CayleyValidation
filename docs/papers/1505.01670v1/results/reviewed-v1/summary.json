@@ -1,0 +1,220 @@
+{
+  "paper": "1505.01670v1",
+  "protocol": "radius-subnorm-v1",
+  "runs": {
+    "cpu-f64": {
+      "completed_cases": 22,
+      "product_calls": 3559,
+      "gelfand_measurements": 1440,
+      "weighted_measurements": 2240,
+      "root_measurements": 130,
+      "conditioning_measurements": 160,
+      "maximum_gelfand_envelope_excess": 1.6653345369377343e-16,
+      "maximum_stable_root_residual": 4.8938788771823525e-16,
+      "literal_root_zero_denominators": 10,
+      "literal_root_outside_tolerance": 26,
+      "maximum_strong_log_ratio": 0.0,
+      "sequential_flags": 7,
+      "conditioning_by_dimension": [
+        {
+          "dimension": 2,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000024,
+          "maximum_transverse_norm": 0.0,
+          "maximum_binary_log_root_drift": 6.418476861114179e-17,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0
+          ]
+        },
+        {
+          "dimension": 4,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000129,
+          "maximum_transverse_norm": 8.886119947416683e-16,
+          "maximum_binary_log_root_drift": 1.1449174941446885e-16,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0000000000000002
+          ]
+        },
+        {
+          "dimension": 8,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000056,
+          "maximum_transverse_norm": 1.0581195545670063e-15,
+          "maximum_binary_log_root_drift": 7.63278329429795e-17,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0000000000000004
+          ]
+        },
+        {
+          "dimension": 16,
+          "sequential_flags": 3,
+          "maximum_sequential_norm": 1.0006741655575642,
+          "maximum_transverse_norm": 0.03672581672826023,
+          "maximum_binary_log_root_drift": 1.110223024625157e-16,
+          "right_operator_spectral_radius_range": [
+            1.229716038172497,
+            1.2986213106227094
+          ]
+        },
+        {
+          "dimension": 32,
+          "sequential_flags": 4,
+          "maximum_sequential_norm": 109731738.19826883,
+          "maximum_transverse_norm": 109731738.19826883,
+          "maximum_binary_log_root_drift": 1.387778780781445e-16,
+          "right_operator_spectral_radius_range": [
+            1.3999105962006473,
+            1.5645427505344067
+          ]
+        }
+      ]
+    },
+    "gpu-f64": {
+      "completed_cases": 22,
+      "product_calls": 3559,
+      "gelfand_measurements": 1440,
+      "weighted_measurements": 2240,
+      "root_measurements": 130,
+      "conditioning_measurements": 160,
+      "maximum_gelfand_envelope_excess": 1.6653345369377343e-16,
+      "maximum_stable_root_residual": 4.8938788771823525e-16,
+      "literal_root_zero_denominators": 10,
+      "literal_root_outside_tolerance": 26,
+      "maximum_strong_log_ratio": 0.0,
+      "sequential_flags": 7,
+      "conditioning_by_dimension": [
+        {
+          "dimension": 2,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000024,
+          "maximum_transverse_norm": 0.0,
+          "maximum_binary_log_root_drift": 6.418476861114179e-17,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0
+          ]
+        },
+        {
+          "dimension": 4,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000129,
+          "maximum_transverse_norm": 8.886119947416683e-16,
+          "maximum_binary_log_root_drift": 1.1449174941446885e-16,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0000000000000002
+          ]
+        },
+        {
+          "dimension": 8,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000000000000056,
+          "maximum_transverse_norm": 1.0581195545670063e-15,
+          "maximum_binary_log_root_drift": 7.63278329429795e-17,
+          "right_operator_spectral_radius_range": [
+            0.9999999999999999,
+            1.0000000000000004
+          ]
+        },
+        {
+          "dimension": 16,
+          "sequential_flags": 3,
+          "maximum_sequential_norm": 1.0006741655575642,
+          "maximum_transverse_norm": 0.03672581672826023,
+          "maximum_binary_log_root_drift": 1.110223024625157e-16,
+          "right_operator_spectral_radius_range": [
+            1.229716038172497,
+            1.2986213106227094
+          ]
+        },
+        {
+          "dimension": 32,
+          "sequential_flags": 4,
+          "maximum_sequential_norm": 109731738.19826883,
+          "maximum_transverse_norm": 109731738.19826883,
+          "maximum_binary_log_root_drift": 1.387778780781445e-16,
+          "right_operator_spectral_radius_range": [
+            1.3999105962006473,
+            1.5645427505344067
+          ]
+        }
+      ]
+    },
+    "gpu-f32": {
+      "completed_cases": 22,
+      "product_calls": 3549,
+      "gelfand_measurements": 1440,
+      "weighted_measurements": 2240,
+      "root_measurements": 130,
+      "conditioning_measurements": 160,
+      "maximum_gelfand_envelope_excess": 8.940698137394065e-08,
+      "maximum_stable_root_residual": 3.3642749031059793e-07,
+      "literal_root_zero_denominators": 20,
+      "literal_root_outside_tolerance": 26,
+      "maximum_strong_log_ratio": 0.0,
+      "sequential_flags": 12,
+      "conditioning_by_dimension": [
+        {
+          "dimension": 2,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000025033950806,
+          "maximum_transverse_norm": 0.0,
+          "maximum_binary_log_root_drift": 2.980232594040899e-08,
+          "right_operator_spectral_radius_range": [
+            0.9999999945310153,
+            1.0000000218530085
+          ]
+        },
+        {
+          "dimension": 4,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000016689300537,
+          "maximum_transverse_norm": 5.19247180363891e-07,
+          "maximum_binary_log_root_drift": 2.980232594040899e-08,
+          "right_operator_spectral_radius_range": [
+            0.9999999801052716,
+            1.0000000155989868
+          ]
+        },
+        {
+          "dimension": 8,
+          "sequential_flags": 0,
+          "maximum_sequential_norm": 1.0000009536743164,
+          "maximum_transverse_norm": 4.132218407448818e-07,
+          "maximum_binary_log_root_drift": 3.725290653733282e-08,
+          "right_operator_spectral_radius_range": [
+            0.9999999863098558,
+            1.0000000066215482
+          ]
+        },
+        {
+          "dimension": 16,
+          "sequential_flags": 4,
+          "maximum_sequential_norm": 10531916.0,
+          "maximum_transverse_norm": 10531916.0,
+          "maximum_binary_log_root_drift": 4.4703490686970326e-08,
+          "right_operator_spectral_radius_range": [
+            1.2297160210563505,
+            1.2986213096179353
+          ]
+        },
+        {
+          "dimension": 32,
+          "sequential_flags": 8,
+          "maximum_sequential_norm": 7.390300404606566e+16,
+          "maximum_transverse_norm": 7.390301263600026e+16,
+          "maximum_binary_log_root_drift": 4.284078158889315e-08,
+          "right_operator_spectral_radius_range": [
+            1.3999105766452355,
+            1.5645427584058467
+          ]
+        }
+      ]
+    }
+  },
+  "cpu_gpu_float64_case_payloads_identical": true
+}

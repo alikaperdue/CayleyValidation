@@ -1,0 +1,47 @@
+[
+  {
+    "Q": 64,
+    "a": 43,
+    "b": 19,
+    "phase_residue_counts": {
+      "2": 8,
+      "14": 8,
+      "50": 8,
+      "62": 8
+    },
+    "definition": "K=sum_r count[r] * exp(2*pi*i*r/Q)",
+    "printed_bound": 16.0
+  },
+  {
+    "Q": 128,
+    "a": 117,
+    "b": 69,
+    "phase_residue_counts": {
+      "6": 8,
+      "10": 16,
+      "58": 8,
+      "70": 8,
+      "118": 16,
+      "122": 8
+    },
+    "definition": "K=sum_r count[r] * exp(2*pi*i*r/Q)",
+    "printed_bound": 22.627416997969522
+  },
+  {
+    "Q": 256,
+    "a": 95,
+    "b": 183,
+    "phase_residue_counts": {
+      "22": 16,
+      "90": 16,
+      "102": 16,
+      "106": 16,
+      "150": 16,
+      "154": 16,
+      "166": 16,
+      "234": 16
+    },
+    "definition": "K=sum_r count[r] * exp(2*pi*i*r/Q)",
+    "printed_bound": 32.0
+  }
+]

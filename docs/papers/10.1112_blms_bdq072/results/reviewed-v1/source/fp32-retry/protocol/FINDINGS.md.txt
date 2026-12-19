@@ -1,0 +1,82 @@
+# Findings: awaiting returned results
+
+**Stage 2 interim review: CPU/GPU FP64 reports verified; a complete GPU
+FP32 retry is still required.** No GPU experiment has been run by the
+reviewing agent.
+Implementation checks and local CPU preparation observations are documented
+separately in [PREPARATION.md](PREPARATION.md).
+
+The [summary](10.1112_blms_bdq072.md) records review deductions, including
+the printed vector-rank/sphere-dimension distinction. These deductions must
+not be confused with empirical confirmation of the printed claims.
+
+## Returned evidence reviewed so far
+
+The original `cpu-f64-seed981` and `gpu-f64-seed981` reports each contain
+all 80 expected records, all five completed cases and no failed checks.
+Their SHA256SUMS verify. Their provenance objects match, including experiment
+source hashes, reviewed PDF identity and kernel identities; the 40 sampled
+frame/fixed-fibre input hashes match. GPU FP64 records 242 compiled calls
+and 12,776 measured products on an NVIDIA GeForce RTX 5070 Ti. These are
+machine-readable observations, not merely the terminal completion messages.
+
+The saved combined singular spectra are identical between those FP64
+reports. The largest frame constraint residual is approximately 2.57e-16;
+the minimum retained singular-value/threshold ratio is about 1.71e11.
+Thus the sampled rank decisions in these reports are well separated from
+the configured threshold. Their scope remains the finite cases in the
+[experiment map](EXPERIMENTS.md), not a global bundle theorem.
+
+The original `gpu-f32-seed981` report is a checksum-valid **running
+checkpoint with 40 records**, covering frame_rank and fixed_fibre only.
+Those saved inputs match the FP64 inputs and contain no failed checks.
+The largest constraint residual is about 1.87e-8; the minimum retained
+singular-value/threshold ratio is about 319. The largest difference from
+CPU FP64 in corresponding saved combined singular values is about 3.99e-8.
+These observations apply only to the saved prefix. The checkpoint has no
+final execution counts or completion state; the terminal traceback supplies
+the evidence of a later serialization failure, not an experimental result
+for the missing cases.
+
+The omitted-constraint case produced a NumPy float32 tolerance that the
+JSON writer could not serialize. A one-line conversion to a Python float
+fixes reporting without changing its numeric value, products, RNG, inputs,
+checks or thresholds. A host-only regression first reproduced the error
+and then passed after this conversion. Eight focused tests, scoped Ruff
+lint and formatting now pass. All original reports are preserved unchanged;
+the pre-fix experiment/protocol source is retained locally for comparison.
+A fresh complete FP32 run is requested in [REPRODUCE.md](REPRODUCE.md).
+CPU and GPU FP64 do not need to be repeated for this reporting-only change.
+
+Public evidence curation and final campaign conclusions are deferred until
+the complete FP32 retry can be checked. The conclusions below remain open
+where they require that completed comparison.
+
+## Planned evidence review
+
+Verify report schema, completion state, expected case counts, parameters,
+input hashes, source identities, precision, actual GPU calls, all failures,
+and singular gaps. Match CPU FP64 and GPU FP64 inputs; relate GPU FP32 to
+the same original FP64 frames while accounting for casting. Keep original
+local reports unchanged and curate sanitized evidence with checksums here.
+A failed or interrupted run remains evidence of its measured scope.
+
+## Questions to resolve from the reports
+
+- Does each sampled printed-construction orbit have full individual rank,
+  pairwise zero intersection and, independently, full combined rank?
+- Does the f=4 fixed complement vanish while the f=5 control retains the
+  predicted dimension, for the explicit C2 family?
+- Are weak fixed points excluded by precisely the omitted constraints?
+- Are the stable-range arithmetic and literal rank wording discrepancy
+  reproduced, with corrected vector rank and sphere dimension kept separate?
+- Do precision, seed or next-level scans expose near singularity or a
+  failure of extending the construction?
+
+A passing discrepancy regression reproduces disagreement; it does not
+confirm the literal printed formula. A passing linear control does not
+refute the complete global hypotheses of Lemma 3.3. Numerical evidence
+cannot establish the smooth bundle or homology conclusions.
+
+[Experiment map](EXPERIMENTS.md) · [Reproduction](REPRODUCE.md) ·
+[Public evidence status](results/README.md)

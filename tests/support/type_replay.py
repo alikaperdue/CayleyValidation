@@ -4,11 +4,11 @@ The original result is returned so the paper's existing exact assertions keep
 checking their original inputs. Additional replays check coefficient storage
 and complexification, not extensions of real norm/topology theorems.
 """
+import CayleyKernel as CK
 import numpy as np
 
-import CayleyKernel as CK
-from tests.support.gpu_support import require_gpu
 from tests.support.comparisons import assert_product_close
+from tests.support.gpu_support import require_gpu
 from tests.support.oracles import recursive_product
 
 DTYPES = (np.float16, np.complex64, np.complex128)

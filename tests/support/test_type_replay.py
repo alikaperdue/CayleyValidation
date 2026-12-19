@@ -5,8 +5,8 @@ import numpy as np
 import pytest
 
 from tests.papers.arxiv_2608_28176.algebra import Algebra
-from tests.papers.type_replay import bounded, signature_fixture, typed_cases
 from tests.support.oracles import recursive_product
+from tests.support.type_replay import bounded, signature_fixture, typed_cases
 
 pytestmark = pytest.mark.cpu
 
@@ -64,7 +64,8 @@ def test_half_protocol_bounds_large_power_fixtures_and_keeps_dyadics():
 
 def test_replay_dispatch_checks_all_types_and_retains_original_result(monkeypatch):
     import CayleyKernel as CK
-    from tests.papers.type_replay import replay_product
+
+    from tests.support.type_replay import replay_product
     calls = []
 
     def cpu_test_double(a, b):
@@ -84,7 +85,8 @@ def test_replay_dispatch_checks_all_types_and_retains_original_result(monkeypatc
 
 def test_replay_rejects_coefficient_conjugation(monkeypatch):
     import CayleyKernel as CK
-    from tests.papers.type_replay import replay_product
+
+    from tests.support.type_replay import replay_product
 
     def wrong_product(a, b):
         dtype = np.result_type(a, b)

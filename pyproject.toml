@@ -61,8 +61,9 @@ dev = [
 # ------------------------------------------------------------------
 
 [tool.setuptools]
-# This is a test laboratory, not a shipped package.  The `tests` tree is
-# the only Python source; we do not publish a `cayley_validation` module.
+# This is a test laboratory, not a shipped package. Validation code lives
+# in `tests`; manuscript reference sources stay with their document in `docs`.
+# We do not publish a `cayley_validation` module.
 # Keeping setuptools' auto-discovery quiet avoids a bogus install.
 py-modules = []
 
@@ -86,6 +87,8 @@ filterwarnings = [
 [tool.ruff]
 line-length = 100
 target-version = "py310"
+# Measured snapshots are immutable evidence, with their original formatting.
+extend-exclude = ["docs/papers/1602.02843v3/results/reviewed-campaign1/source"]
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I"]
@@ -93,6 +96,8 @@ ignore = ["E501"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["E402", "E702", "E731"]
+# Measured source snapshots retain the original test-suite lambda allowance.
+"docs/papers/2611.39853v1/results/source/*.py" = ["E731"]
 
 [tool.ruff.format]
 quote-style = "double"

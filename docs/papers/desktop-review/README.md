@@ -34,14 +34,14 @@ current checkout matches them. Counts below are passed / skipped.
 | Paper | Review | Tests | Review stage | Results |
 | --- | --- | --- | --- | --- |
 | [0311008v1](../0311008v1/README.md) | Differential characters on orbifolds and string connections I | 6 / 0 | Prior review | [JSON](../0311008v1/results/results.json) |
-| [12050977](../12050977/README.md) | Representation of an ordered group of symbols by hypervectors | 6 / 0 | Prior review | [JSON](../12050977/results/results.json) |
-| [1474295358](../1474295358/README.md) | An alternate Cayley-Dickson product | 5 / 0 | Prior review | [JSON](../1474295358/results/results.json) |
+| [12050977](../internal_us_12050977_b2/README.md) | Representation of an ordered group of symbols by hypervectors | 6 / 0 | Prior review | [JSON](../12050977/results/results.json) |
+| [1474295358](../doi_10_35834_mjms_1474295358/README.md) | An alternate Cayley-Dickson product | 5 / 0 | Prior review | [JSON](../1474295358/results/results.json) |
 | [1602.02843v3](../1602.02843v3/README.md) | Periodicity of the Cayley-Dickson twists | 6 / 0 | Prior review | [JSON](../1602.02843v3/results/results.json) |
 | [1703.00144v4](../1703.00144v4/README.md) | Theoretical properties for neural networks with weight matrices of low displacement rank | 7 / 0 | Prior review | [JSON](../1703.00144v4/results/results.json) |
 | [1707.07318v4](../1707.07318v4/1707.07318v4.md) | The Cayley-Dickson doubling products | 8 / 0 (historical) | New CPU/GPU review complete: 444 records | [Historical JSON](../1707.07318v4/results/results.json); [reviewed evidence](../1707.07318v4/results/reviewed-baseline1/README.md); [commands](../1707.07318v4/REPRODUCE.md) |
 | [2001.11797v4](../2001.11797v4/README.md) | A comparison of vector symbolic architectures | 7 / 0 | Prior review | [JSON](../2001.11797v4/results/results.json) |
 | [2002.01113v1](../2002.01113v1/README.md) | Efficient Riemannian optimization on the Stiefel manifold via the Cayley transform | 6 / 0 | Prior review | [JSON](../2002.01113v1/results/results.json) |
-| [20220019441](../20220019441/README.md) | Circuits, methods, and articles of manufacture for hyper-dimensional computing systems and related applications | 11 / 0 | Prior review | [JSON](../20220019441/results/results.json) |
+| [20220019441](../internal_us_20220019441_a1/README.md) | Circuits, methods, and articles of manufacture for hyper-dimensional computing systems and related applications | 11 / 0 | Prior review | [JSON](../20220019441/results/results.json) |
 | [2205.07986v2](../2205.07986v1/README-HISTORICAL-v2.md) | The twisted group algebra structure of the Cayley-Dickson algebra | 8 / 0 | After relevance filter | [JSON](../2205.07986v2/results/results.json) |
 | [2306.15889v4](../2306.15889v4/README.md) | Alternating roots of polynomials over Cayley-Dickson algebras | 9 / 0 | After relevance filter | [JSON](../2306.15889v4/results/results.json) |
 | [2311.02269v1](../2311.02269v1/README.md) | All Hurwitz algebras from 3D geometric algebras | 8 / 0 | After relevance filter | [JSON](../2311.02269v1/results/results.json) |

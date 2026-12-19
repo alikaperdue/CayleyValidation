@@ -37,11 +37,11 @@ files absent from the intentional SHA256SUMS inventory:
 | `arxiv_2512_07210v4/test_evidence.py` | 4 |
 | `arxiv_2606_27798v3/test_evidence.py` | 5 |
 | `arxiv_2609_11588v4/test_campaign_evidence.py` | 4 |
-| `involutive_dimagmas/test_evidence.py` | 6 |
-| `phase_transport_routing/test_evidence.py` | 7 |
-| `quasiperiodic_transport/test_review.py` | 7 |
+| `doi_10_3390_math12070996/test_evidence.py` | 6 |
+| `internal_phase_transport_routing/test_evidence.py` | 7 |
+| `internal_quasiperiodic_transport/test_review.py` | 7 |
 | `arxiv_1505_01670v1/test_evidence.py` | 7 |
-| `stable_geometric_quantum_simulation/test_evidence.py` | 4 |
+| `internal_stable_geometric_quantum_simulation/test_evidence.py` | 4 |
 
 Separate read-only checks confirmed that every listed file in these eight
 packs still has its expected hash, no listed file is missing, and every

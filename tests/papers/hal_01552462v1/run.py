@@ -48,7 +48,7 @@ def provenance():
         "pyproject.toml",
     ):
         files["validation/" + name] = digest(ROOT / name)
-    for p in sorted((ROOT / "docs/papers" / PAPER_ID).glob("*.md")):
+    for p in sorted((ROOT / "docs/papers/hal_01552462v1").glob("*.md")):
         files["documentation/" + p.name] = digest(p)
     for directory, suffixes in (
         ("cuda", {".cu", ".cuh", ".h"}),

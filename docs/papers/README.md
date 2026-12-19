@@ -69,7 +69,7 @@ version details, reproduction commands, and saved evidence.
 | [2606.27798v3](2606.27798v3/2606.27798v3.md) | *Involutions in the Cayley-Dickson construction*: reviewed CPU/GPU FP64 and GPU FP32 evidence; exact finite parameter sets, corrected proof witness, nilpotent shears, Table 1 dimensions and selected nonstandard-branch ranks |
 | [2611.39853v1](2611.39853v1/2611.39853v1.md) | *Quasilinear multiplication in Cayley-Dickson loop algebras*: reviewed CPU/GPU FP64 split/central products, chain-error comparisons and exact binary-field/lifting evidence; FP32 reporting failure repaired, with floating evidence unavailable |
 | [math/0512517v1](0512517v1/0512517v1.md) | *Constructing zero divisors in the higher dimensional Cayley-Dickson algebras*: reviewed CPU/GPU FP64 and GPU FP32 evidence; exact unit-value/nullity and Stiefel counterexamples, determinant/spectral-lift corrections, reflection kernel obstruction and numerical rank limits |
-| [Hanson (2024), Chapter 13](visualizing-more-quaternions-ch13/README.md) | *Visualizing More Quaternions*: rotation-learning controls, alignment oracles, and higher-dimensional certificates |
+| [Hanson (2024)](visualizing-more-quaternions/README.md) | *Visualizing More Quaternions*, Chapters 1–30 · [Tests](../../tests/papers/visualizing_more_quaternions/) |
 | [math-0702075v2](math-0702075v2/math-0702075v2.md) | *Large Annihilators in Cayley-Dickson Algebras II*: reviewed CPU/GPU FP64 and GPU FP32 evidence; D-locus dimensions, off-locus kernels, fixed-family maximality, projection/uniqueness counterexamples and rank-resolution limits; [commands](math-0702075v2/REPRODUCE.md), [findings](math-0702075v2/FINDINGS.md), [evidence](math-0702075v2/results/README.md), [historical review](math.0702075/README.md) |
 | [0704.0112v3](0704.0112/README.md) | *Placeholder Substructures III*: bit-rule tables, zero divisors, and recipe constructions |
 | [0907.2047v3](0907.2047/README.md) | *The Basic Subalgebra Structure of the Cayley-Dickson Algebra of Dimension 32*: basis products and subalgebra tables |
@@ -92,45 +92,7 @@ See [coefficient types and numerical scope](COEFFICIENT_TYPES.md) for the
 shared FP16 and complex replay conventions. Individual reviews distinguish
 checks of printed statements from extensions beyond the paper's scope.
 
-## Visualizing More Quaternions, Chapters 2–12
-
-| Chapter | Computational focus |
-| --- | --- |
-| [2](visualizing-more-quaternions-ch2/README.md) | Product matrices, scalar identities, and slerp |
-| [3](visualizing-more-quaternions-ch3/README.md) | Complex pairs, reflections, and projective fixed points |
-| [4](visualizing-more-quaternions-ch4/README.md) | Hemisphere projection and chart transitions |
-| [5](visualizing-more-quaternions-ch5/README.md) | Rolling-ball tilts and controller commutators |
-| [6](visualizing-more-quaternions-ch6/README.md) | Uniform rotation sampling and distribution checks |
-| [7](visualizing-more-quaternions-ch7/README.md) | Planar alignment and line ambiguity |
-| [8](visualizing-more-quaternions-ch8/README.md) | 3D cloud loss, quartic coefficients, and eigenvectors |
-| [9](visualizing-more-quaternions-ch9/README.md) | Bar-Itzhack extraction and two-row fits |
-| [10](visualizing-more-quaternions-ch10/README.md) | Frame alignment and chord objectives |
-| [11](visualizing-more-quaternions-ch11/README.md) | Composite profiles and endpoint interpolation |
-| [12](visualizing-more-quaternions-ch12/README.md) | Adjugate charts and noisy rotation extraction |
-
-## Visualizing More Quaternions, Chapters 17–30
-
-| Chapter | Computational focus |
-| --- | --- |
-| [17](visualizing-more-quaternions-ch17/README.md) | Euclidean barycentric coordinates and centroids |
-| [18](visualizing-more-quaternions-ch18/README.md) | Quaternion distances and averaging |
-| [19](visualizing-more-quaternions-ch19/README.md) | Spherical barycentric and dual coordinates |
-| [20](visualizing-more-quaternions-ch20/README.md) | 4D point-cloud and frame alignment |
-| [21](visualizing-more-quaternions-ch21/README.md) | Dual-quaternion poses and screws |
-| [22](visualizing-more-quaternions-ch22/README.md) | Qubit geometry and gate lifts |
-| [23](visualizing-more-quaternions-ch23/README.md) | Planar relativity and aberration |
-| [24](visualizing-more-quaternions-ch24/README.md) | Complex quaternion Lorentz actions |
-| [25](visualizing-more-quaternions-ch25/README.md) | ADE spherical coordinates |
-| [26](visualizing-more-quaternions-ch26/README.md) | ADE rotation groups and their lifts |
-| [27](visualizing-more-quaternions-ch27/README.md) | ADE generator presentations |
-| [28](visualizing-more-quaternions-ch28/README.md) | Klein invariants and cyclic deformation |
-| [29](visualizing-more-quaternions-ch29/README.md) | Eguchi–Hanson metric and embedding |
-| [30](visualizing-more-quaternions-ch30/README.md) | Concluding quaternion identities and doubling checks |
-
 ## Running current tests
-
-Put new chapter suites under `tests/papers/visualizing_more_quaternions_ch<N>/`
-and their companion documentation under `docs/papers/visualizing-more-quaternions-ch<N>/`.
 
 Run commands from the CayleyValidation repository root after following the
 [setup instructions](../../README.md#quickstart).

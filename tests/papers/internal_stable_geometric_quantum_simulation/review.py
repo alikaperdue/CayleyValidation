@@ -4,13 +4,14 @@
 import argparse
 import hashlib
 import json
+import math
 import shutil
 from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
 
-from .experiments import input_hash, seeded, stats, unit
+from .experiments import input_hash, seeded, stats
 from .run import PAPER_ID, PAPER_SHA256, ROOT, expected_rows
 
 RUNS = ("cpu-f64-r1", "gpu-f64-r2", "gpu-f32-r1", "gpu-threshold-f64-r1")
@@ -77,62 +78,118 @@ def identity(row):
     return kind, n
 
 
-def verify_inputs(case, row, p):
-    """Regenerate only host inputs, never products or device calculations."""
-    n, d, t = row["level"], row["dimension"], row.get("trial", 0)
-    require(d == 2**n, "dimension/level mismatch")
+def _recorded_dot(x, y):
+    """Replay the recorded OpenBLAS reduction order without using host BLAS.
+
+    The SkylakeX kernel accumulates four groups of eight doubles, folds each
+    group in half, then handles a possible 16-element block and scalar tail.
+    Both fused rounding and the order of additions affect the input bytes.
+    """
+    if hasattr(math, "fma"):
+        fma = math.fma
+    else:
+        # Python 3.10–3.12 do not yet expose the C library's fused operation.
+        import ctypes
+        import sys
+
+        fma = ctypes.CDLL("ucrtbase" if sys.platform == "win32" else None).fma
+        fma.argtypes = (ctypes.c_double,) * 3
+        fma.restype = ctypes.c_double
+
+    total = 0.0
+    # Only the level 15–17 threshold scan used a threaded dot product.
+    parts = 24 if len(x) >= 2**15 else 1
+    for left, right in zip(np.array_split(x, parts), np.array_split(y, parts)):
+        a, b = left.tolist(), right.tolist()
+        end32 = len(a) // 32 * 32
+        end16 = len(a) // 16 * 16
+        lanes = [0.0] * 32
+        for i in range(end32):
+            j = i % 32
+            lanes[j] = fma(a[i], b[i], lanes[j])
+        folded = [lanes[i] + lanes[i + 4] for i in range(32) if i % 8 < 4]
+        for j, i in enumerate(range(end32, end16)):
+            folded[j] = fma(a[i], b[i], folded[j])
+        sums = [folded[j] + folded[j + 4] + folded[j + 8] + folded[j + 12] for j in range(4)]
+        partial = (sums[0] + sums[2]) + (sums[1] + sums[3])
+        for i in range(end16, len(a)):
+            partial = fma(a[i], b[i], partial)
+        total += partial
+    return total
+
+
+def _input_digest(case, row, seed, trial, dot):
+    """Reconstruct one seeded draw using the specified binary64 reduction."""
+    n, d = row["level"], row["dimension"]
+    ensemble = row.get("ensemble")
+    rng = seeded(seed, case, n, trial, int(ensemble in ("orthonormal", "imaginary_sphere")))
+
+    def normalize(x):
+        return x / math.sqrt(dot(x, x))
+
+    def draw(imaginary=True):
+        x = rng.normal(size=d)
+        if imaginary:
+            x[0] = 0
+        return normalize(x)
+
     if case == "dense":
-        orthogonal = row["ensemble"] == "orthonormal"
-        rng = seeded(p["seed"], case, n, t, int(orthogonal))
-        a, b, c = [unit(rng, d) for _ in range(3)]
-        if orthogonal:
-            b -= a * np.dot(a, b)
-            b /= np.linalg.norm(b)
-            c -= a * np.dot(a, c) + b * np.dot(b, c)
-            c /= np.linalg.norm(c)
-        actual = input_hash(a, b, c)
-    elif case == "orbits":
-        rng = seeded(p["seed"], case, n, t)
-        a, x = unit(rng, d), unit(rng, d)
+        a, b, c = draw(), draw(), draw()
+        if ensemble == "orthonormal":
+            b = normalize(b - a * dot(a, b))
+            c = normalize(c - (a * dot(a, c) + b * dot(b, c)))
+        return input_hash(a, b, c)
+    if case == "orbits":
+        a, x = draw(), draw()
         if row["multiplier"] == "fixed_unit_basis_control":
             a = np.zeros(d)
             a[1] = 1
-        actual = input_hash(a, x)
-    elif case == "operators":
-        actual = input_hash(unit(seeded(p["seed"], case, n, t), d))
-    elif case == "confinement":
+        return input_hash(a, x)
+    if case == "operators":
+        return input_hash(draw())
+    if case == "confinement":
         if row["kind"] == "sparse_confinement_witness":
-            actual = input_hash([3, 10, 1, 1], [6, 15, 1, -1], [d])
-        else:
-            rng = seeded(p["seed"], case, n, t)
-            u, v = unit(rng, d), unit(rng, d)
-            a, b = np.zeros(d), np.zeros(d)
-            a[[3, 10]] = 1 / np.sqrt(2)
-            b[[6, 15]] = [1 / np.sqrt(2), -1 / np.sqrt(2)]
-            a += row["delta"] * u
-            b += row["delta"] * v
-            a /= np.linalg.norm(a)
-            b /= np.linalg.norm(b)
-            actual = input_hash(a, b)
-    else:
-        imaginary = row["ensemble"] == "imaginary_sphere"
-        require(
-            [x["trial"] for x in row["samples"]] == list(range(p["noise_samples"])),
-            "missing noise trials",
+            return input_hash([3, 10, 1, 1], [6, 15, 1, -1], [d])
+        a, b = np.zeros(d), np.zeros(d)
+        a[[3, 10]] = 1 / np.sqrt(2)
+        b[[6, 15]] = [1 / np.sqrt(2), -1 / np.sqrt(2)]
+        return input_hash(
+            normalize(a + row["delta"] * draw()), normalize(b + row["delta"] * draw())
         )
-        for sample in row["samples"]:
-            rng = seeded(p["seed"], case, n, sample["trial"], int(imaginary))
-            s, eta, a = unit(rng, d, imaginary), unit(rng, d, imaginary), unit(rng, d)
-            require(input_hash(a, s, eta) == sample["input_sha256"], "noise input digest mismatch")
-            require(
-                sample["squared_projection"] == sample["projection"] ** 2,
-                "projection square mismatch",
-            )
-        squared = [x["squared_projection"] for x in row["samples"]]
-        require(stats(squared) == row["squared_projection_statistics"], "noise statistics mismatch")
-        return len(row["samples"])
-    require(actual == row["input_sha256"], "input digest mismatch")
-    return 1
+    imaginary = ensemble == "imaginary_sphere"
+    s, eta, a = draw(imaginary), draw(imaginary), draw()
+    return input_hash(a, s, eta)
+
+
+def verify_inputs(case, row, p):
+    """Regenerate only host inputs, never products or device calculations."""
+    require(row["dimension"] == 2 ** row["level"], "dimension/level mismatch")
+
+    def matches(sample):
+        # Fresh reports can use the host BLAS. Archived reports may require
+        # the original reduction order. Both paths demand an exact digest.
+        trial = sample.get("trial", 0)
+        return any(
+            _input_digest(case, row, p["seed"], trial, dot) == sample["input_sha256"]
+            for dot in (np.dot, _recorded_dot)
+        )
+
+    if case != "noise":
+        require(matches(row), "input digest mismatch")
+        return 1
+    require(
+        [x["trial"] for x in row["samples"]] == list(range(p["noise_samples"])),
+        "missing noise trials",
+    )
+    for sample in row["samples"]:
+        require(matches(sample), "noise input digest mismatch")
+        require(
+            sample["squared_projection"] == sample["projection"] ** 2,
+            "projection square mismatch",
+        )
+    squared = [x["squared_projection"] for x in row["samples"]]
+    require(stats(squared) == row["squared_projection_statistics"], "noise statistics mismatch")
+    return len(row["samples"])
 
 
 def all_hashes(x):

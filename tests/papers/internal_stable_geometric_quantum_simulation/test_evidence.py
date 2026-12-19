@@ -5,6 +5,7 @@ import copy
 import json
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 from . import review
@@ -61,6 +62,24 @@ def test_reviewed_case_completeness_and_regenerated_inputs(name):
         x not in raw for x in ("/home/", "/tmp/", "PYTHONPATH", "elapsed_seconds", "hostname")
     )
     assert extract["source_report_sha256"] == saved["source_report_sha256"]
+
+
+def test_threshold_replay_handles_blas_rounding_but_rejects_changed_hash(monkeypatch):
+    extract = load("gpu-threshold-f64-r1")
+    row = next(r for r in extract["cases"][0]["rows"] if r["ensemble"] == "orthonormal")
+    p = extract["parameters"]
+    native_dot = np.dot
+
+    def rounded_dot(a, b):
+        return np.nextafter(native_dot(a, b), np.inf)
+
+    monkeypatch.setattr(np, "dot", rounded_dot)
+    assert (
+        review._input_digest("dense", row, p["seed"], row["trial"], np.dot) != row["input_sha256"]
+    )
+    assert review.verify_inputs("dense", row, p) == 1
+    with pytest.raises(ValueError, match="input digest mismatch"):
+        review.verify_inputs("dense", {**row, "input_sha256": "0" * 64}, p)
 
 
 def test_pairing_and_precision_comparisons():

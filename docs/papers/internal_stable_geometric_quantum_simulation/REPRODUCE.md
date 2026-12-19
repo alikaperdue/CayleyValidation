@@ -221,10 +221,18 @@ plot needs Matplotlib. The PDF is not needed for evidence checks. Use the record
 bitwise host-input regeneration; different random-number implementations may
 produce different input hashes.
 
-All sixteen companion checks pass, including eight additional checks of published
+The same Gaussian draws can yield
+different normalized input bytes across BLAS kernels and thread counts.
+If the host calculation gives a different digest, the reviewer repeats
+normalization and orthogonalization with the recorded reduction order and
+fused multiply-add rounding. The level 15–17 threshold scan used 24
+partitions. The smaller cases used one. The regenerated inputs must still
+match the recorded SHA-256 exactly. No GPU or 24-core host is required.
+
+The original sixteen companion checks passed, including eight additional checks of published
 evidence, archived sources, completeness, host-regenerated inputs, paired
 measurements and rejection of changed/missing evidence. Scoped Ruff lint and
-format checks pass. The current repository-wide CPU check completed with
+format checks pass. The original repository-wide CPU check completed with
 **922 passed, one failed and 75 deselected**, plus five passed subtests. Its sole
 failure is the same unrelated pre-existing evidence-manifest/cache issue described
 above. Final archive lint checks use `--no-cache`, preserving the evidence file

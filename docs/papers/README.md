@@ -1,6 +1,6 @@
 # Paper verification and saved evidence
 
-The 43 companions below each have one documentation directory and one test
+The 44 companions below each have one documentation directory and one test
 package. Select an identifier for the documentation or **Tests** for the
 Python source. Each guide describes the checks, their limits and any saved
 evidence. [Run the tests](#running-current-tests) or
@@ -52,6 +52,7 @@ package path when running a specific review.
 | [HAL 01552462v1](hal_01552462v1/) | A hybrid approach for computing products of high-dimensional geometric algebras | Exterior-product recursion, terminal tables and sparse products | [Tests](../../tests/papers/hal_01552462v1/) |
 | [JCBI 617-0702/2024](jcbi_617_0702_2024/) | Graphical and Computational Analysis of Cayley–Dickson Algebra Elements over Zₚ | Finite-field counts and the overlap between invertible elements and zero divisors | [Tests](../../tests/papers/jcbi_617_0702_2024/) |
 | [Phys. Lett. B 882 (2026) 141078](physletb_2026_141078/) | Standard model symmetries and the nested embeddings of ℝ ⊂ ℂ ⊂ ℍ ⊂ 𝕆 | Multiplication operators, Clifford relations and particle symmetries | [Tests](../../tests/papers/physletb_2026_141078/) |
+| [cd-pruned-walsh](cd-pruned-walsh/) | Pruned Walsh transforms for real Cayley–Dickson multiplication | Finite operation counts, shell and radix products, cancellation and sign reversals | [Tests](../../tests/papers/internal_cd_pruned_walsh/) |
 | [Manuscript · 2026-05-31](internal_phase_transport_routing/) | Phase-Transport Operational Routing | Recovery, similarity and spectral concentration | [Tests](../../tests/papers/internal_phase_transport_routing/) |
 | [Manuscript · 2026-05-27](internal_quasiperiodic_transport/) | Quasiperiodic Transport Geometry | Concentration, harmonic confinement and cancellation | [Tests](../../tests/papers/internal_quasiperiodic_transport/) |
 | [Preprint](internal_quaternionic_division_points/) | Quaternionic division points on curves in the Siegel threefold | 17 experiments on Rosati pairs, finite fields, conics and monodromy | [Tests](../../tests/papers/internal_quaternionic_division_points/) |
@@ -66,7 +67,8 @@ an identifier with underscores and any version suffix. Documentation matches
 the package name except for arXiv papers, which use dotted numbers or legacy
 IDs such as `0311008v1` and `math-0702075v2`. The Physics Letters B name uses
 the year and article number. The `internal_` prefix covers manuscripts,
-patents and preprints outside the other identifier schemes.
+patents and preprints outside the other identifier schemes. The
+pruned Walsh guide uses its PDF basename `cd-pruned-walsh`.
 
 A guide may link to `FINDINGS.md`, a numbered series of reports or individual
 chapter pages. Older reviews use filenames marked `HISTORICAL`. Older code
